@@ -1,0 +1,237 @@
+{%- liquid
+  assign use_metaobjects = section.settings.use_metaobjects
+  assign brand_entries = shop.metaobjects.brand.values
+-%}
+
+<section
+  class="fab-section color-{{ section.settings.color_scheme }}"
+  aria-labelledby="BrandHubHeading-{{ section.id }}"
+>
+  <div class="fab-container">
+    <div class="fab-section-head">
+      {%- if section.settings.eyebrow != blank -%}
+        <span class="fab-eyebrow">{{ section.settings.eyebrow | escape }}</span>
+      {%- endif -%}
+      <h2 id="BrandHubHeading-{{ section.id }}" class="fab-heading-display">
+        {{ section.settings.heading | escape }}
+      </h2>
+      {%- if section.settings.subheading != blank -%}
+        <p style="max-width: 640px; margin-top: 0.75rem; opacity: 0.85;">
+          {{ section.settings.subheading | escape }}
+        </p>
+      {%- endif -%}
+    </div>
+
+    <div class="fab-brand-grid">
+      {%- if use_metaobjects and brand_entries != blank -%}
+        {%- assign sorted_brands = brand_entries | sort: 'display_priority' -%}
+        {%- for entry in sorted_brands -%}
+          {%- assign is_ready = entry.launch_ready.value -%}
+          {%- if is_ready == true -%}
+            {%- assign target_url = entry.landing_page.value.url | default: entry.featured_collection.value.url | default: routes.collections_url -%}
+            <a href="{{ target_url }}" class="fab-brand-card fab-focus-ring">
+              <div class="fab-brand-card__media">
+                {%- if entry.hero_image.value != blank -%}
+                  {{ entry.hero_image.value | image_url: width: 900 | image_tag: loading: 'lazy', widths: '360, 600, 900', alt: entry.brand_name.value }}
+                {%- endif -%}
+              </div>
+              <div class="fab-brand-card__body">
+                {%- if entry.official_logo.value != blank -%}
+                  {{ entry.official_logo.value | image_url: width: 320 | image_tag: loading: 'lazy', class: 'fab-brand-card__logo', alt: entry.brand_name.value }}
+                {%- endif -%}
+                <h3 style="margin: 0; font-size: 1.25rem;">{{ entry.brand_name.value | escape }}</h3>
+                {%- if entry.brand_slogan.value != blank -%}
+                  <p style="margin: 0; font-size: 0.875rem; font-weight: 600; color: var(--fab-signature-petrol);">
+                    {{ entry.brand_slogan.value | escape }}
+                  </p>
+                {%- endif -%}
+                {%- if entry.short_description.value != blank -%}
+                  <p style="margin: 0; font-size: 0.9375rem; opacity: 0.82;">
+                    {{ entry.short_description.value | escape }}
+                  </p>
+                {%- endif -%}
+                <span style="margin-top: auto; font-size: 0.875rem; font-weight: 600; text-decoration: underline;">
+                  {{ 'fabrician.explore_house' | t }} →
+                </span>
+              </div>
+            </a>
+          {%- endif -%}
+        {%- endfor -%}
+      {%- else -%}
+        {%- for block in section.blocks -%}
+          {%- if block.settings.published -%}
+            {%- assign block_url = block.settings.link | default: block.settings.collection.url | default: routes.collections_url -%}
+            <a href="{{ block_url }}" class="fab-brand-card fab-focus-ring" {{ block.shopify_attributes }}>
+              <div class="fab-brand-card__media">
+                {%- if block.settings.image != blank -%}
+                  {{ block.settings.image | image_url: width: 900 | image_tag: loading: 'lazy', widths: '360, 600, 900', alt: block.settings.brand_name }}
+                {%- elsif block.settings.use_fariza_logo_asset -%}
+                  <img
+                    src="{{ 'farizas-territory-logo.webp' | asset_url }}"
+                    alt="{{ block.settings.brand_name | escape }}"
+                    width="800"
+                    height="600"
+                    loading="lazy"
+                    style="object-fit: contain; padding: 2rem; background: #FDF0DD;"
+                  >
+                {%- endif -%}
+              </div>
+              <div class="fab-brand-card__body">
+                {%- if block.settings.logo != blank -%}
+                  {{ block.settings.logo | image_url: width: 320 | image_tag: loading: 'lazy', class: 'fab-brand-card__logo', alt: block.settings.brand_name }}
+                {%- endif -%}
+                <h3 style="margin: 0; font-size: 1.25rem;">{{ block.settings.brand_name | escape }}</h3>
+                {%- if block.settings.slogan != blank -%}
+                  <p style="margin: 0; font-size: 0.875rem; font-weight: 600; color: var(--fab-signature-petrol);">
+                    {{ block.settings.slogan | escape }}
+                  </p>
+                {%- endif -%}
+                {%- if block.settings.description != blank -%}
+                  <p style="margin: 0; font-size: 0.9375rem; opacity: 0.82;">
+                    {{ block.settings.description | escape }}
+                  </p>
+                {%- endif -%}
+                <span style="margin-top: auto; font-size: 0.875rem; font-weight: 600; text-decoration: underline;">
+                  {{ block.settings.cta_label | default: 'Explore the House' | escape }} →
+                </span>
+              </div>
+            </a>
+          {%- endif -%}
+        {%- endfor -%}
+      {%- endif -%}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Fabrician Brand Hub",
+  "tag": "section",
+  "class": "section-fabrician-brand-hub",
+  "settings": [
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow label",
+      "default": "The House of Many Identities"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Our Houses"
+    },
+    {
+      "type": "textarea",
+      "id": "subheading",
+      "label": "Subheading",
+      "default": "Independent creative labels, heritage textiles, and modern craftsmanship curated under Fabrician."
+    },
+    {
+      "type": "checkbox",
+      "id": "use_metaobjects",
+      "label": "Load published brands from Brand metaobjects when available",
+      "default": false
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "Color scheme",
+      "default": "scheme-1"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "brand_house",
+      "name": "Co-Brand House",
+      "settings": [
+        {
+          "type": "checkbox",
+          "id": "published",
+          "label": "Launch-ready (show on live store)",
+          "default": true
+        },
+        {
+          "type": "text",
+          "id": "brand_name",
+          "label": "Brand name",
+          "default": "Fariza's Territory"
+        },
+        {
+          "type": "text",
+          "id": "slogan",
+          "label": "Brand slogan",
+          "default": "Contemporary Folk & Heritage Textiles"
+        },
+        {
+          "type": "textarea",
+          "id": "description",
+          "label": "Short description",
+          "default": "Hand-curated unstitched Swiss lawn, embroidered cottons, folk-painted mirrors, pendants, and artisan bangles."
+        },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Editorial cover image"
+        },
+        {
+          "type": "image_picker",
+          "id": "logo",
+          "label": "Official brand logo"
+        },
+        {
+          "type": "checkbox",
+          "id": "use_fariza_logo_asset",
+          "label": "Fallback to bundled Fariza's Territory Brand Book logo asset",
+          "default": true
+        },
+        {
+          "type": "collection",
+          "id": "collection",
+          "label": "Featured collection"
+        },
+        {
+          "type": "url",
+          "id": "link",
+          "label": "Brand landing page URL"
+        },
+        {
+          "type": "text",
+          "id": "cta_label",
+          "label": "CTA label",
+          "default": "Enter Fariza's Territory"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Fabrician Brand Hub",
+      "blocks": [
+        {
+          "type": "brand_house",
+          "settings": {
+            "published": true,
+            "brand_name": "Fariza's Territory",
+            "slogan": "Bangladeshi Artisan Craft & Heritage Silhouettes",
+            "description": "Studio three-piece ensembles, decorative mirrors, folk pendants, and hand-painted bangles.",
+            "use_fariza_logo_asset": true,
+            "cta_label": "Explore Fariza's Territory"
+          }
+        },
+        {
+          "type": "brand_house",
+          "settings": {
+            "published": false,
+            "brand_name": "Star Kit",
+            "slogan": "Upcoming House",
+            "description": "Unpublished until approved brand catalog and assets are supplied.",
+            "use_fariza_logo_asset": false,
+            "cta_label": "Coming Soon"
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

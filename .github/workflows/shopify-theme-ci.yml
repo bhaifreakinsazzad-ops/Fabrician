@@ -1,0 +1,39 @@
+name: Fabrician Shopify Theme CI
+
+on:
+  push:
+    branches: [main, feature/fabrician-flagship-v2]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run build
+      - run: npm run validate:theme
+
+      - name: Shopify Theme Check
+        uses: Shopify/theme-check-action@v2
+        with:
+          path: shopify-theme
+          fail_level: error
+
+      - name: Package Uploadable Theme ZIP
+        run: |
+          cd shopify-theme
+          zip -r ../fabrician-shopify-theme.zip assets blocks config layout locales sections snippets templates
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fabrician-shopify-theme
+          path: fabrician-shopify-theme.zip

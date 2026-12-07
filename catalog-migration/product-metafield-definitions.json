@@ -1,0 +1,16 @@
+[
+  { "namespace": "custom", "key": "brand", "name": "Brand Name", "type": "single_line_text_field" },
+  { "namespace": "custom", "key": "brand_handle", "name": "Brand Handle", "type": "single_line_text_field" },
+  { "namespace": "custom", "key": "selling_unit", "name": "Selling Unit", "type": "single_line_text_field" },
+  { "namespace": "custom", "key": "included_items", "name": "Included Items", "type": "single_line_text_field" },
+  { "namespace": "custom", "key": "material", "name": "Material", "type": "single_line_text_field" },
+  { "namespace": "custom", "key": "care_instructions", "name": "Care Instructions", "type": "multi_line_text_field" },
+  { "namespace": "custom", "key": "size_guide", "name": "Size Guide", "type": "multi_line_text_field" },
+  { "namespace": "custom", "key": "craft_story", "name": "Craft Story", "type": "multi_line_text_field" },
+  { "namespace": "custom", "key": "country_of_origin", "name": "Country of Origin", "type": "single_line_text_field" },
+  { "namespace": "custom", "key": "product_title_bn", "name": "Product Title (Bangla)", "type": "single_line_text_field" },
+  { "namespace": "custom", "key": "product_description_bn", "name": "Product Description (Bangla)", "type": "multi_line_text_field" },
+  { "namespace": "custom", "key": "image_disclosure", "name": "Image Disclosure", "type": "single_line_text_field" },
+  { "namespace": "custom", "key": "delivery_notes", "name": "Delivery Notes", "type": "single_line_text_field" },
+  { "namespace": "custom", "key": "complementary_products", "name": "Complementary Products", "type": "list.product_reference" }
+]

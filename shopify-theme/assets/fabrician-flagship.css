@@ -1,0 +1,311 @@
+/* ==========================================================================
+   FABRICIAN — FLAGSHIP MULTI-BRAND STOREFRONT COMPONENTS
+   ========================================================================== */
+
+.fab-section {
+  padding-block: clamp(2.5rem, 5vw, 4.75rem);
+}
+
+.fab-container {
+  width: 100%;
+  max-width: var(--fab-container-max);
+  margin-inline: auto;
+  padding-inline: var(--fab-gutter);
+}
+
+.fab-eyebrow {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--fab-signature-petrol);
+  margin-bottom: 0.65rem;
+}
+
+.fab-heading-display {
+  font-family: var(--fab-font-display);
+  font-size: clamp(1.75rem, 3.6vw, 2.85rem);
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+  margin: 0;
+}
+
+.fab-btn-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: var(--fab-radius-pill);
+  padding: 0.8rem 1.9rem;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  text-decoration: none;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: background-color var(--fab-transition), color var(--fab-transition), border-color var(--fab-transition);
+  min-height: 44px;
+}
+
+.fab-btn-pill--primary {
+  background-color: var(--fab-signature-petrol);
+  color: var(--fab-canvas-white);
+}
+
+.fab-btn-pill--primary:hover {
+  background-color: var(--fab-slate-hover);
+}
+
+.fab-btn-pill--secondary {
+  background-color: transparent;
+  color: currentColor;
+  border-color: currentColor;
+}
+
+.fab-btn-pill--secondary:hover {
+  background-color: rgba(4, 17, 22, 0.08);
+}
+
+.fab-btn-pill:focus-visible,
+.fab-focus-ring:focus-visible {
+  outline: 2px solid var(--fab-signature-petrol);
+  outline-offset: 3px;
+}
+
+/* Brand Hub ("Our Houses") */
+.fab-brand-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: clamp(1.25rem, 2.5vw, 2rem);
+  margin-top: 2rem;
+}
+
+.fab-brand-card {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--fab-border-subtle);
+  background: var(--fab-canvas-white);
+  text-decoration: none;
+  color: inherit;
+  transition: transform var(--fab-transition), border-color var(--fab-transition);
+}
+
+.fab-brand-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--fab-signature-petrol);
+}
+
+.fab-brand-card__media {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background-color: var(--fab-pale-mist);
+}
+
+.fab-brand-card__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.fab-brand-card__body {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  flex: 1;
+}
+
+.fab-brand-card__logo {
+  max-height: 52px;
+  width: auto;
+  object-fit: contain;
+  object-position: left center;
+}
+
+/* Scoped Fariza's Territory House Banner */
+.fab-house-feature {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(1.5rem, 4vw, 3.5rem);
+  align-items: center;
+}
+
+@media (min-width: 900px) {
+  .fab-house-feature {
+    grid-template-columns: 1.05fr 0.95fr;
+  }
+}
+
+.fab-house-feature__botanical {
+  border-top: 1px solid var(--brand-border, var(--fab-border-subtle));
+  border-bottom: 1px solid var(--brand-border, var(--fab-border-subtle));
+  padding-block: 1.25rem;
+  margin-block: 1rem;
+}
+
+.fab-house-logo-clearspace {
+  display: inline-block;
+  padding: 0.5rem 0;
+  min-width: 120px;
+}
+
+.fab-house-logo-clearspace img {
+  max-height: 76px;
+  width: auto;
+  display: block;
+}
+
+/* Living Fashion Gallery */
+.fab-living-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1.25rem;
+}
+
+.fab-living-tab {
+  border-radius: var(--fab-radius-pill);
+  padding: 0.55rem 1.25rem;
+  font-size: 0.875rem;
+  border: 1px solid var(--fab-border-subtle);
+  background: var(--fab-canvas-white);
+  color: var(--fab-deep-obsidian);
+  cursor: pointer;
+  min-height: 44px;
+  transition: background-color var(--fab-transition), color var(--fab-transition);
+}
+
+.fab-living-tab[aria-selected="true"] {
+  background: var(--fab-signature-petrol);
+  color: var(--fab-canvas-white);
+  border-color: var(--fab-signature-petrol);
+}
+
+.fab-living-track {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(250px, 76vw);
+  gap: 1.25rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding-bottom: 0.75rem;
+  margin-top: 1.75rem;
+}
+
+@media (min-width: 768px) {
+  .fab-living-track {
+    grid-auto-columns: calc((100% - 2.5rem) / 3);
+  }
+}
+
+@media (min-width: 1120px) {
+  .fab-living-track {
+    grid-auto-columns: calc((100% - 3.75rem) / 4);
+  }
+}
+
+.fab-living-card {
+  scroll-snap-align: start;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.fab-living-card__media {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  background: var(--fab-pale-mist);
+}
+
+.fab-living-card__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Complete the Look */
+.fab-look-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .fab-look-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.fab-look-item {
+  border: 1px solid var(--fab-border-subtle);
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  background: var(--fab-canvas-white);
+}
+
+/* Product Truth & Disclosures */
+.fab-truth-box {
+  margin-top: 1rem;
+  padding: 1rem 1.15rem;
+  background: var(--fab-pale-mist);
+  border-left: 3px solid var(--fab-signature-petrol);
+  font-size: 0.875rem;
+  color: var(--fab-deep-obsidian);
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.fab-brand-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: var(--fab-signature-petrol);
+  text-decoration: none;
+}
+
+.fab-brand-badge:hover {
+  text-decoration: underline;
+}
+
+/* Trust & Service Assurance Bar */
+.fab-trust-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+}
+
+.fab-trust-item {
+  padding: 1.5rem;
+  border: 1px solid var(--fab-border-subtle);
+  background: var(--fab-canvas-white);
+}
+
+.fab-status-msg {
+  padding: 0.75rem 1rem;
+  border-radius: var(--fab-radius-input);
+  font-size: 0.875rem;
+  margin-top: 0.75rem;
+}
+
+.fab-status-msg--error {
+  background: #fdecec;
+  color: #7d1a1a;
+  border: 1px solid #f5bcbc;
+}
+
+.fab-status-msg--success {
+  background: var(--fab-pale-mist);
+  color: var(--fab-deep-obsidian);
+  border: 1px solid var(--fab-soft-blue);
+}

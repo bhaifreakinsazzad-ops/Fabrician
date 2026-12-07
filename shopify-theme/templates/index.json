@@ -1,0 +1,232 @@
+{
+  "sections": {
+    "hero_future_woven": {
+      "type": "hero",
+      "blocks": {
+        "group_intro": {
+          "type": "group",
+          "settings": {
+            "content_direction": "column",
+            "vertical_on_mobile": true,
+            "horizontal_alignment": "flex-start",
+            "vertical_alignment": "center",
+            "gap": 16,
+            "width": "custom",
+            "custom_width": 65,
+            "width_mobile": "fill",
+            "custom_width_mobile": 100,
+            "height": "fit",
+            "inherit_color_scheme": true
+          },
+          "blocks": {
+            "text_eyebrow": {
+              "type": "text",
+              "settings": {
+                "text": "<p>Many identities. One extraordinary fashion house. Discover expressive fashion, curated lifestyle pieces, and distinctive Bangladeshi craftsmanship.</p>",
+                "width": "fit-content",
+                "max_width": "narrow",
+                "alignment": "left",
+                "type_preset": "custom",
+                "font": "var(--font-body--family)",
+                "font_size": "1.125rem",
+                "line_height": "normal",
+                "wrap": "pretty"
+              },
+              "blocks": {}
+            },
+            "cta_explore": {
+              "type": "button",
+              "settings": {
+                "label": "Explore the Collections",
+                "link": "shopify://collections/all",
+                "style_class": "button",
+                "width": "fit-content"
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": ["text_eyebrow", "cta_explore"]
+        },
+        "jumbo_title": {
+          "type": "jumbo-text",
+          "settings": {
+            "text": "future woven.",
+            "font": "var(--font-heading--family)",
+            "alignment": "left",
+            "line_height": "0.85",
+            "letter_spacing": "-0.03em",
+            "case": "none"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": ["group_intro", "jumbo_title"],
+      "settings": {
+        "media_type_1": "image",
+        "content_direction": "column",
+        "vertical_on_mobile": true,
+        "horizontal_alignment": "flex-start",
+        "vertical_alignment": "center",
+        "horizontal_alignment_flex_direction_column": "flex-start",
+        "vertical_alignment_flex_direction_column": "space-between",
+        "section_width": "page-width",
+        "section_height": "large",
+        "color_scheme": "scheme-2",
+        "toggle_overlay": true,
+        "overlay_color": "#03030378",
+        "overlay_style": "gradient",
+        "gradient_direction": "to bottom",
+        "padding-block-start": 24,
+        "padding-block-end": 64
+      }
+    },
+    "brand_hub": {
+      "type": "fabrician-brand-hub",
+      "blocks": {
+        "house_fariza": {
+          "type": "brand_house",
+          "settings": {
+            "published": true,
+            "brand_name": "Fariza's Territory",
+            "slogan": "Contemporary Folk & Heritage Textiles",
+            "description": "Studio three-piece ensembles, hand-painted decorative mirrors, folk pendants, and artisan bangles.",
+            "use_fariza_logo_asset": true,
+            "link": "/pages/farizas-territory",
+            "cta_label": "Enter Fariza's Territory"
+          }
+        },
+        "house_star_kit": {
+          "type": "brand_house",
+          "settings": {
+            "published": false,
+            "brand_name": "Star Kit",
+            "slogan": "Upcoming House",
+            "description": "Unpublished until approved brand catalog and assets are supplied.",
+            "use_fariza_logo_asset": false,
+            "cta_label": "Coming Soon"
+          }
+        }
+      },
+      "block_order": ["house_fariza", "house_star_kit"],
+      "settings": {
+        "eyebrow": "The House of Many Identities",
+        "heading": "Shop by Brand",
+        "subheading": "Each house retains its own craft heritage and visual language while sharing Fabrician's unified commerce experience.",
+        "use_metaobjects": false,
+        "color_scheme": "scheme-1"
+      }
+    },
+    "living_gallery": {
+      "type": "fabrician-living-gallery",
+      "blocks": {
+        "tab_featured": {
+          "type": "collection_tab",
+          "settings": {
+            "tab_label": "Featured",
+            "collection": "all"
+          }
+        }
+      },
+      "block_order": ["tab_featured"],
+      "settings": {
+        "eyebrow": "Interactive Exhibition",
+        "heading": "The Living Fashion Gallery",
+        "products_limit": 8,
+        "color_scheme": "scheme-1"
+      }
+    },
+    "fariza_editorial": {
+      "type": "fabrician-brand-editorial",
+      "settings": {
+        "brand_handle": "farizas-territory",
+        "brand_name": "Fariza's Territory",
+        "use_fariza_logo_asset": true,
+        "eyebrow": "Featured Co-Brand House",
+        "heading": "Fariza's Territory",
+        "story": "<p>Rooted in tactile Bangladeshi artistry, Fariza's Territory pairs studio-curated Swiss lawn and embroidered cotton three-pieces with folk-painted decorative mirrors, artisan pendants, and hand-finished bangles.</p>",
+        "primary_label": "Shop Fariza's Territory",
+        "primary_link": "/pages/farizas-territory",
+        "secondary_label": "Discover All Houses",
+        "secondary_link": "/pages/our-brands"
+      }
+    },
+    "pull_quote": {
+      "type": "section",
+      "blocks": {
+        "quote_text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Crafting experiences where tradition meets tomorrow, embracing innovation with a refined cultural lens.</p>",
+            "width": "100%",
+            "max_width": "narrow",
+            "alignment": "center",
+            "type_preset": "h2",
+            "font": "var(--font-body--family)",
+            "wrap": "pretty"
+          },
+          "blocks": {}
+        },
+        "quote_cta": {
+          "type": "button",
+          "settings": {
+            "label": "Explore Our Houses →",
+            "link": "/pages/our-brands",
+            "style_class": "link",
+            "width": "fit-content"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": ["quote_text", "quote_cta"],
+      "settings": {
+        "content_direction": "column",
+        "horizontal_alignment": "center",
+        "vertical_alignment": "center",
+        "gap": 40,
+        "section_width": "page-width",
+        "section_height": "medium",
+        "color_scheme": "scheme-4",
+        "padding-block-start": 64,
+        "padding-block-end": 64
+      }
+    },
+    "trust_bar": {
+      "type": "fabrician-trust-bar",
+      "blocks": {
+        "item_1": {
+          "type": "assurance",
+          "settings": {
+            "title": "Authentic House Attribution",
+            "body": "Every garment and accessory discloses its exact selling unit, origin status, and house identity."
+          }
+        },
+        "item_2": {
+          "type": "assurance",
+          "settings": {
+            "title": "Native Shopify Checkout",
+            "body": "Accurate delivery zones, order confirmations, and supported payment methods handled securely by Shopify."
+          }
+        },
+        "item_3": {
+          "type": "assurance",
+          "settings": {
+            "title": "English & বাংলা Storefront",
+            "body": "Designed for Bangladesh-first clarity with bilingual storefront support."
+          }
+        }
+      },
+      "block_order": ["item_1", "item_2", "item_3"],
+      "settings": {
+        "color_scheme": "scheme-1"
+      }
+    }
+  },
+  "order": [
+    "hero_future_woven",
+    "brand_hub",
+    "living_gallery",
+    "fariza_editorial",
+    "pull_quote",
+    "trust_bar"
+  ]
+}

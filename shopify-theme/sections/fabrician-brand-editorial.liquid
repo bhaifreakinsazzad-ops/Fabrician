@@ -1,0 +1,173 @@
+<section
+  class="fab-section"
+  data-brand-scope="{{ section.settings.brand_handle | escape }}"
+  aria-labelledby="BrandEditorialHeading-{{ section.id }}"
+>
+  <div class="fab-container">
+    <div class="fab-house-feature">
+      <div class="fab-house-feature__content">
+        {%- if section.settings.logo != blank -%}
+          <div class="fab-house-logo-clearspace">
+            {{ section.settings.logo | image_url: width: 420 | image_tag: loading: 'lazy', alt: section.settings.brand_name }}
+          </div>
+        {%- elsif section.settings.use_fariza_logo_asset -%}
+          <div class="fab-house-logo-clearspace">
+            <img
+              src="{{ 'farizas-territory-logo.webp' | asset_url }}"
+              alt="{{ section.settings.brand_name | escape }}"
+              width="280"
+              height="90"
+              loading="lazy"
+            >
+          </div>
+        {%- endif -%}
+
+        {%- if section.settings.eyebrow != blank -%}
+          <span class="fab-eyebrow fab-brand-accent-text" style="display:block; margin-top: 0.75rem;">
+            {{ section.settings.eyebrow | escape }}
+          </span>
+        {%- endif -%}
+
+        <h2 id="BrandEditorialHeading-{{ section.id }}" class="fab-heading-display fab-brand-heading">
+          {{ section.settings.heading | escape }}
+        </h2>
+
+        <div class="fab-house-feature__botanical">
+          <div class="rte" style="font-size: 1rem; line-height: 1.65;">
+            {{ section.settings.story }}
+          </div>
+        </div>
+
+        <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.25rem;">
+          {%- if section.settings.primary_link != blank or section.settings.featured_collection != blank -%}
+            <a
+              href="{{ section.settings.primary_link | default: section.settings.featured_collection.url }}"
+              class="fab-btn-pill fab-btn-pill--primary fab-brand-cta"
+            >
+              {{ section.settings.primary_label | escape }}
+            </a>
+          {%- endif -%}
+          {%- if section.settings.secondary_link != blank -%}
+            <a
+              href="{{ section.settings.secondary_link }}"
+              class="fab-btn-pill fab-btn-pill--secondary"
+            >
+              {{ section.settings.secondary_label | escape }}
+            </a>
+          {%- endif -%}
+        </div>
+      </div>
+
+      <div class="fab-house-feature__media">
+        {%- if section.settings.image != blank -%}
+          <div style="aspect-ratio: 4 / 5; overflow: hidden;">
+            {{ section.settings.image | image_url: width: 1100 | image_tag: loading: 'lazy', widths: '480, 760, 1100', style: 'width:100%;height:100%;object-fit:cover;', alt: section.settings.brand_name }}
+          </div>
+        {%- elsif section.settings.featured_collection.image != blank -%}
+          <div style="aspect-ratio: 4 / 5; overflow: hidden;">
+            {{ section.settings.featured_collection.image | image_url: width: 1100 | image_tag: loading: 'lazy', widths: '480, 760, 1100', style: 'width:100%;height:100%;object-fit:cover;', alt: section.settings.brand_name }}
+          </div>
+        {%- else -%}
+          <div style="aspect-ratio: 4 / 3; display: flex; align-items: center; justify-content: center; padding: 2.5rem; border: 1px solid var(--brand-border, rgba(0,0,0,0.12));">
+            <img
+              src="{{ 'farizas-territory-logo.webp' | asset_url }}"
+              alt="{{ section.settings.brand_name | escape }}"
+              width="480"
+              height="320"
+              loading="lazy"
+              style="max-width: 75%; height: auto;"
+            >
+          </div>
+        {%- endif -%}
+      </div>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Fabrician Brand Editorial",
+  "tag": "section",
+  "class": "section-fabrician-brand-editorial",
+  "settings": [
+    {
+      "type": "text",
+      "id": "brand_handle",
+      "label": "Scoped brand handle (CSS isolation)",
+      "default": "farizas-territory"
+    },
+    {
+      "type": "text",
+      "id": "brand_name",
+      "label": "Brand name",
+      "default": "Fariza's Territory"
+    },
+    {
+      "type": "image_picker",
+      "id": "logo",
+      "label": "Brand logo"
+    },
+    {
+      "type": "checkbox",
+      "id": "use_fariza_logo_asset",
+      "label": "Use bundled Fariza's Territory Brand Book logo fallback",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow",
+      "default": "Co-Brand House · Bangladeshi Craft"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Fariza's Territory"
+    },
+    {
+      "type": "richtext",
+      "id": "story",
+      "label": "Brand story",
+      "default": "<p>Rooted in tactile Bangladeshi artistry, Fariza's Territory pairs studio-curated Swiss lawn and embroidered cotton three-pieces with folk-painted decorative mirrors, artisan pendants, and hand-finished bangles.</p>"
+    },
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "Feature photography"
+    },
+    {
+      "type": "collection",
+      "id": "featured_collection",
+      "label": "Featured collection"
+    },
+    {
+      "type": "text",
+      "id": "primary_label",
+      "label": "Primary CTA label",
+      "default": "Shop Fariza's Territory"
+    },
+    {
+      "type": "url",
+      "id": "primary_link",
+      "label": "Primary CTA link"
+    },
+    {
+      "type": "text",
+      "id": "secondary_label",
+      "label": "Secondary CTA label",
+      "default": "Explore All Houses"
+    },
+    {
+      "type": "url",
+      "id": "secondary_link",
+      "label": "Secondary CTA link"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Fabrician Brand Editorial"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,41 @@
+{
+  "type": "brand",
+  "name": "Brand",
+  "access": {
+    "storefront": "PUBLIC_READ"
+  },
+  "capabilities": {
+    "publishable": { "enabled": true },
+    "renderable": {
+      "enabled": true,
+      "data": {
+        "metaTitleKey": "seo_title",
+        "metaDescriptionKey": "seo_description"
+      }
+    }
+  },
+  "fieldDefinitions": [
+    { "key": "brand_name", "name": "Brand name", "type": "single_line_text_field", "required": true },
+    { "key": "brand_handle", "name": "Brand handle", "type": "single_line_text_field", "required": true },
+    { "key": "official_logo", "name": "Official logo", "type": "file_reference" },
+    { "key": "short_description", "name": "Short description", "type": "multi_line_text_field" },
+    { "key": "full_brand_story", "name": "Full brand story", "type": "rich_text_field" },
+    { "key": "hero_image", "name": "Hero image", "type": "file_reference" },
+    { "key": "mobile_hero_image", "name": "Mobile hero image", "type": "file_reference" },
+    { "key": "brand_slogan", "name": "Brand slogan", "type": "single_line_text_field" },
+    { "key": "primary_color", "name": "Primary color", "type": "color" },
+    { "key": "secondary_color", "name": "Secondary color", "type": "color" },
+    { "key": "background_color", "name": "Background color", "type": "color" },
+    { "key": "text_color", "name": "Text color", "type": "color" },
+    { "key": "featured_collection", "name": "Featured collection", "type": "collection_reference" },
+    { "key": "additional_collections", "name": "Additional collections", "type": "list.collection_reference" },
+    { "key": "featured_products", "name": "Featured products", "type": "list.product_reference" },
+    { "key": "landing_page", "name": "Landing page", "type": "page_reference" },
+    { "key": "official_social_channels", "name": "Official social channels", "type": "list.url" },
+    { "key": "support_information", "name": "Support information", "type": "multi_line_text_field" },
+    { "key": "seo_title", "name": "SEO title", "type": "single_line_text_field" },
+    { "key": "seo_description", "name": "SEO description", "type": "single_line_text_field" },
+    { "key": "display_priority", "name": "Display priority", "type": "number_integer" },
+    { "key": "launch_ready", "name": "Launch ready", "type": "boolean" }
+  ]
+}

@@ -1,0 +1,79 @@
+/* ==========================================================================
+   FABRICIAN — MASTER DESIGN TOKENS & SCOPED BRAND IDENTITIES
+   ========================================================================== */
+
+:root {
+  /* Master Brand Palette */
+  --fab-canvas-white: #FFFFFF;
+  --fab-deep-obsidian: #041116;
+  --fab-editorial-charcoal: #121212;
+  --fab-signature-petrol: #104556;
+  --fab-ice-blue: #ADD8E6;
+  --fab-soft-blue: #CDDFE5;
+  --fab-pale-mist: #E1EDF5;
+  --fab-slate-hover: #434d70;
+  --fab-border-subtle: rgba(4, 17, 22, 0.12);
+
+  /* Typography */
+  --fab-font-display: var(--font-heading--family, 'Merriweather Sans', system-ui, sans-serif);
+  --fab-font-body: var(--font-body--family, 'Assistant', system-ui, sans-serif);
+  --fab-font-bengali: 'Noto Sans Bengali', 'Hind Siliguri', var(--fab-font-body);
+
+  /* Radii & Spacing */
+  --fab-radius-pill: 37px;
+  --fab-radius-card: 0px;
+  --fab-radius-input: 8px;
+  --fab-transition: 220ms cubic-bezier(0.22, 1, 0.36, 1);
+  --fab-container-max: 1440px;
+  --fab-gutter: clamp(1.25rem, 3.5vw, 3.5rem);
+}
+
+/* Bengali Locale Typography Support */
+html[lang^="bn"] body,
+[lang="bn"] {
+  font-family: var(--fab-font-bengali);
+  line-height: 1.72;
+  letter-spacing: 0;
+}
+
+/* Strictly Scoped Co-Brand Environment: Fariza's Territory
+   Uses Brand Book palette without leaking globally to Fabrician chrome */
+[data-brand-scope="farizas-territory"] {
+  --brand-bg: #FDF0DD;
+  --brand-fg: #1E1D1C;
+  --brand-accent: #D1803A;
+  --brand-accent-dark: #794722;
+  --brand-olive: #5E522B;
+  --brand-border: rgba(121, 71, 34, 0.22);
+  --brand-font-display: 'Actor', var(--fab-font-display);
+  background-color: var(--brand-bg);
+  color: var(--brand-fg);
+}
+
+[data-brand-scope="farizas-territory"] .fab-brand-heading {
+  font-family: var(--brand-font-display);
+  color: var(--brand-fg);
+}
+
+[data-brand-scope="farizas-territory"] .fab-brand-accent-text {
+  color: var(--brand-accent-dark);
+}
+
+[data-brand-scope="farizas-territory"] .fab-brand-cta {
+  background-color: var(--brand-accent-dark);
+  color: #FDF0DD;
+  border-color: var(--brand-accent-dark);
+}
+
+[data-brand-scope="farizas-territory"] .fab-brand-cta:hover {
+  background-color: var(--brand-fg);
+  border-color: var(--brand-fg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-fabrician-motion] {
+    transition: none !important;
+    animation: none !important;
+    scroll-behavior: auto !important;
+  }
+}

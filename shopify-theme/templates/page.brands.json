@@ -1,0 +1,40 @@
+{
+  "sections": {
+    "brand_hub": {
+      "type": "fabrician-brand-hub",
+      "blocks": {
+        "house_fariza": {
+          "type": "brand_house",
+          "settings": {
+            "published": true,
+            "brand_name": "Fariza's Territory",
+            "slogan": "Contemporary Folk & Heritage Textiles",
+            "description": "53-SKU curated studio fashion and artisan accessories celebrating Bangladeshi color and craft.",
+            "use_fariza_logo_asset": true,
+            "link": "/pages/farizas-territory",
+            "cta_label": "Enter Fariza's Territory"
+          }
+        },
+        "house_star_kit": {
+          "type": "brand_house",
+          "settings": {
+            "published": false,
+            "brand_name": "Star Kit",
+            "slogan": "Upcoming House",
+            "description": "Unpublished until approved brand catalog and assets are supplied.",
+            "use_fariza_logo_asset": false
+          }
+        }
+      },
+      "block_order": ["house_fariza", "house_star_kit"],
+      "settings": {
+        "eyebrow": "Fabrician Ecosystem",
+        "heading": "Our Houses",
+        "subheading": "Discover independent fashion and craft labels unified under Fabrician.",
+        "use_metaobjects": false,
+        "color_scheme": "scheme-1"
+      }
+    }
+  },
+  "order": ["brand_hub"]
+}

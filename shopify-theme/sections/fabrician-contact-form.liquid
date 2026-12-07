@@ -1,0 +1,138 @@
+<section class="fab-section color-{{ section.settings.color_scheme }}" aria-labelledby="ContactHeading-{{ section.id }}">
+  <div class="fab-container" style="max-width: 760px;">
+    <h1 id="ContactHeading-{{ section.id }}" class="fab-heading-display">
+      {{ section.settings.heading | default: page.title | escape }}
+    </h1>
+    {%- if section.settings.intro != blank -%}
+      <p style="margin-top:0.85rem; opacity:0.82; line-height:1.6;">
+        {{ section.settings.intro | escape }}
+      </p>
+    {%- endif -%}
+
+    {%- form 'contact', id: 'FabricianContactForm', class: 'fab-contact-form' -%}
+      {%- if form.posted_successfully? -%}
+        <div class="fab-status-msg fab-status-msg--success" role="status">
+          {{ 'blocks.contact_form.post_success' | t }}
+        </div>
+      {%- elsif form.errors -%}
+        <div class="fab-status-msg fab-status-msg--error" role="alert">
+          {{ form.errors | default_errors }}
+        </div>
+      {%- endif -%}
+
+      <div style="display:grid; grid-template-columns:1fr; gap:1rem; margin-top:1.5rem;">
+        <div>
+          <label for="ContactForm-name" style="display:block; font-size:0.75rem; text-transform:uppercase; letter-spacing:0.08em; margin-bottom:0.35rem;">
+            {{ 'blocks.contact_form.name' | t }}
+          </label>
+          <input
+            id="ContactForm-name"
+            type="text"
+            name="contact[name]"
+            autocomplete="name"
+            value="{% if form.name %}{{ form.name | escape }}{% elsif customer %}{{ customer.name | escape }}{% endif %}"
+            style="width:100%; padding:0.75rem; border:1px solid rgba(4,17,22,0.3); border-radius:var(--fab-radius-input);"
+          >
+        </div>
+
+        <div>
+          <label for="ContactForm-email" style="display:block; font-size:0.75rem; text-transform:uppercase; letter-spacing:0.08em; margin-bottom:0.35rem;">
+            {{ 'blocks.contact_form.email' | t }} *
+          </label>
+          <input
+            id="ContactForm-email"
+            type="email"
+            name="contact[email]"
+            autocomplete="email"
+            required
+            aria-required="true"
+            value="{% if form.email %}{{ form.email | escape }}{% elsif customer %}{{ customer.email | escape }}{% endif %}"
+            style="width:100%; padding:0.75rem; border:1px solid rgba(4,17,22,0.3); border-radius:var(--fab-radius-input);"
+          >
+        </div>
+
+        <div>
+          <label for="ContactForm-body" style="display:block; font-size:0.75rem; text-transform:uppercase; letter-spacing:0.08em; margin-bottom:0.35rem;">
+            {{ 'blocks.contact_form.comment' | t }} *
+          </label>
+          <textarea
+            id="ContactForm-body"
+            name="contact[body]"
+            rows="5"
+            required
+            aria-required="true"
+            style="width:100%; padding:0.75rem; border:1px solid rgba(4,17,22,0.3); border-radius:var(--fab-radius-input);"
+          >{{ form.body }}</textarea>
+        </div>
+
+        <div>
+          <button type="submit" class="fab-btn-pill fab-btn-pill--primary">
+            {{ 'actions.submit' | t }}
+          </button>
+        </div>
+      </div>
+    {%- endform -%}
+
+    {%- if section.settings.support_email != blank or section.settings.messenger_url != blank or section.settings.whatsapp_url != blank -%}
+      <div style="margin-top:2.5rem; padding-top:1.5rem; border-top:1px solid var(--fab-border-subtle); display:flex; flex-wrap:wrap; gap:1.25rem; font-size:0.9375rem;">
+        {%- if section.settings.support_email != blank -%}
+          <a href="mailto:{{ section.settings.support_email | escape }}">{{ section.settings.support_email | escape }}</a>
+        {%- endif -%}
+        {%- if section.settings.messenger_url != blank -%}
+          <a href="{{ section.settings.messenger_url }}" target="_blank" rel="noopener noreferrer">Messenger</a>
+        {%- endif -%}
+        {%- if section.settings.whatsapp_url != blank -%}
+          <a href="{{ section.settings.whatsapp_url }}" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        {%- endif -%}
+      </div>
+    {%- endif -%}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Atelier Contact Form",
+  "tag": "section",
+  "class": "section-fabrician-contact-form",
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Contact Fabrician"
+    },
+    {
+      "type": "textarea",
+      "id": "intro",
+      "label": "Introductory text",
+      "default": "Reach our concierge team for house inquiries, sizing verification, or order assistance."
+    },
+    {
+      "type": "text",
+      "id": "support_email",
+      "label": "Verified support email (hidden when blank)"
+    },
+    {
+      "type": "url",
+      "id": "messenger_url",
+      "label": "Verified Messenger URL (hidden when blank)"
+    },
+    {
+      "type": "url",
+      "id": "whatsapp_url",
+      "label": "Verified WhatsApp URL (hidden when blank)"
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "Color scheme",
+      "default": "scheme-1"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Atelier Contact Form"
+    }
+  ]
+}
+{% endschema %}

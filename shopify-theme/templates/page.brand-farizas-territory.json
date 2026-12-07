@@ -1,0 +1,37 @@
+{
+  "sections": {
+    "fariza_hero": {
+      "type": "fabrician-brand-editorial",
+      "settings": {
+        "brand_handle": "farizas-territory",
+        "brand_name": "Fariza's Territory",
+        "use_fariza_logo_asset": true,
+        "eyebrow": "House Edition · Contemporary Bangladeshi Craft",
+        "heading": "Fariza's Territory",
+        "story": "<p>Where heritage textiles meet hand-painted folk artistry. Explore studio three-piece dresses, Swiss lawn prints, embroidered cottons, decorative mirrors, folk pendants, and painted bangles.</p>",
+        "primary_label": "Browse All Collections",
+        "primary_link": "shopify://collections/all"
+      }
+    },
+    "fariza_gallery": {
+      "type": "fabrician-living-gallery",
+      "blocks": {
+        "tab_all": {
+          "type": "collection_tab",
+          "settings": {
+            "tab_label": "Curated Pieces",
+            "collection": "all"
+          }
+        }
+      },
+      "block_order": ["tab_all"],
+      "settings": {
+        "eyebrow": "Studio & Artisan Showcase",
+        "heading": "Featured Pieces",
+        "products_limit": 8,
+        "color_scheme": "scheme-1"
+      }
+    }
+  },
+  "order": ["fariza_hero", "fariza_gallery"]
+}

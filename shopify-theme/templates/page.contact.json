@@ -1,0 +1,13 @@
+{
+  "sections": {
+    "contact_main": {
+      "type": "fabrician-contact-form",
+      "settings": {
+        "heading": "Contact Fabrician",
+        "intro": "Reach our concierge team for house inquiries, sizing verification, or order assistance.",
+        "color_scheme": "scheme-1"
+      }
+    }
+  },
+  "order": ["contact_main"]
+}

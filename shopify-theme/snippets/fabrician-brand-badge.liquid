@@ -1,0 +1,17 @@
+{% doc %}
+  Renders the co-brand attribution badge for a Shopify product from custom.brand metafield or product.vendor.
+  @param {object} product - The Shopify product object.
+{% enddoc %}
+{%- liquid
+  assign brand_name = product.metafields.custom.brand.value | default: product.vendor
+  assign brand_handle = product.metafields.custom.brand_handle.value | default: brand_name | handleize
+-%}
+{%- if brand_name != blank -%}
+  <a
+    href="{{ routes.root_url }}pages/{{ brand_handle }}"
+    class="fab-brand-badge"
+    aria-label="{{ 'fabrician.brand_house' | t }}: {{ brand_name | escape }}"
+  >
+    <span>{{ brand_name | escape }}</span>
+  </a>
+{%- endif -%}

@@ -1,0 +1,65 @@
+{
+  "sections": {
+    "about_hero": {
+      "type": "section",
+      "blocks": {
+        "heading": {
+          "type": "text",
+          "settings": {
+            "text": "<h1>The House of Many Identities</h1>",
+            "width": "100%",
+            "max_width": "narrow",
+            "alignment": "center",
+            "type_preset": "h1"
+          },
+          "blocks": {}
+        },
+        "body": {
+          "type": "text",
+          "settings": {
+            "text": "<p>FABRICIAN brings together distinct creative houses, contemporary Bangladeshi craftsmanship, and architectural minimalism within a unified commerce platform.</p>",
+            "width": "100%",
+            "max_width": "narrow",
+            "alignment": "center",
+            "type_preset": "rte"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": ["heading", "body"],
+      "settings": {
+        "content_direction": "column",
+        "horizontal_alignment": "center",
+        "vertical_alignment": "center",
+        "gap": 24,
+        "section_width": "page-width",
+        "color_scheme": "scheme-4",
+        "padding-block-start": 72,
+        "padding-block-end": 72
+      }
+    },
+    "brand_hub": {
+      "type": "fabrician-brand-hub",
+      "blocks": {
+        "house_fariza": {
+          "type": "brand_house",
+          "settings": {
+            "published": true,
+            "brand_name": "Fariza's Territory",
+            "slogan": "Contemporary Folk & Heritage Textiles",
+            "description": "Studio three-piece ensembles and artisan accessories.",
+            "use_fariza_logo_asset": true,
+            "link": "/pages/farizas-territory"
+          }
+        }
+      },
+      "block_order": ["house_fariza"],
+      "settings": {
+        "eyebrow": "Participating Houses",
+        "heading": "Our Houses",
+        "color_scheme": "scheme-1"
+      }
+    }
+  },
+  "order": ["about_hero", "brand_hub"]
+}

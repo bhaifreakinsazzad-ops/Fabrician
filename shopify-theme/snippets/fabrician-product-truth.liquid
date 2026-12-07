@@ -1,0 +1,59 @@
+{% doc %}
+  Renders verified Shopify product metafields: selling unit, included items, image disclosure,
+  material, care instructions, craft story, origin, and Bangla localization where available.
+  Never fabricates unverified composition, origin, or care claims.
+  @param {object} product - The Shopify product object.
+{% enddoc %}
+{%- liquid
+  assign is_bn = false
+  if request.locale.iso_code == 'bn'
+    assign is_bn = true
+  endif
+  assign selling_unit = product.metafields.custom.selling_unit.value
+  assign included_items = product.metafields.custom.included_items.value
+  assign image_disclosure = product.metafields.custom.image_disclosure.value
+  assign material = product.metafields.custom.material.value
+  assign care_instructions = product.metafields.custom.care_instructions.value
+  assign craft_story = product.metafields.custom.craft_story.value
+  assign origin = product.metafields.custom.country_of_origin.value
+  assign delivery_notes = product.metafields.custom.delivery_notes.value
+  assign title_bn = product.metafields.custom.product_title_bn.value
+  assign desc_bn = product.metafields.custom.product_description_bn.value
+-%}
+
+{%- if is_bn and title_bn != blank -%}
+  <p class="fab-bn-title" lang="bn"><strong>{{ title_bn | escape }}</strong></p>
+{%- endif -%}
+
+{%- if is_bn and desc_bn != blank -%}
+  <div class="fab-bn-desc rte" lang="bn">{{ desc_bn | escape }}</div>
+{%- endif -%}
+
+{%- if selling_unit != blank or included_items != blank or image_disclosure != blank or material != blank or care_instructions != blank or craft_story != blank or origin != blank or delivery_notes != blank -%}
+  <div class="fab-truth-box" role="region" aria-label="{{ 'fabrician.product_specifications' | t }}">
+    {%- if selling_unit != blank -%}
+      <div><strong>{{ 'fabrician.selling_unit' | t }}:</strong> {{ selling_unit | escape }}</div>
+    {%- endif -%}
+    {%- if included_items != blank -%}
+      <div><strong>{{ 'fabrician.included_items' | t }}:</strong> {{ included_items | escape }}</div>
+    {%- endif -%}
+    {%- if image_disclosure != blank -%}
+      <div><strong>{{ 'fabrician.image_disclosure' | t }}:</strong> {{ image_disclosure | escape }}</div>
+    {%- endif -%}
+    {%- if material != blank -%}
+      <div><strong>{{ 'fabrician.material' | t }}:</strong> {{ material | escape }}</div>
+    {%- endif -%}
+    {%- if care_instructions != blank -%}
+      <div><strong>{{ 'fabrician.care_instructions' | t }}:</strong> {{ care_instructions | escape }}</div>
+    {%- endif -%}
+    {%- if origin != blank -%}
+      <div><strong>{{ 'fabrician.country_of_origin' | t }}:</strong> {{ origin | escape }}</div>
+    {%- endif -%}
+    {%- if delivery_notes != blank -%}
+      <div><strong>{{ 'fabrician.delivery_notes' | t }}:</strong> {{ delivery_notes | escape }}</div>
+    {%- endif -%}
+    {%- if craft_story != blank -%}
+      <div><strong>{{ 'fabrician.craft_story' | t }}:</strong> {{ craft_story | escape }}</div>
+    {%- endif -%}
+  </div>
+{%- endif -%}

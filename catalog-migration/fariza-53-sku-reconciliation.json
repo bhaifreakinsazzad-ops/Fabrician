@@ -1,0 +1,906 @@
+{
+  "totalCollections": 8,
+  "totalProducts": 53,
+  "missingPrimaryImages": [],
+  "discrepancyFlags": [
+    {
+      "sku": "CAT-001",
+      "flags": [
+        "Seller-labeled Aarong distinction preserved; no official affiliation claimed",
+        "Has optional illustrative aiStylingPreview asset (excluded as primary garment proof)"
+      ]
+    },
+    {
+      "sku": "CAT-002",
+      "flags": [
+        "Has optional illustrative aiStylingPreview asset (excluded as primary garment proof)"
+      ]
+    },
+    {
+      "sku": "CAT-003",
+      "flags": [
+        "Has optional illustrative aiStylingPreview asset (excluded as primary garment proof)"
+      ]
+    },
+    {
+      "sku": "CAT-008",
+      "flags": [
+        "Has optional illustrative aiStylingPreview asset (excluded as primary garment proof)"
+      ]
+    },
+    {
+      "sku": "CAT-009",
+      "flags": [
+        "Has optional illustrative aiStylingPreview asset (excluded as primary garment proof)"
+      ]
+    },
+    {
+      "sku": "CAT-010",
+      "flags": [
+        "Has optional illustrative aiStylingPreview asset (excluded as primary garment proof)"
+      ]
+    },
+    {
+      "sku": "CAT-011",
+      "flags": [
+        "Has optional illustrative aiStylingPreview asset (excluded as primary garment proof)"
+      ]
+    },
+    {
+      "sku": "CAT-012",
+      "flags": [
+        "Price discrepancy flagged for seller approval (kept provisional reference price)",
+        "Has optional illustrative aiStylingPreview asset (excluded as primary garment proof)"
+      ]
+    },
+    {
+      "sku": "CAT-013",
+      "flags": [
+        "Price discrepancy flagged for seller approval (kept provisional reference price)",
+        "Has optional illustrative aiStylingPreview asset (excluded as primary garment proof)"
+      ]
+    },
+    {
+      "sku": "CAT-014",
+      "flags": [
+        "Has optional illustrative aiStylingPreview asset (excluded as primary garment proof)"
+      ]
+    },
+    {
+      "sku": "CAT-015",
+      "flags": [
+        "Has optional illustrative aiStylingPreview asset (excluded as primary garment proof)"
+      ]
+    },
+    {
+      "sku": "CAT-016",
+      "flags": [
+        "Has optional illustrative aiStylingPreview asset (excluded as primary garment proof)"
+      ]
+    },
+    {
+      "sku": "CAT-017",
+      "flags": [
+        "Has optional illustrative aiStylingPreview asset (excluded as primary garment proof)"
+      ]
+    },
+    {
+      "sku": "CAT-018",
+      "flags": [
+        "Has optional illustrative aiStylingPreview asset (excluded as primary garment proof)"
+      ]
+    },
+    {
+      "sku": "FT-JWL-001",
+      "flags": [
+        "Verify exact included pieces in pictured jewelry grouping prior to publishing"
+      ]
+    },
+    {
+      "sku": "FT-JWL-002",
+      "flags": [
+        "Verify exact included pieces in pictured jewelry grouping prior to publishing"
+      ]
+    },
+    {
+      "sku": "FT-JWL-005",
+      "flags": [
+        "Verify exact included pieces in pictured jewelry grouping prior to publishing"
+      ]
+    },
+    {
+      "sku": "FT-BA-001",
+      "flags": [
+        "Selling unit strictly 1 chosen bangle (not full photographed tray)"
+      ]
+    },
+    {
+      "sku": "FT-BA-011",
+      "flags": [
+        "Selling unit strictly 1 chosen colorway pair (2 bangles)"
+      ]
+    }
+  ],
+  "collections": {
+    "aarong-seller-label": {
+      "name": "Aarong — Seller Label",
+      "pillar": "Fashion",
+      "expectedCount": 1,
+      "actualCount": 1
+    },
+    "alfi-boutique": {
+      "name": "Alfi Boutique",
+      "pillar": "Fashion",
+      "expectedCount": 2,
+      "actualCount": 2
+    },
+    "mome-boutique": {
+      "name": "Mome Boutique",
+      "pillar": "Fashion",
+      "expectedCount": 4,
+      "actualCount": 4
+    },
+    "zam-zam-swiss-lawn": {
+      "name": "Zam Zam Swiss Lawn",
+      "pillar": "Fashion",
+      "expectedCount": 6,
+      "actualCount": 6
+    },
+    "cotton-mirror-embroidery": {
+      "name": "Cotton Mirror & Embroidery",
+      "pillar": "Fashion",
+      "expectedCount": 5,
+      "actualCount": 5
+    },
+    "decorative-mirrors": {
+      "name": "Decorative Mirrors",
+      "pillar": "Accessories",
+      "expectedCount": 5,
+      "actualCount": 5
+    },
+    "pendants-jewelry": {
+      "name": "Pendants & Jewelry",
+      "pillar": "Accessories",
+      "expectedCount": 19,
+      "actualCount": 19
+    },
+    "bangles-accessories": {
+      "name": "Bangles & Accessories",
+      "pillar": "Accessories",
+      "expectedCount": 11,
+      "actualCount": 11
+    }
+  },
+  "items": [
+    {
+      "sku": "CAT-001",
+      "title": "Magenta Plum Printed Three Piece",
+      "collection": "Aarong — Seller Label",
+      "pillar": "Fashion",
+      "priceBDT": 2350,
+      "priceStatus": "reference",
+      "unit": "3-Piece Set",
+      "shopifyStatus": "draft",
+      "primaryImageExistsOnDisk": true,
+      "primaryImagePath": "assets/products/CAT-001/main.webp",
+      "flags": [
+        "Seller-labeled Aarong distinction preserved; no official affiliation claimed",
+        "Has optional illustrative aiStylingPreview asset (excluded as primary garment proof)"
+      ]
+    },
+    {
+      "sku": "CAT-002",
+      "title": "Emerald Teal Batik",
+      "collection": "Alfi Boutique",
+      "pillar": "Fashion",
+      "priceBDT": 2150,
+      "priceStatus": "reference",
+      "unit": "3-Piece Set",
+      "shopifyStatus": "draft",
+      "primaryImageExistsOnDisk": true,
+      "primaryImagePath": "assets/products/CAT-002/main.webp",
+      "flags": [
+        "Has optional illustrative aiStylingPreview asset (excluded as primary garment proof)"
+      ]
+    },
+    {
+      "sku": "CAT-003",
+      "title": "Dusty Mauve Floral Batik",
+      "collection": "Alfi Boutique",
+      "pillar": "Fashion",
+      "priceBDT": 2050,
+      "priceStatus": "reference",
+      "unit": "3-Piece Set",
+      "shopifyStatus": "draft",
+      "primaryImageExistsOnDisk": true,
+      "primaryImagePath": "assets/products/CAT-003/main.webp",
+      "flags": [
+        "Has optional illustrative aiStylingPreview asset (excluded as primary garment proof)"
+      ]
+    },
+    {
+      "sku": "CAT-004",
+      "title": "Forest Elegance",
+      "collection": "Mome Boutique",
+      "pillar": "Fashion",
+      "priceBDT": 1850,
+      "priceStatus": "reference",
+      "unit": "Dress Material",
+      "shopifyStatus": "draft",
+      "primaryImageExistsOnDisk": true,
+      "primaryImagePath": "assets/products/CAT-004/main.webp",
+      "flags": []
+    },
+    {
+      "sku": "CAT-005",
+      "title": "Fuchsia Noir",
+      "collection": "Mome Boutique",
+      "pillar": "Fashion",
+      "priceBDT": 1700,
+      "priceStatus": "reference",
+      "unit": "Dress Material",
+      "shopifyStatus": "draft",
+      "primaryImageExistsOnDisk": true,
+      "primaryImagePath": "assets/products/CAT-005/main.webp",
+      "flags": []
+    },
+    {
+      "sku": "CAT-006",
+      "title": "Mustard Noir",
+      "collection": "Mome Boutique",
+      "pillar": "Fashion",
+      "priceBDT": 1650,
+      "priceStatus": "reference",
+      "unit": "Dress Material",
+      "shopifyStatus": "draft",
+      "primaryImageExistsOnDisk": true,
+      "primaryImagePath": "assets/products/CAT-006/main.webp",
+      "flags": []
+    },
+    {
+      "sku": "CAT-007",
+      "title": "Burgundy Sunset",
+      "collection": "Mome Boutique",
+      "pillar": "Fashion",
+      "priceBDT": 1750,
+      "priceStatus": "reference",
+      "unit": "Dress Material",
+      "shopifyStatus": "draft",
+      "primaryImageExistsOnDisk": true,
+      "primaryImagePath": "assets/products/CAT-007/main.webp",
+      "flags": []
+    },
+    {
+      "sku": "CAT-008",
+      "title": "Navy Royal Bloom",
+      "collection": "Zam Zam Swiss Lawn",
+      "pillar": "Fashion",
+      "priceBDT": 1750,
+      "priceStatus": "reference",
+      "unit": "Unstitched 3-Piece",
+      "shopifyStatus": "draft",
+      "primaryImageExistsOnDisk": true,
+      "primaryImagePath": "assets/products/CAT-008/main.webp",
+      "flags": [
+        "Has optional illustrative aiStylingPreview asset (excluded as primary garment proof)"
+      ]
+    },
+    {
+      "sku": "CAT-009",
+      "title": "Autumn Floral Elegance",
+      "collection": "Zam Zam Swiss Lawn",
+      "pillar": "Fashion",
+      "priceBDT": 1700,
+      "priceStatus": "reference",
+      "unit": "Unstitched 3-Piece",
+      "shopifyStatus": "draft",
+      "primaryImageExistsOnDisk": true,
+      "primaryImagePath": "assets/products/CAT-009/main.webp",
+      "flags": [
+        "Has optional illustrative aiStylingPreview asset (excluded as primary garment proof)"
+      ]
+    },
+    {
+      "sku": "CAT-010",
+      "title": "Midnight Teal Heritage",
+      "collection": "Zam Zam Swiss Lawn",
+      "pillar": "Fashion",
+      "priceBDT": 1650,
+      "priceStatus": "reference",
+      "unit": "Unstitched 3-Piece",
+      "shopifyStatus": "draft",
+      "primaryImageExistsOnDisk": true,
+      "primaryImagePath": "assets/products/CAT-010/main.webp",
+      "flags": [
+        "Has optional illustrative aiStylingPreview asset (excluded as primary garment proof)"
+      ]
+    },
+    {
+      "sku": "CAT-011",
+      "title": "Olive Garden Bloom",
+      "collection": "Zam Zam Swiss Lawn",
+      "pillar": "Fashion",
+      "priceBDT": 1850,
+      "priceStatus": "reference",
+      "unit": "Unstitched 3-Piece",
+      "shopifyStatus": "draft",
+      "primaryImageExistsOnDisk": true,
+      "primaryImagePath": "assets/products/CAT-011/main.webp",
+      "flags": [
+        "Has optional illustrative aiStylingPreview asset (excluded as primary garment proof)"
+      ]
+    },
+    {
+      "sku": "CAT-012",
+      "title": "Coral Geometric Bloom",
+      "collection": "Zam Zam Swiss Lawn",
+      "pillar": "Fashion",
+      "priceBDT": 1800,
+      "priceStatus": "reference",
+      "unit": "Unstitched 3-Piece",
+      "shopifyStatus": "draft",
+      "primaryImageExistsOnDisk": true,
+      "primaryImagePath": "assets/products/CAT-012/main.webp",
+      "flags": [
+        "Price discrepancy flagged for seller approval (kept provisional reference price)",
+        "Has optional illustrative aiStylingPreview asset (excluded as primary garment proof)"
+      ]
+    },
+    {
+      "sku": "CAT-013",
+      "title": "Crimson Floral Mosaic",
+      "collection": "Zam Zam Swiss Lawn",
+      "pillar": "Fashion",
+      "priceBDT": 1650,
+      "priceStatus": "reference",
+      "unit": "Unstitched 3-Piece",
+      "shopifyStatus": "draft",
+      "primaryImageExistsOnDisk": true,
+      "primaryImagePath": "assets/products/CAT-013/main.webp",
+      "flags": [
+        "Price discrepancy flagged for seller approval (kept provisional reference price)",
+        "Has optional illustrative aiStylingPreview asset (excluded as primary garment proof)"
+      ]
+    },
+    {
+      "sku": "CAT-014",
+      "title": "Golden Mustard Mirror Elegance",
+      "collection": "Cotton Mirror & Embroidery",
+      "pillar": "Fashion",
+      "priceBDT": 2050,
+      "priceStatus": "reference",
+      "unit": "Cotton 3-Piece",
+      "shopifyStatus": "draft",
+      "primaryImageExistsOnDisk": true,
+      "primaryImagePath": "assets/products/CAT-014/main.webp",
+      "flags": [
+        "Has optional illustrative aiStylingPreview asset (excluded as primary garment proof)"
+      ]
+    },
+    {
+      "sku": "CAT-015",
+      "title": "Midnight Black Ethnic Charm",
+      "collection": "Cotton Mirror & Embroidery",
+      "pillar": "Fashion",
+      "priceBDT": 2150,
+      "priceStatus": "reference",
+      "unit": "Cotton 3-Piece",
+      "shopifyStatus": "draft",
+      "primaryImageExistsOnDisk": true,
+      "primaryImagePath": "assets/products/CAT-015/main.webp",
+      "flags": [
+        "Has optional illustrative aiStylingPreview asset (excluded as primary garment proof)"
+      ]
+    },
+    {
+      "sku": "CAT-016",
+      "title": "Fuchsia Bloom Aqua Delight",
+      "collection": "Cotton Mirror & Embroidery",
+      "pillar": "Fashion",
+      "priceBDT": 1950,
+      "priceStatus": "reference",
+      "unit": "Cotton 3-Piece",
+      "shopifyStatus": "draft",
+      "primaryImageExistsOnDisk": true,
+      "primaryImagePath": "assets/products/CAT-016/main.webp",
+      "flags": [
+        "Has optional illustrative aiStylingPreview asset (excluded as primary garment proof)"
+      ]
+    },
+    {
+      "sku": "CAT-017",
+      "title": "Electric Blue Mirror Blossom",
+      "collection": "Cotton Mirror & Embroidery",
+      "pillar": "Fashion",
+      "priceBDT": 2250,
+      "priceStatus": "reference",
+      "unit": "Cotton 3-Piece",
+      "shopifyStatus": "draft",
+      "primaryImageExistsOnDisk": true,
+      "primaryImagePath": "assets/products/CAT-017/main.webp",
+      "flags": [
+        "Has optional illustrative aiStylingPreview asset (excluded as primary garment proof)"
+      ]
+    },
+    {
+      "sku": "CAT-018",
+      "title": "Sand Beige Floral Grace",
+      "collection": "Cotton Mirror & Embroidery",
+      "pillar": "Fashion",
+      "priceBDT": 2450,
+      "priceStatus": "reference",
+      "unit": "Cotton 3-Piece",
+      "shopifyStatus": "draft",
+      "primaryImageExistsOnDisk": true,
+      "primaryImagePath": "assets/products/CAT-018/main.webp",
+      "flags": [
+        "Has optional illustrative aiStylingPreview asset (excluded as primary garment proof)"
+      ]
+    },
+    {
+      "sku": "FT-HM-001",
+      "title": "Lavender Rose",
+      "collection": "Decorative Mirrors",
+      "pillar": "Accessories",
+      "priceBDT": 499,
+      "priceStatus": "suggested",
+      "unit": "per mirror",
+      "shopifyStatus": "draft",
+      "primaryImageExistsOnDisk": true,
+      "primaryImagePath": "assets/products/FT-HM-001/main.webp",
+      "flags": []
+    },
+    {
+      "sku": "FT-HM-002",
+      "title": "Golden Marigold",
+      "collection": "Decorative Mirrors",
+      "pillar": "Accessories",
+      "priceBDT": 499,
+      "priceStatus": "suggested",
+      "unit": "per mirror",
+      "shopifyStatus": "draft",
+      "primaryImageExistsOnDisk": true,
+      "primaryImagePath": "assets/products/FT-HM-002/main.webp",
+      "flags": []
+    },
+    {
+      "sku": "FT-HM-003",
+      "title": "Crimson Heritage",
+      "collection": "Decorative Mirrors",
+      "pillar": "Accessories",
+      "priceBDT": 499,
+      "priceStatus": "suggested",
+      "unit": "per mirror",
+      "shopifyStatus": "draft",
+      "primaryImageExistsOnDisk": true,
+      "primaryImagePath": "assets/products/FT-HM-003/main.webp",
+      "flags": []
+    },
+    {
+      "sku": "FT-HM-004",
+      "title": "Royal Plum",
+      "collection": "Decorative Mirrors",
+      "pillar": "Accessories",
+      "priceBDT": 499,
+      "priceStatus": "suggested",
+      "unit": "per mirror",
+      "shopifyStatus": "draft",
+      "primaryImageExistsOnDisk": true,
+      "primaryImagePath": "assets/products/FT-HM-004/main.webp",
+      "flags": []
+    },
+    {
+      "sku": "FT-HM-005",
+      "title": "Teal Bloom",
+      "collection": "Decorative Mirrors",
+      "pillar": "Accessories",
+      "priceBDT": 499,
+      "priceStatus": "suggested",
+      "unit": "per mirror",
+      "shopifyStatus": "draft",
+      "primaryImageExistsOnDisk": true,
+      "primaryImagePath": "assets/products/FT-HM-005/main.webp",
+      "flags": []
+    },
+    {
+      "sku": "FT-JWL-001",
+      "title": "Indigo Folk Relief Set",
+      "collection": "Pendants & Jewelry",
+      "pillar": "Accessories",
+      "priceBDT": 699,
+      "priceStatus": "suggested",
+      "unit": "pictured jewelry grouping",
+      "shopifyStatus": "draft",
+      "primaryImageExistsOnDisk": true,
+      "primaryImagePath": "assets/products/FT-JWL-001/main.webp",
+      "flags": [
+        "Verify exact included pieces in pictured jewelry grouping prior to publishing"
+      ]
+    },
+    {
+      "sku": "FT-JWL-002",
+      "title": "Saffron Folk Relief Set",
+      "collection": "Pendants & Jewelry",
+      "pillar": "Accessories",
+      "priceBDT": 649,
+      "priceStatus": "suggested",
+      "unit": "pictured jewelry grouping",
+      "shopifyStatus": "draft",
+      "primaryImageExistsOnDisk": true,
+      "primaryImagePath": "assets/products/FT-JWL-002/main.webp",
+      "flags": [
+        "Verify exact included pieces in pictured jewelry grouping prior to publishing"
+      ]
+    },
+    {
+      "sku": "FT-JWL-003",
+      "title": "Wildflower Bouquet Pendant",
+      "collection": "Pendants & Jewelry",
+      "pillar": "Accessories",
+      "priceBDT": 349,
+      "priceStatus": "suggested",
+      "unit": "1 pendant necklace",
+      "shopifyStatus": "draft",
+      "primaryImageExistsOnDisk": true,
+      "primaryImagePath": "assets/products/FT-JWL-003/main.webp",
+      "flags": []
+    },
+    {
+      "sku": "FT-JWL-004",
+      "title": "Crimson Mandala Pendant",
+      "collection": "Pendants & Jewelry",
+      "pillar": "Accessories",
+      "priceBDT": 349,
+      "priceStatus": "suggested",
+      "unit": "1 pendant necklace",
+      "shopifyStatus": "draft",
+      "primaryImageExistsOnDisk": true,
+      "primaryImagePath": "assets/products/FT-JWL-004/main.webp",
+      "flags": []
+    },
+    {
+      "sku": "FT-JWL-005",
+      "title": "Carnival Sunflower Set",
+      "collection": "Pendants & Jewelry",
+      "pillar": "Accessories",
+      "priceBDT": 699,
+      "priceStatus": "suggested",
+      "unit": "pictured jewelry grouping",
+      "shopifyStatus": "draft",
+      "primaryImageExistsOnDisk": true,
+      "primaryImagePath": "assets/products/FT-JWL-005/main.webp",
+      "flags": [
+        "Verify exact included pieces in pictured jewelry grouping prior to publishing"
+      ]
+    },
+    {
+      "sku": "FT-JWL-006",
+      "title": "Scarlet Blossom Pendant",
+      "collection": "Pendants & Jewelry",
+      "pillar": "Accessories",
+      "priceBDT": 349,
+      "priceStatus": "suggested",
+      "unit": "1 pendant necklace",
+      "shopifyStatus": "draft",
+      "primaryImageExistsOnDisk": true,
+      "primaryImagePath": "assets/products/FT-JWL-006/main.webp",
+      "flags": []
+    },
+    {
+      "sku": "FT-JWL-007",
+      "title": "Paisley Folk Drop",
+      "collection": "Pendants & Jewelry",
+      "pillar": "Accessories",
+      "priceBDT": 399,
+      "priceStatus": "suggested",
+      "unit": "1 pendant necklace",
+      "shopifyStatus": "draft",
+      "primaryImageExistsOnDisk": true,
+      "primaryImagePath": "assets/products/FT-JWL-007/main.webp",
+      "flags": []
+    },
+    {
+      "sku": "FT-JWL-008",
+      "title": "Golden Jasmine Garland",
+      "collection": "Pendants & Jewelry",
+      "pillar": "Accessories",
+      "priceBDT": 349,
+      "priceStatus": "suggested",
+      "unit": "1 pendant necklace",
+      "shopifyStatus": "draft",
+      "primaryImageExistsOnDisk": true,
+      "primaryImagePath": "assets/products/FT-JWL-008/main.webp",
+      "flags": []
+    },
+    {
+      "sku": "FT-JWL-009",
+      "title": "Ruby Sunburst Pendant",
+      "collection": "Pendants & Jewelry",
+      "pillar": "Accessories",
+      "priceBDT": 329,
+      "priceStatus": "suggested",
+      "unit": "1 pendant necklace",
+      "shopifyStatus": "draft",
+      "primaryImageExistsOnDisk": true,
+      "primaryImagePath": "assets/products/FT-JWL-009/main.webp",
+      "flags": []
+    },
+    {
+      "sku": "FT-JWL-010",
+      "title": "Heritage Rickshaw Pendant",
+      "collection": "Pendants & Jewelry",
+      "pillar": "Accessories",
+      "priceBDT": 449,
+      "priceStatus": "suggested",
+      "unit": "1 pendant necklace",
+      "shopifyStatus": "draft",
+      "primaryImageExistsOnDisk": true,
+      "primaryImagePath": "assets/products/FT-JWL-010/main.webp",
+      "flags": []
+    },
+    {
+      "sku": "FT-JWL-011",
+      "title": "Azure Lace Square",
+      "collection": "Pendants & Jewelry",
+      "pillar": "Accessories",
+      "priceBDT": 359,
+      "priceStatus": "suggested",
+      "unit": "1 pendant necklace",
+      "shopifyStatus": "draft",
+      "primaryImageExistsOnDisk": true,
+      "primaryImagePath": "assets/products/FT-JWL-011/main.webp",
+      "flags": []
+    },
+    {
+      "sku": "FT-JWL-012",
+      "title": "Kaleido Mirror Bloom",
+      "collection": "Pendants & Jewelry",
+      "pillar": "Accessories",
+      "priceBDT": 399,
+      "priceStatus": "suggested",
+      "unit": "1 pendant necklace",
+      "shopifyStatus": "draft",
+      "primaryImageExistsOnDisk": true,
+      "primaryImagePath": "assets/products/FT-JWL-012/main.webp",
+      "flags": []
+    },
+    {
+      "sku": "FT-JWL-013",
+      "title": "Turquoise Pinwheel",
+      "collection": "Pendants & Jewelry",
+      "pillar": "Accessories",
+      "priceBDT": 389,
+      "priceStatus": "suggested",
+      "unit": "1 pendant necklace",
+      "shopifyStatus": "draft",
+      "primaryImageExistsOnDisk": true,
+      "primaryImagePath": "assets/products/FT-JWL-013/main.webp",
+      "flags": []
+    },
+    {
+      "sku": "FT-JWL-014",
+      "title": "Violet Garden Medallion",
+      "collection": "Pendants & Jewelry",
+      "pillar": "Accessories",
+      "priceBDT": 379,
+      "priceStatus": "suggested",
+      "unit": "1 pendant necklace",
+      "shopifyStatus": "draft",
+      "primaryImageExistsOnDisk": true,
+      "primaryImagePath": "assets/products/FT-JWL-014/main.webp",
+      "flags": []
+    },
+    {
+      "sku": "FT-JWL-015",
+      "title": "Cocoa Crosshatch Pendant",
+      "collection": "Pendants & Jewelry",
+      "pillar": "Accessories",
+      "priceBDT": 299,
+      "priceStatus": "suggested",
+      "unit": "1 pendant necklace",
+      "shopifyStatus": "draft",
+      "primaryImageExistsOnDisk": true,
+      "primaryImagePath": "assets/products/FT-JWL-015/main.webp",
+      "flags": []
+    },
+    {
+      "sku": "FT-JWL-016",
+      "title": "Spring Leaf Pendant",
+      "collection": "Pendants & Jewelry",
+      "pillar": "Accessories",
+      "priceBDT": 329,
+      "priceStatus": "suggested",
+      "unit": "1 pendant necklace",
+      "shopifyStatus": "draft",
+      "primaryImageExistsOnDisk": true,
+      "primaryImagePath": "assets/products/FT-JWL-016/main.webp",
+      "flags": []
+    },
+    {
+      "sku": "FT-JWL-017",
+      "title": "Midnight Shell Fringe",
+      "collection": "Pendants & Jewelry",
+      "pillar": "Accessories",
+      "priceBDT": 379,
+      "priceStatus": "suggested",
+      "unit": "1 pendant necklace",
+      "shopifyStatus": "draft",
+      "primaryImageExistsOnDisk": true,
+      "primaryImagePath": "assets/products/FT-JWL-017/main.webp",
+      "flags": []
+    },
+    {
+      "sku": "FT-JWL-018",
+      "title": "Aqua Daisy Bloom",
+      "collection": "Pendants & Jewelry",
+      "pillar": "Accessories",
+      "priceBDT": 349,
+      "priceStatus": "suggested",
+      "unit": "1 pendant necklace",
+      "shopifyStatus": "draft",
+      "primaryImageExistsOnDisk": true,
+      "primaryImagePath": "assets/products/FT-JWL-018/main.webp",
+      "flags": []
+    },
+    {
+      "sku": "FT-JWL-019",
+      "title": "Marigold Sunflower Pendant",
+      "collection": "Pendants & Jewelry",
+      "pillar": "Accessories",
+      "priceBDT": 329,
+      "priceStatus": "suggested",
+      "unit": "1 pendant necklace",
+      "shopifyStatus": "draft",
+      "primaryImageExistsOnDisk": true,
+      "primaryImagePath": "assets/products/FT-JWL-019/main.webp",
+      "flags": []
+    },
+    {
+      "sku": "FT-BA-001",
+      "title": "Painted Bangle Harmony Selection",
+      "collection": "Bangles & Accessories",
+      "pillar": "Accessories",
+      "priceBDT": 219,
+      "priceStatus": "suggested",
+      "unit": "per bangle",
+      "shopifyStatus": "draft",
+      "primaryImageExistsOnDisk": true,
+      "primaryImagePath": "assets/products/FT-BA-001/main.webp",
+      "flags": [
+        "Selling unit strictly 1 chosen bangle (not full photographed tray)"
+      ]
+    },
+    {
+      "sku": "FT-BA-002",
+      "title": "Noir Silver-Tone Bead Bangles",
+      "collection": "Bangles & Accessories",
+      "pillar": "Accessories",
+      "priceBDT": 479,
+      "priceStatus": "suggested",
+      "unit": "pair of 2 bangles",
+      "shopifyStatus": "draft",
+      "primaryImageExistsOnDisk": true,
+      "primaryImagePath": "assets/products/FT-BA-002/main.webp",
+      "flags": []
+    },
+    {
+      "sku": "FT-BA-003",
+      "title": "Sunburst Folk Accent Bangle",
+      "collection": "Bangles & Accessories",
+      "pillar": "Accessories",
+      "priceBDT": 449,
+      "priceStatus": "suggested",
+      "unit": "per bangle",
+      "shopifyStatus": "draft",
+      "primaryImageExistsOnDisk": true,
+      "primaryImagePath": "assets/products/FT-BA-003/main.webp",
+      "flags": []
+    },
+    {
+      "sku": "FT-BA-004",
+      "title": "Blush Beaded Stitch Trio",
+      "collection": "Bangles & Accessories",
+      "pillar": "Accessories",
+      "priceBDT": 549,
+      "priceStatus": "suggested",
+      "unit": "3 pictured",
+      "shopifyStatus": "draft",
+      "primaryImageExistsOnDisk": true,
+      "primaryImagePath": "assets/products/FT-BA-004/main.webp",
+      "flags": []
+    },
+    {
+      "sku": "FT-BA-005",
+      "title": "Color Pop Stitch Trio",
+      "collection": "Bangles & Accessories",
+      "pillar": "Accessories",
+      "priceBDT": 549,
+      "priceStatus": "suggested",
+      "unit": "3 pictured",
+      "shopifyStatus": "draft",
+      "primaryImageExistsOnDisk": true,
+      "primaryImagePath": "assets/products/FT-BA-005/main.webp",
+      "flags": []
+    },
+    {
+      "sku": "FT-BA-006",
+      "title": "Midnight Bloom Bangles",
+      "collection": "Bangles & Accessories",
+      "pillar": "Accessories",
+      "priceBDT": 599,
+      "priceStatus": "suggested",
+      "unit": "3 pictured",
+      "shopifyStatus": "draft",
+      "primaryImageExistsOnDisk": true,
+      "primaryImagePath": "assets/products/FT-BA-006/main.webp",
+      "flags": []
+    },
+    {
+      "sku": "FT-BA-007",
+      "title": "Daisy Sky Floral Pair",
+      "collection": "Bangles & Accessories",
+      "pillar": "Accessories",
+      "priceBDT": 399,
+      "priceStatus": "suggested",
+      "unit": "2 pictured",
+      "shopifyStatus": "draft",
+      "primaryImageExistsOnDisk": true,
+      "primaryImagePath": "assets/products/FT-BA-007/main.webp",
+      "flags": []
+    },
+    {
+      "sku": "FT-BA-008",
+      "title": "Sunset Bloom Bangles",
+      "collection": "Bangles & Accessories",
+      "pillar": "Accessories",
+      "priceBDT": 399,
+      "priceStatus": "suggested",
+      "unit": "2 pictured",
+      "shopifyStatus": "draft",
+      "primaryImageExistsOnDisk": true,
+      "primaryImagePath": "assets/products/FT-BA-008/main.webp",
+      "flags": []
+    },
+    {
+      "sku": "FT-BA-009",
+      "title": "Everyday Thread Luxe Trio",
+      "collection": "Bangles & Accessories",
+      "pillar": "Accessories",
+      "priceBDT": 499,
+      "priceStatus": "suggested",
+      "unit": "3 pictured",
+      "shopifyStatus": "draft",
+      "primaryImageExistsOnDisk": true,
+      "primaryImagePath": "assets/products/FT-BA-009/main.webp",
+      "flags": []
+    },
+    {
+      "sku": "FT-BA-010",
+      "title": "Sage Charm Stitch Trio",
+      "collection": "Bangles & Accessories",
+      "pillar": "Accessories",
+      "priceBDT": 549,
+      "priceStatus": "suggested",
+      "unit": "3 pictured",
+      "shopifyStatus": "draft",
+      "primaryImageExistsOnDisk": true,
+      "primaryImagePath": "assets/products/FT-BA-010/main.webp",
+      "flags": []
+    },
+    {
+      "sku": "FT-BA-011",
+      "title": "Carved Flora Colorway Pair",
+      "collection": "Bangles & Accessories",
+      "pillar": "Accessories",
+      "priceBDT": 449,
+      "priceStatus": "suggested",
+      "unit": "per pair",
+      "shopifyStatus": "draft",
+      "primaryImageExistsOnDisk": true,
+      "primaryImagePath": "assets/products/FT-BA-011/main.webp",
+      "flags": [
+        "Selling unit strictly 1 chosen colorway pair (2 bangles)"
+      ]
+    }
+  ]
+}

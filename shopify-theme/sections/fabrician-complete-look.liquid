@@ -1,0 +1,131 @@
+{%- liquid
+  assign look_products = section.settings.products
+  if look_products == blank and product != blank
+    assign look_products = product.metafields.custom.complementary_products.value
+  endif
+-%}
+
+{%- if look_products != blank -%}
+<section
+  class="fab-section color-{{ section.settings.color_scheme }}"
+  data-fabrician-complete-look
+  aria-labelledby="CompleteLookHeading-{{ section.id }}"
+>
+  <div class="fab-container">
+    <div style="display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:1rem; margin-bottom:1.5rem;">
+      <div>
+        {%- if section.settings.eyebrow != blank -%}
+          <span class="fab-eyebrow">{{ section.settings.eyebrow | escape }}</span>
+        {%- endif -%}
+        <h2 id="CompleteLookHeading-{{ section.id }}" class="fab-heading-display">
+          {{ section.settings.heading | escape }}
+        </h2>
+      </div>
+
+      <button type="button" class="fab-btn-pill fab-btn-pill--primary" data-look-add-all>
+        {{ section.settings.add_all_label | escape }}
+      </button>
+    </div>
+
+    <div class="fab-look-grid">
+      {%- for item in look_products limit: 3 -%}
+        {%- assign v = item.selected_or_first_available_variant -%}
+        <div class="fab-look-item" data-look-item>
+          <a href="{{ item.url }}" style="aspect-ratio: 4 / 5; overflow: hidden; display:block; background: var(--fab-pale-mist);">
+            {%- if item.featured_media != blank -%}
+              {{ item.featured_media | image_url: width: 700 | image_tag: loading: 'lazy', widths: '320, 560, 700', style: 'width:100%;height:100%;object-fit:cover;', alt: item.title }}
+            {%- endif -%}
+          </a>
+
+          {%- render 'fabrician-brand-badge', product: item -%}
+
+          <label style="display:flex; align-items:flex-start; gap:0.5rem; cursor:pointer; font-weight:600;">
+            <input
+              type="checkbox"
+              data-look-include
+              data-variant-id="{{ v.id }}"
+              data-available="{{ v.available }}"
+              data-title="{{ item.title | escape }}"
+              {% if v.available %}checked{% else %}disabled{% endif %}
+            >
+            <span>{{ item.title | escape }}</span>
+          </label>
+
+          <div style="font-size:0.9375rem;">
+            {{ v.price | money }}
+            {%- if item.metafields.custom.selling_unit.value != blank -%}
+              <span style="font-size:0.75rem; opacity:0.72;"> · {{ item.metafields.custom.selling_unit.value | escape }}</span>
+            {%- endif -%}
+          </div>
+
+          {%- unless item.has_only_default_variant -%}
+            <select
+              data-variant-select
+              aria-label="{{ item.title | escape }}"
+              style="padding: 0.45rem; border: 1px solid rgba(4,17,22,0.25); background:#fff; font-size:0.8125rem;"
+            >
+              {%- for variant in item.variants -%}
+                <option
+                  value="{{ variant.id }}"
+                  data-available="{{ variant.available }}"
+                  {% if variant.id == v.id %}selected{% endif %}
+                  {% unless variant.available %}disabled{% endunless %}
+                >
+                  {{ variant.title | escape }} — {{ variant.price | money }}{% unless variant.available %} ({{ 'products.product.sold_out' | t }}){% endunless %}
+                </option>
+              {%- endfor -%}
+            </select>
+          {%- endunless -%}
+        </div>
+      {%- endfor -%}
+    </div>
+
+    <div data-look-status hidden></div>
+  </div>
+</section>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "Complete the Look",
+  "tag": "section",
+  "class": "section-fabrician-complete-look",
+  "settings": [
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow",
+      "default": "Cross-Brand Pairing"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Complete the Look"
+    },
+    {
+      "type": "product_list",
+      "id": "products",
+      "label": "Curated pairing products",
+      "limit": 3
+    },
+    {
+      "type": "text",
+      "id": "add_all_label",
+      "label": "Bulk add button label",
+      "default": "Add Selected Pieces to Bag"
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "Color scheme",
+      "default": "scheme-1"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Complete the Look"
+    }
+  ]
+}
+{% endschema %}

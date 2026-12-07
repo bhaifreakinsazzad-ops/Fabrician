@@ -1,0 +1,57 @@
+{
+  "sections": {
+    "campaign_hero": {
+      "type": "fabrician-campaign-hero",
+      "settings": {
+        "eyebrow": "Seasonal Release",
+        "headline": "Many Identities. One Extraordinary Fashion House.",
+        "subheadline": "Discover expressive fashion, curated lifestyle pieces, and authentic Bangladeshi craftsmanship with transparent pricing and direct Shopify checkout.",
+        "cta_label": "Explore the Release",
+        "color_scheme": "scheme-1"
+      }
+    },
+    "campaign_gallery": {
+      "type": "fabrician-living-gallery",
+      "blocks": {
+        "tab_release": {
+          "type": "collection_tab",
+          "settings": {
+            "tab_label": "Campaign Collection",
+            "collection": "all"
+          }
+        }
+      },
+      "block_order": ["tab_release"],
+      "settings": {
+        "eyebrow": "Shop the Campaign",
+        "heading": "Featured Pieces",
+        "products_limit": 8,
+        "color_scheme": "scheme-1"
+      }
+    },
+    "campaign_trust": {
+      "type": "fabrician-trust-bar",
+      "blocks": {
+        "c1": {
+          "type": "assurance",
+          "settings": {
+            "title": "Transparent Selling Units",
+            "body": "Clear per-piece, per-pair, and unstitched fabric specifications on every listing."
+          }
+        },
+        "c2": {
+          "type": "assurance",
+          "settings": {
+            "title": "Verified Delivery Zones",
+            "body": "Exact shipping charges calculated transparently at checkout."
+          }
+        }
+      },
+      "block_order": ["c1", "c2"],
+      "settings": {
+        "color_scheme": "scheme-4"
+      }
+    }
+  },
+  "order": ["campaign_hero", "campaign_gallery", "campaign_trust"]
+}
