@@ -1,0 +1,105 @@
+@import "tailwindcss";
+
+:root {
+  --font-heading: 'Merriweather Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: 'Assistant', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Scheme 1: Crisp White Canvas */
+  --s1-bg: #FFFFFF;
+  --s1-fg: #041116;
+  --s1-heading: #000000;
+  --s1-primary: #104556;
+  --s1-primary-hover: #041116;
+  --s1-border: #eef4f6;
+  --s1-btn-bg: #104556;
+  --s1-btn-text: #eef4f6;
+  --s1-btn-hover: #434d70;
+
+  /* Scheme 2: Deep Charcoal Editorial */
+  --s2-bg: #121212;
+  --s2-fg: #eef4f6;
+  --s2-heading: #ffffff;
+  --s2-primary: #cddfe5;
+  --s2-btn-bg: #cddfe5;
+  --s2-btn-text: #041116;
+  --s2-btn-hover: #add8e6;
+
+  /* Scheme 3: Ice Blue Atelier (Footer) */
+  --s3-bg: #add8e6;
+  --s3-fg: #041116;
+  --s3-heading: #000000;
+  --s3-primary: #090b11;
+  --s3-btn-bg: #343c56;
+  --s3-btn-text: #f0f1f4;
+
+  /* Scheme 4: Pale Mist Band */
+  --s4-bg: #e1edf5;
+  --s4-fg: rgba(0, 0, 0, 0.81);
+  --s4-heading: #000000;
+
+  /* Scheme 5: Sale Badge */
+  --s5-bg: #333333;
+  --s5-fg: #ffffff;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-body);
+    color: var(--s1-fg);
+    background-color: var(--s1-bg);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, .font-heading {
+    font-family: var(--font-heading);
+  }
+}
+
+.btn-fabrician-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 37px;
+  padding: 0.8rem 2rem;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  transition: background-color 180ms ease, color 180ms ease, transform 180ms ease;
+  cursor: pointer;
+}
+
+.btn-fabrician-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 37px;
+  border: 1px solid currentColor;
+  padding: 0.75rem 1.75rem;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  background: transparent;
+  transition: background-color 180ms ease, color 180ms ease;
+  cursor: pointer;
+}
+
+.page-width {
+  width: 100%;
+  max-width: 1440px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: clamp(1.25rem, 3.5vw, 3.5rem);
+  padding-right: clamp(1.25rem, 3.5vw, 3.5rem);
+}
+
+.swatch-dot {
+  width: 24px;
+  height: 24px;
+  border-radius: 24px;
+  transition: transform 150ms ease, box-shadow 150ms ease;
+}
+
+.swatch-dot[data-selected="true"] {
+  box-shadow: 0 0 0 2px #ffffff, 0 0 0 3.5px #000000;
+  transform: scale(1.05);
+}
