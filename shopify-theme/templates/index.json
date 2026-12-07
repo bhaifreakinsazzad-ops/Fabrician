@@ -4,11 +4,11 @@
       "type": "fabrician-hero",
       "settings": {
         "fallback_asset": "fabrician-hero-future-woven.jpg",
-        "image_alt": "FABRICIAN architectural coat editorial — Made in Bangladesh",
-        "eyebrow": "Made in Bangladesh · The House of Many Identities",
+        "image_alt": "Fabrician editorial fashion concept",
+        "eyebrow": "FABRICIAN · The House of Many Identities",
         "heading": "future woven.",
         "is_h1": true,
-        "subheading": "Where Jamdani heritage inspires contemporary luxury, and every thread tells a story.",
+        "subheading": "Distinctive fashion and artisan collections, thoughtfully curated under one house.",
         "primary_label": "Explore the Collections",
         "primary_link": "shopify://collections/all",
         "secondary_label": "Discover Our Houses",
@@ -68,10 +68,26 @@
             "tab_label": "Featured",
             "collection": "all"
           }
+        },
+        "tab_fashion": {
+          "type": "collection_tab",
+          "settings": {
+            "tab_label": "Fashion",
+            "collection": "fashion"
+          }
+        },
+        "tab_accessories": {
+          "type": "collection_tab",
+          "settings": {
+            "tab_label": "Accessories",
+            "collection": "accessories"
+          }
         }
       },
       "block_order": [
-        "tab_featured"
+        "tab_featured",
+        "tab_fashion",
+        "tab_accessories"
       ],
       "settings": {
         "eyebrow": "Interactive Exhibition",
@@ -108,11 +124,11 @@
       "type": "fabrician-hero",
       "settings": {
         "fallback_asset": "fabrician-hero-woven-narratives.jpg",
-        "image_alt": "Draped raw silk and organic flax textile craft",
-        "eyebrow": "Bangladeshi Craftsmanship",
+        "image_alt": "Fabrician editorial textile concept",
+        "eyebrow": "Fashion & craftsmanship",
         "heading": "woven narratives",
         "is_h1": false,
-        "subheading": "Meticulously sourced natural fibers converge with architectural tailoring for quiet longevity.",
+        "subheading": "Discover expressive silhouettes, curated fashion and handcrafted accessories.",
         "primary_label": "Shop Featured Collection",
         "primary_link": "shopify://collections/all",
         "secondary_label": "Contact Atelier",
@@ -131,14 +147,14 @@
           "type": "assurance",
           "settings": {
             "title": "Authentic House Attribution",
-            "body": "Every garment and accessory discloses its exact selling unit, origin status, and house identity."
+            "body": "Explore each product's listed details, selling unit and brand."
           }
         },
         "item_2": {
           "type": "assurance",
           "settings": {
             "title": "Native Shopify Checkout",
-            "body": "Accurate delivery zones, order confirmations, and supported payment methods handled securely by Shopify."
+            "body": "Shipping and available payment methods are shown during Shopify checkout."
           }
         },
         "item_3": {

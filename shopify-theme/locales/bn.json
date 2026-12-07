@@ -76,7 +76,10 @@
     "remove": "Remove",
     "remove_discount": "Remove discount {{ code }}",
     "show_all_options": "Show all options",
-    "see_items": "পণ্য দেখুন",
+    "see_items": {
+      "one": "{{ count }}টি পণ্য দেখুন",
+      "other": "{{ count }}টি পণ্য দেখুন"
+    },
     "show_filters": "Filter",
     "show_less": "Show less",
     "show_more": "Show more",
@@ -356,6 +359,8 @@
     "previous_slide": "পূর্ববর্তী",
     "next_slide": "পরবর্তী",
     "added_to_bag": "ব্যাগে যোগ করা হয়েছে",
-    "select_collection_in_editor": "লাইভ পণ্য দেখতে শপিফাই থিম এডিটর থেকে কালেকশন নির্বাচন করুন।"
+    "select_collection_in_editor": "লাইভ পণ্য দেখতে শপিফাই থিম এডিটর থেকে কালেকশন নির্বাচন করুন।",
+    "select_available": "অন্তত একটি পণ্য নির্বাচন করুন।",
+    "selection_unavailable": "নির্বাচিত পণ্যটি পাওয়া যাচ্ছে না। নির্বাচন পরিবর্তন করুন।"
   }
 }

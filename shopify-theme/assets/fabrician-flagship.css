@@ -429,3 +429,16 @@
   font-size: clamp(2.5rem, 6vw, 4.75rem);
   line-height: 0.95;
 }
+
+/* Release hardening: native fallback forms, accessible gallery controls. */
+.fab-section [hidden] { display: none !important; }
+.fab-gallery-controls { display: flex; gap: .5rem; }
+.fab-gallery-price { font-size: .9375rem; }
+.fab-gallery-price s { opacity: .65; margin-inline-start: .4rem; }
+.fab-gallery-unit { font-size: .8rem; opacity: .8; }
+[data-fab-product-form] { display: grid; gap: .5rem; margin-block-start: auto; }
+[data-fab-product-form] select { width: 100%; padding: .6rem; font: inherit; border: 1px solid currentColor; color: inherit; background: var(--color-background, white); }
+[data-fab-product-form] button { width: 100%; font-size: .875rem; padding: .65rem 1rem; }
+[data-fab-product-form] button:disabled, [data-look-add-all]:disabled { opacity: .55; cursor: not-allowed; }
+[data-card-status]:empty, [data-look-status]:empty { display: none; }
+@media (prefers-reduced-motion: reduce) { .fab-living-track { scroll-behavior: auto !important; } }

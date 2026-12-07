@@ -28,8 +28,12 @@
         {%- for entry in sorted_brands -%}
           {%- assign is_ready = entry.launch_ready.value -%}
           {%- if is_ready == true -%}
-            {%- assign target_url = entry.landing_page.value.url | default: entry.featured_collection.value.url | default: routes.collections_url -%}
-            <a href="{{ target_url }}" class="fab-brand-card fab-focus-ring">
+            {%- assign target_url = entry.landing_page.value.url | default: entry.featured_collection.value.url
+            if target_url == blank
+              assign entry_handle = entry.brand_handle.value | handleize
+              assign target_url = pages[entry_handle].url | default: collections[entry_handle].url
+            endif -%}
+            {% if target_url != blank %}<a href="{{ target_url | escape }}" class="fab-brand-card fab-focus-ring">{% else %}<div class="fab-brand-card">{% endif %}
               <div class="fab-brand-card__media">
                 {%- if entry.hero_image.value != blank -%}
                   {{ entry.hero_image.value | image_url: width: 900 | image_tag: loading: 'lazy', widths: '360, 600, 900', alt: entry.brand_name.value }}
@@ -51,17 +55,20 @@
                   </p>
                 {%- endif -%}
                 <span style="margin-top: auto; font-size: 0.875rem; font-weight: 600; text-decoration: underline;">
-                  {{ 'fabrician.explore_house' | t }} →
+                  {% if target_url != blank %}{{ 'fabrician.explore_house' | t }} →{% endif %}
                 </span>
               </div>
-            </a>
+            {% if target_url != blank %}</a>{% else %}</div>{% endif %}
           {%- endif -%}
         {%- endfor -%}
       {%- else -%}
         {%- for block in section.blocks -%}
           {%- if block.settings.published -%}
-            {%- assign block_url = block.settings.link | default: block.settings.collection.url | default: routes.collections_url -%}
-            <a href="{{ block_url }}" class="fab-brand-card fab-focus-ring" {{ block.shopify_attributes }}>
+            {%- assign block_url = block.settings.link | default: block.settings.collection.url
+            if block_url contains '/pages/farizas-territory' and pages['farizas-territory'] == blank
+              assign block_url = collections['farizas-territory'].url
+            endif -%}
+            {% if block_url != blank %}<a href="{{ block_url | escape }}" class="fab-brand-card fab-focus-ring" {{ block.shopify_attributes }}>{% else %}<div class="fab-brand-card" {{ block.shopify_attributes }}>{% endif %}
               <div class="fab-brand-card__media">
                 {%- if block.settings.image != blank -%}
                   {{ block.settings.image | image_url: width: 900 | image_tag: loading: 'lazy', widths: '360, 600, 900', alt: block.settings.brand_name }}
@@ -92,10 +99,10 @@
                   </p>
                 {%- endif -%}
                 <span style="margin-top: auto; font-size: 0.875rem; font-weight: 600; text-decoration: underline;">
-                  {{ block.settings.cta_label | default: 'Explore the House' | escape }} →
+                  {% if block_url != blank %}{{ block.settings.cta_label | default: 'Explore the House' | escape }} →{% endif %}
                 </span>
               </div>
-            </a>
+            {% if block_url != blank %}</a>{% else %}</div>{% endif %}
           {%- endif -%}
         {%- endfor -%}
       {%- endif -%}

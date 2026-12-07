@@ -1,3 +1,16 @@
+{%- liquid
+  assign brand_handle = section.settings.brand_handle | handleize
+  assign brand_collection = section.settings.featured_collection | default: collections[brand_handle]
+  assign brand_page = pages[brand_handle]
+  assign primary_url = section.settings.primary_link | default: brand_collection.url | default: brand_page.url
+  if primary_url contains '/pages/farizas-territory' and pages['farizas-territory'] == blank
+    assign primary_url = brand_collection.url
+  endif
+  assign secondary_url = section.settings.secondary_link
+  if secondary_url contains '/pages/our-brands' and pages['our-brands'] == blank
+    assign secondary_url = routes.collections_url
+  endif
+-%}
 <section
   class="fab-section"
   data-brand-scope="{{ section.settings.brand_handle | escape }}"
@@ -10,7 +23,7 @@
           <div class="fab-house-logo-clearspace">
             {{ section.settings.logo | image_url: width: 420 | image_tag: loading: 'lazy', alt: section.settings.brand_name }}
           </div>
-        {%- elsif section.settings.use_fariza_logo_asset -%}
+        {%- elsif section.settings.use_fariza_logo_asset and brand_handle == 'farizas-territory' -%}
           <div class="fab-house-logo-clearspace">
             <img
               src="{{ 'farizas-territory-logo.webp' | asset_url }}"
@@ -28,9 +41,9 @@
           </span>
         {%- endif -%}
 
-        <h2 id="BrandEditorialHeading-{{ section.id }}" class="fab-heading-display fab-brand-heading">
+        {% if template.suffix == 'brand-farizas-territory' %}<h1 id="BrandEditorialHeading-{{ section.id }}" class="fab-heading-display fab-brand-heading">{% else %}<h2 id="BrandEditorialHeading-{{ section.id }}" class="fab-heading-display fab-brand-heading">{% endif %}
           {{ section.settings.heading | escape }}
-        </h2>
+        {% if template.suffix == 'brand-farizas-territory' %}</h1>{% else %}</h2>{% endif %}
 
         <div class="fab-house-feature__botanical">
           <div class="rte" style="font-size: 1rem; line-height: 1.65;">
@@ -39,17 +52,17 @@
         </div>
 
         <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.25rem;">
-          {%- if section.settings.primary_link != blank or section.settings.featured_collection != blank -%}
+          {%- if primary_url != blank -%}
             <a
-              href="{{ section.settings.primary_link | default: section.settings.featured_collection.url }}"
+              href="{{ primary_url | escape }}"
               class="fab-btn-pill fab-btn-pill--primary fab-brand-cta"
             >
               {{ section.settings.primary_label | escape }}
             </a>
           {%- endif -%}
-          {%- if section.settings.secondary_link != blank -%}
+          {%- if secondary_url != blank -%}
             <a
-              href="{{ section.settings.secondary_link }}"
+              href="{{ secondary_url | escape }}"
               class="fab-btn-pill fab-btn-pill--secondary"
             >
               {{ section.settings.secondary_label | escape }}
@@ -63,11 +76,11 @@
           <div style="aspect-ratio: 4 / 5; overflow: hidden;">
             {{ section.settings.image | image_url: width: 1100 | image_tag: loading: 'lazy', widths: '480, 760, 1100', style: 'width:100%;height:100%;object-fit:cover;', alt: section.settings.brand_name }}
           </div>
-        {%- elsif section.settings.featured_collection.image != blank -%}
+        {%- elsif brand_collection.image != blank -%}
           <div style="aspect-ratio: 4 / 5; overflow: hidden;">
-            {{ section.settings.featured_collection.image | image_url: width: 1100 | image_tag: loading: 'lazy', widths: '480, 760, 1100', style: 'width:100%;height:100%;object-fit:cover;', alt: section.settings.brand_name }}
+            {{ brand_collection.image | image_url: width: 1100 | image_tag: loading: 'lazy', widths: '480, 760, 1100', style: 'width:100%;height:100%;object-fit:cover;', alt: section.settings.brand_name }}
           </div>
-        {%- else -%}
+        {%- elsif section.settings.use_fariza_logo_asset and brand_handle == 'farizas-territory' -%}
           <div style="aspect-ratio: 4 / 3; display: flex; align-items: center; justify-content: center; padding: 2.5rem; border: 1px solid var(--brand-border, rgba(0,0,0,0.12));">
             <img
               src="{{ 'farizas-territory-logo.webp' | asset_url }}"

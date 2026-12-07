@@ -8,8 +8,8 @@
         "announcement_brand": {
           "type": "_announcement",
           "settings": {
-            "text": "FABRICIAN — Made in Bangladesh · The House of Many Identities",
-            "link": "/pages/our-brands",
+            "text": "FABRICIAN — The House of Many Identities",
+            "link": "shopify://collections/all",
             "font": "var(--font-body--family)",
             "font_size": "0.75rem",
             "weight": "500",
@@ -20,8 +20,8 @@
         "announcement_houses": {
           "type": "_announcement",
           "settings": {
-            "text": "Featured House: Fariza's Territory · Handcrafted Heritage & Textiles",
-            "link": "/pages/farizas-territory",
+            "text": "Discover curated fashion & artisan accessories",
+            "link": "shopify://collections/all",
             "font": "var(--font-body--family)",
             "font_size": "0.75rem",
             "weight": "500",
