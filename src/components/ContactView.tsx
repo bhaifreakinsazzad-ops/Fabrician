@@ -17,25 +17,25 @@ export function ContactView() {
   };
 
   return (
-    <div className="pt-24 pb-20 bg-white text-[#041116]">
+    <div className="pt-28 pb-20 bg-[#FAF8F4] text-[#141210]">
       <div className="page-width max-w-2xl mx-auto space-y-10">
         <div className="text-center space-y-4">
           <h1 className="font-heading text-3xl md:text-4xl font-bold text-black tracking-tight">
             Atelier &amp; Contact
           </h1>
-          <p className="text-base text-[#041116]/75 leading-relaxed">
+          <p className="text-base text-[#141210]/75 leading-relaxed">
             For bespoke textile inquiries, studio appointments, or garment care guidance, write to
             our atelier team directly.
           </p>
         </div>
 
         {sent ? (
-          <div className="bg-[#e1edf5] text-[#041116] p-8 text-center space-y-3">
-            <div className="w-10 h-10 rounded-full bg-[#104556] text-white mx-auto flex items-center justify-center">
+          <div className="bg-[#F2ECE1] text-[#141210] p-8 text-center space-y-3">
+            <div className="w-10 h-10 rounded-full bg-[#8C6423] text-white mx-auto flex items-center justify-center">
               <Check size={20} />
             </div>
             <h2 className="font-heading text-xl font-bold text-black">Message Received</h2>
-            <p className="text-sm text-[#041116]/80">
+            <p className="text-sm text-[#141210]/80">
               Our studio concierge will reply within one business day.
             </p>
           </div>
@@ -52,7 +52,7 @@ export function ContactView() {
                   value={name}
                   onChange={(e) => setName(e.target.value)}
                   placeholder="Your name"
-                  className="w-full border border-[#104556]/40 rounded-[8px] px-3.5 py-2.5 text-sm focus:outline-none focus:border-[#104556]"
+                  className="w-full border border-[#8C6423]/40 rounded-[8px] px-3.5 py-2.5 text-sm focus:outline-none focus:border-[#8C6423]"
                 />
               </div>
               <div className="space-y-1.5">
@@ -66,7 +66,7 @@ export function ContactView() {
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                   placeholder="you@domain.com"
-                  className="w-full border border-[#104556]/40 rounded-[8px] px-3.5 py-2.5 text-sm focus:outline-none focus:border-[#104556]"
+                  className="w-full border border-[#8C6423]/40 rounded-[8px] px-3.5 py-2.5 text-sm focus:outline-none focus:border-[#8C6423]"
                 />
               </div>
             </div>
@@ -82,13 +82,13 @@ export function ContactView() {
                 value={message}
                 onChange={(e) => setMessage(e.target.value)}
                 placeholder="Tell us about the garment or textile inquiry..."
-                className="w-full border border-[#104556]/40 rounded-[8px] px-3.5 py-2.5 text-sm focus:outline-none focus:border-[#104556]"
+                className="w-full border border-[#8C6423]/40 rounded-[8px] px-3.5 py-2.5 text-sm focus:outline-none focus:border-[#8C6423]"
               />
             </div>
 
             <button
               type="submit"
-              className="btn-fabrician-primary bg-[#104556] text-[#eef4f6] hover:bg-[#434d70]"
+              className="btn-fabrician-primary bg-[#8C6423] text-[#E8E0D2] hover:bg-[#23170D]"
             >
               Send inquiry
             </button>

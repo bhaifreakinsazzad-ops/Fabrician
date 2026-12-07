@@ -24,7 +24,7 @@ export function QuickAddModal() {
       onClick={() => setQuickAddProduct(null)}
     >
       <div
-        className="bg-white text-[#041116] max-w-lg w-full p-6 rounded-[4px] shadow-2xl space-y-5"
+        className="bg-[#FAF8F4] text-[#141210] max-w-lg w-full p-6 rounded-[4px] shadow-2xl space-y-5"
         onClick={(e) => e.stopPropagation()}
       >
         <div className="flex items-start justify-between gap-4">
@@ -33,11 +33,11 @@ export function QuickAddModal() {
               src={activeSwatch.image}
               alt={quickAddProduct.title}
               referrerPolicy="no-referrer"
-              className="w-20 h-24 object-cover bg-[#f5f7f8]"
+              className="w-20 h-24 object-cover bg-[#F2ECE1]"
             />
             <div>
               <h3 className="font-heading text-lg font-bold text-black">{quickAddProduct.title}</h3>
-              <p className="text-sm font-medium text-[#104556] mt-0.5">
+              <p className="text-sm font-medium text-[#8C6423] mt-0.5">
                 {formatPrice(quickAddProduct.price)}
               </p>
               <button
@@ -47,7 +47,7 @@ export function QuickAddModal() {
                   setQuickAddProduct(null);
                   navigate({ page: 'product', handle });
                 }}
-                className="text-xs underline text-[#041116]/70 hover:text-black mt-1 cursor-pointer"
+                className="text-xs underline text-[#141210]/70 hover:text-black mt-1 cursor-pointer"
               >
                 View full details
               </button>
@@ -58,7 +58,7 @@ export function QuickAddModal() {
             type="button"
             aria-label="Close quick add"
             onClick={() => setQuickAddProduct(null)}
-            className="p-1 text-[#041116]/60 hover:text-black cursor-pointer"
+            className="p-1 text-[#141210]/60 hover:text-black cursor-pointer"
           >
             <X size={18} />
           </button>
@@ -66,7 +66,7 @@ export function QuickAddModal() {
 
         <div className="space-y-2">
           <div className="flex justify-between text-xs">
-            <span className="uppercase tracking-wider text-[#041116]/70">Color</span>
+            <span className="uppercase tracking-wider text-[#141210]/70">Color</span>
             <span className="font-medium">{activeSwatch.name}</span>
           </div>
           <div className="flex items-center gap-2.5">
@@ -85,7 +85,7 @@ export function QuickAddModal() {
         </div>
 
         <div className="space-y-2">
-          <span className="block text-xs uppercase tracking-wider text-[#041116]/70">Size</span>
+          <span className="block text-xs uppercase tracking-wider text-[#141210]/70">Size</span>
           <div
             className="grid gap-2"
             style={{
@@ -100,7 +100,7 @@ export function QuickAddModal() {
                 className={`py-2 text-xs font-medium border cursor-pointer ${
                   size === selectedSize
                     ? 'bg-black text-white border-black'
-                    : 'bg-white text-black border-[#e6e6e6] hover:bg-[#f5f5f5]'
+                    : 'bg-[#FAF8F4] text-[#141210] border-[#e6e6e6] hover:bg-[#f5f5f5]'
                 }`}
               >
                 {size}
@@ -115,7 +115,7 @@ export function QuickAddModal() {
             addToCart(quickAddProduct, selectedSize, activeSwatch.name, 1);
             setQuickAddProduct(null);
           }}
-          className="w-full btn-fabrician-primary bg-[#104556] text-[#eef4f6] hover:bg-[#434d70]"
+          className="w-full btn-fabrician-primary bg-[#8C6423] text-[#E8E0D2] hover:bg-[#23170D]"
         >
           Add to cart — {formatPrice(quickAddProduct.price)}
         </button>

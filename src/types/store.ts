@@ -1,4 +1,6 @@
-export type CurrencyCode = 'USD' | 'EUR' | 'GBP';
+export type CurrencyCode = 'BDT' | 'USD' | 'EUR' | 'GBP';
+
+export type LocaleCode = 'en' | 'bn';
 
 export interface ProductSwatch {
   name: string;
@@ -34,6 +36,22 @@ export interface Collection {
   heroImage: string;
 }
 
+export interface BrandHouse {
+  handle: string;
+  name: string;
+  nameBn: string;
+  slogan: string;
+  sloganBn: string;
+  description: string;
+  descriptionBn: string;
+  logoSrc: string;
+  accentBg: string;
+  accentText: string;
+  accentBorder: string;
+  collectionSummary: string;
+  collectionHandle: string;
+}
+
 export interface CartItem {
   key: string;
   productId: string;
@@ -49,6 +67,7 @@ export interface CartItem {
 
 export type RouteView =
   | { page: 'home' }
+  | { page: 'houses' }
   | { page: 'collections' }
   | { page: 'collection'; handle: string }
   | { page: 'product'; handle: string }

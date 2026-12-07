@@ -55,14 +55,25 @@
     class="header-logo__image-container header-logo__image-container--original"
     data-testid="header-logo"
   >
-    {% render 'image',
-      image: settings.logo,
-      class: 'header-logo__image',
-      height: settings.logo_height,
-      alt_text_fallback: alt_text_fallback,
-      text_fallback: shop.name,
-      style: logo_style
-    %}
+    {%- if settings.logo != blank -%}
+      {% render 'image',
+        image: settings.logo,
+        class: 'header-logo__image',
+        height: settings.logo_height,
+        alt_text_fallback: alt_text_fallback,
+        text_fallback: shop.name,
+        style: logo_style
+      %}
+    {%- else -%}
+      <img
+        src="{{ 'fabrician-official-logo.png' | asset_url }}"
+        alt="{{ alt_text_fallback | escape }}"
+        width="180"
+        height="180"
+        class="header-logo__image"
+        style="height: {{ settings.logo_height | default: 54 }}px; width: auto;"
+      >
+    {%- endif -%}
   </span>
 
   {% if use_inverse_logo %}

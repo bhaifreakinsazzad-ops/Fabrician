@@ -1,53 +1,26 @@
 @import "tailwindcss";
 
 :root {
-  --font-heading: 'Merriweather Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-heading: 'Cormorant Garamond', Georgia, serif;
   --font-body: 'Assistant', -apple-system, BlinkMacSystemFont, sans-serif;
 
-  /* Scheme 1: Crisp White Canvas */
-  --s1-bg: #FFFFFF;
-  --s1-fg: #041116;
-  --s1-heading: #000000;
-  --s1-primary: #104556;
-  --s1-primary-hover: #041116;
-  --s1-border: #eef4f6;
-  --s1-btn-bg: #104556;
-  --s1-btn-text: #eef4f6;
-  --s1-btn-hover: #434d70;
-
-  /* Scheme 2: Deep Charcoal Editorial */
-  --s2-bg: #121212;
-  --s2-fg: #eef4f6;
-  --s2-heading: #ffffff;
-  --s2-primary: #cddfe5;
-  --s2-btn-bg: #cddfe5;
-  --s2-btn-text: #041116;
-  --s2-btn-hover: #add8e6;
-
-  /* Scheme 3: Ice Blue Atelier (Footer) */
-  --s3-bg: #add8e6;
-  --s3-fg: #041116;
-  --s3-heading: #000000;
-  --s3-primary: #090b11;
-  --s3-btn-bg: #343c56;
-  --s3-btn-text: #f0f1f4;
-
-  /* Scheme 4: Pale Mist Band */
-  --s4-bg: #e1edf5;
-  --s4-fg: rgba(0, 0, 0, 0.81);
-  --s4-heading: #000000;
-
-  /* Scheme 5: Sale Badge */
-  --s5-bg: #333333;
-  --s5-fg: #ffffff;
+  /* Fabrician Rebranded Luxury Palette (derived from official Gold & Jamdani Espresso Crest) */
+  --fab-ivory: #FAF8F4;
+  --fab-obsidian: #141210;
+  --fab-espresso: #23170D;
+  --fab-gold: #B68B3A;
+  --fab-gold-bright: #D8B36A;
+  --fab-gold-deep: #8C6423;
+  --fab-champagne: #F2ECE1;
+  --fab-border: #E8E0D2;
 }
 
 @layer base {
   html {
     scroll-behavior: smooth;
     font-family: var(--font-body);
-    color: var(--s1-fg);
-    background-color: var(--s1-bg);
+    color: var(--fab-obsidian);
+    background-color: var(--fab-ivory);
     -webkit-font-smoothing: antialiased;
   }
 
@@ -64,8 +37,8 @@
   padding: 0.8rem 2rem;
   font-size: 0.9375rem;
   font-weight: 500;
-  letter-spacing: 0.01em;
-  transition: background-color 180ms ease, color 180ms ease, transform 180ms ease;
+  letter-spacing: 0.03em;
+  transition: background-color 200ms ease, color 200ms ease, border-color 200ms ease, transform 200ms ease;
   cursor: pointer;
 }
 
@@ -78,8 +51,9 @@
   padding: 0.75rem 1.75rem;
   font-size: 0.9375rem;
   font-weight: 500;
+  letter-spacing: 0.03em;
   background: transparent;
-  transition: background-color 180ms ease, color 180ms ease;
+  transition: background-color 200ms ease, color 200ms ease;
   cursor: pointer;
 }
 
@@ -100,6 +74,6 @@
 }
 
 .swatch-dot[data-selected="true"] {
-  box-shadow: 0 0 0 2px #ffffff, 0 0 0 3.5px #000000;
-  transform: scale(1.05);
+  box-shadow: 0 0 0 2px #FAF8F4, 0 0 0 3.5px #8C6423;
+  transform: scale(1.06);
 }

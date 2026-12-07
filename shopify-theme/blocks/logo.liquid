@@ -64,7 +64,16 @@
       {{ logo_image }}
     </div>
   {% else %}
-    {% render 'jumbo-text', text: shop.name %}
+    <div class="logo-block__image-wrapper">
+      <img
+        src="{{ 'fabrician-official-logo.png' | asset_url }}"
+        alt="{{ shop.name | escape }} — Made in Bangladesh"
+        width="240"
+        height="240"
+        class="logo-block__image"
+        style="{% if block_settings.unit == 'pixel' %}height: {{ block_settings.pixel_height | default: 64 }}px; width: auto;{% endif %}"
+      >
+    </div>
   {% endif %}
 </div>
 

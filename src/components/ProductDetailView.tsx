@@ -29,14 +29,14 @@ export function ProductDetailView({ handle }: ProductDetailViewProps) {
   };
 
   return (
-    <div className="pt-20 md:pt-24 pb-20 bg-white text-[#041116]">
+    <div className="pt-20 md:pt-28 pb-20 bg-[#FAF8F4] text-[#141210]">
       <div className="page-width">
         {/* Breadcrumb */}
-        <nav className="py-4 text-xs text-[#041116]/60 flex items-center gap-2">
+        <nav className="py-4 text-xs text-[#141210]/60 flex items-center gap-2">
           <button
             type="button"
             onClick={() => navigate({ page: 'home' })}
-            className="hover:text-[#041116] cursor-pointer"
+            className="hover:text-[#141210] cursor-pointer"
           >
             Home
           </button>
@@ -44,12 +44,12 @@ export function ProductDetailView({ handle }: ProductDetailViewProps) {
           <button
             type="button"
             onClick={() => navigate({ page: 'collection', handle: 'all' })}
-            className="hover:text-[#041116] cursor-pointer"
+            className="hover:text-[#141210] cursor-pointer"
           >
             {product.collectionTitle}
           </button>
           <span>/</span>
-          <span className="text-[#041116]">{product.title}</span>
+          <span className="text-[#141210]">{product.title}</span>
         </nav>
 
         {/* Main 2-column Product Information */}
@@ -59,7 +59,7 @@ export function ProductDetailView({ handle }: ProductDetailViewProps) {
             {galleryImages.map((imgSrc, idx) => (
               <div
                 key={`${imgSrc}-${idx}`}
-                className="relative aspect-[4/5] bg-[#f5f7f8] overflow-hidden group cursor-zoom-in"
+                className="relative aspect-[4/5] bg-[#F2ECE1] overflow-hidden group cursor-zoom-in"
                 onClick={() => setZoomImage(imgSrc)}
               >
                 <img
@@ -68,7 +68,7 @@ export function ProductDetailView({ handle }: ProductDetailViewProps) {
                   referrerPolicy="no-referrer"
                   className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.02]"
                 />
-                <span className="absolute bottom-3 right-3 p-2 rounded-full bg-white/85 text-[#041116] opacity-0 group-hover:opacity-100 transition-opacity">
+                <span className="absolute bottom-3 right-3 p-2 rounded-full bg-white/85 text-[#141210] opacity-0 group-hover:opacity-100 transition-opacity">
                   <ZoomIn size={16} />
                 </span>
               </div>
@@ -78,17 +78,17 @@ export function ProductDetailView({ handle }: ProductDetailViewProps) {
           {/* Right: Sticky Product Details */}
           <div className="lg:col-span-5 lg:sticky lg:top-24 py-2 space-y-6">
             <div className="space-y-3">
-              <p className="text-xs uppercase tracking-widest text-[#104556]">
+              <p className="text-xs uppercase tracking-widest text-[#8C6423]">
                 {product.collectionTitle}
               </p>
               <h1 className="font-heading text-2xl md:text-3xl font-bold text-black tracking-tight">
                 {product.title}
               </h1>
               <div className="flex items-center gap-3 text-lg">
-                <span className="font-semibold text-[#041116]">{formatPrice(product.price)}</span>
+                <span className="font-semibold text-[#141210]">{formatPrice(product.price)}</span>
                 {product.compareAtPrice && product.compareAtPrice > product.price && (
                   <>
-                    <span className="line-through text-[#041116]/45 text-base">
+                    <span className="line-through text-[#141210]/45 text-base">
                       {formatPrice(product.compareAtPrice)}
                     </span>
                     <span className="px-2 py-0.5 text-xs bg-[#333333] text-white rounded-[2px]">
@@ -99,13 +99,13 @@ export function ProductDetailView({ handle }: ProductDetailViewProps) {
               </div>
             </div>
 
-            <hr className="border-[#eef4f6]" />
+            <hr className="border-[#E8E0D2]" />
 
             {/* Color Swatches */}
             <div className="space-y-2.5">
               <div className="flex items-center justify-between text-xs">
-                <span className="uppercase tracking-wider text-[#041116]/70">Color</span>
-                <span className="font-medium text-[#041116]">{activeSwatch.name}</span>
+                <span className="uppercase tracking-wider text-[#141210]/70">Color</span>
+                <span className="font-medium text-[#141210]">{activeSwatch.name}</span>
               </div>
               <div className="flex items-center gap-2.5">
                 {product.swatches.map((swatch, idx) => (
@@ -125,8 +125,8 @@ export function ProductDetailView({ handle }: ProductDetailViewProps) {
             {/* Equal-width rectangular Size Buttons (border-radius: 0 from settings_data.json) */}
             <div className="space-y-2.5">
               <div className="flex items-center justify-between text-xs">
-                <span className="uppercase tracking-wider text-[#041116]/70">Size</span>
-                <span className="text-[#041116]/60">True to relaxed atelier fit</span>
+                <span className="uppercase tracking-wider text-[#141210]/70">Size</span>
+                <span className="text-[#141210]/60">True to relaxed atelier fit</span>
               </div>
               <div
                 className="grid gap-2"
@@ -142,7 +142,7 @@ export function ProductDetailView({ handle }: ProductDetailViewProps) {
                       className={`py-2.5 text-xs font-medium border transition-colors cursor-pointer rounded-none ${
                         selected
                           ? 'bg-black text-white border-black'
-                          : 'bg-white text-black border-[#e6e6e6] hover:bg-[#f5f5f5]'
+                          : 'bg-[#FAF8F4] text-[#141210] border-[#e6e6e6] hover:bg-[#f5f5f5]'
                       }`}
                     >
                       {size}
@@ -155,13 +155,13 @@ export function ProductDetailView({ handle }: ProductDetailViewProps) {
             {/* Quantity + Stacked Buy Buttons */}
             <div className="space-y-3 pt-1">
               <div className="flex items-center gap-3">
-                <span className="text-xs uppercase tracking-wider text-[#041116]/70">Qty</span>
-                <div className="inline-flex items-center border border-[#104556]/40 rounded-[8px]">
+                <span className="text-xs uppercase tracking-wider text-[#141210]/70">Qty</span>
+                <div className="inline-flex items-center border border-[#8C6423]/40 rounded-[8px]">
                   <button
                     type="button"
                     aria-label="Decrease quantity"
                     onClick={() => setQuantity((q) => Math.max(1, q - 1))}
-                    className="p-2.5 hover:bg-[#eef4f6] transition-colors cursor-pointer"
+                    className="p-2.5 hover:bg-[#E8E0D2] transition-colors cursor-pointer"
                   >
                     <Minus size={14} />
                   </button>
@@ -172,7 +172,7 @@ export function ProductDetailView({ handle }: ProductDetailViewProps) {
                     type="button"
                     aria-label="Increase quantity"
                     onClick={() => setQuantity((q) => q + 1)}
-                    className="p-2.5 hover:bg-[#eef4f6] transition-colors cursor-pointer"
+                    className="p-2.5 hover:bg-[#E8E0D2] transition-colors cursor-pointer"
                   >
                     <Plus size={14} />
                   </button>
@@ -185,8 +185,8 @@ export function ProductDetailView({ handle }: ProductDetailViewProps) {
                 onClick={() => addToCart(product, selectedSize, activeSwatch.name, quantity)}
                 className={`w-full btn-fabrician-primary ${
                   product.inStock
-                    ? 'bg-[#104556] text-[#eef4f6] hover:bg-[#434d70]'
-                    : 'bg-[#eef4f6] text-[#041116]/50 cursor-not-allowed'
+                    ? 'bg-[#8C6423] text-[#E8E0D2] hover:bg-[#23170D]'
+                    : 'bg-[#E8E0D2] text-[#141210]/50 cursor-not-allowed'
                 }`}
               >
                 {product.inStock ? 'Add to cart' : 'Sold out'}
@@ -196,7 +196,7 @@ export function ProductDetailView({ handle }: ProductDetailViewProps) {
                 <button
                   type="button"
                   onClick={handleBuyNow}
-                  className="w-full btn-fabrician-secondary border-[#041116] text-[#041116] hover:bg-[#041116] hover:text-white"
+                  className="w-full btn-fabrician-secondary border-[#141210] text-[#141210] hover:bg-[#141210] hover:text-white"
                 >
                   Buy it now
                 </button>
@@ -204,10 +204,10 @@ export function ProductDetailView({ handle }: ProductDetailViewProps) {
             </div>
 
             {/* Product Description */}
-            <p className="text-sm leading-relaxed text-[#041116]/85 pt-2">{product.description}</p>
+            <p className="text-sm leading-relaxed text-[#141210]/85 pt-2">{product.description}</p>
 
             {/* Textile Details Accordions */}
-            <div className="border-t border-[#eef4f6] divide-y divide-[#eef4f6]">
+            <div className="border-t border-[#E8E0D2] divide-y divide-[#E8E0D2]">
               <div>
                 <button
                   type="button"
@@ -225,7 +225,7 @@ export function ProductDetailView({ handle }: ProductDetailViewProps) {
                   />
                 </button>
                 {openAccordion === 'composition' && (
-                  <p className="pb-4 text-xs leading-relaxed text-[#041116]/75">
+                  <p className="pb-4 text-xs leading-relaxed text-[#141210]/75">
                     {product.composition}
                   </p>
                 )}
@@ -244,7 +244,7 @@ export function ProductDetailView({ handle }: ProductDetailViewProps) {
                   />
                 </button>
                 {openAccordion === 'care' && (
-                  <p className="pb-4 text-xs leading-relaxed text-[#041116]/75">{product.care}</p>
+                  <p className="pb-4 text-xs leading-relaxed text-[#141210]/75">{product.care}</p>
                 )}
               </div>
             </div>
@@ -252,7 +252,7 @@ export function ProductDetailView({ handle }: ProductDetailViewProps) {
         </div>
 
         {/* You may also like (product_recommendations_qggXJq) */}
-        <section className="pt-16 mt-16 border-t border-[#eef4f6]">
+        <section className="pt-16 mt-16 border-t border-[#E8E0D2]">
           <h2 className="font-heading text-xl md:text-2xl font-bold text-black mb-7">
             You may also like
           </h2>
@@ -294,14 +294,14 @@ export function ProductDetailView({ handle }: ProductDetailViewProps) {
           onClick={() => setInstantOrderDone(false)}
         >
           <div
-            className="bg-white text-[#041116] max-w-md w-full p-7 rounded-[4px] shadow-xl space-y-4"
+            className="bg-[#FAF8F4] text-[#141210] max-w-md w-full p-7 rounded-[4px] shadow-xl space-y-4"
             onClick={(e) => e.stopPropagation()}
           >
-            <div className="flex items-center gap-2 text-[#104556]">
+            <div className="flex items-center gap-2 text-[#8C6423]">
               <Check size={20} />
               <h3 className="font-heading text-lg font-bold text-black">Order Reserved</h3>
             </div>
-            <p className="text-sm text-[#041116]/80 leading-relaxed">
+            <p className="text-sm text-[#141210]/80 leading-relaxed">
               Your express reservation for <strong>{quantity} × {product.title}</strong> (
               {activeSwatch.name}, Size {selectedSize}) totaling{' '}
               <strong>{formatPrice(product.price * quantity)}</strong> has been confirmed in this
@@ -311,7 +311,7 @@ export function ProductDetailView({ handle }: ProductDetailViewProps) {
               <button
                 type="button"
                 onClick={() => setInstantOrderDone(false)}
-                className="btn-fabrician-primary bg-[#104556] text-[#eef4f6] py-2 px-5 text-xs"
+                className="btn-fabrician-primary bg-[#8C6423] text-[#E8E0D2] py-2 px-5 text-xs"
               >
                 Continue shopping
               </button>

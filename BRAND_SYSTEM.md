@@ -1,20 +1,21 @@
 # Fabrician Brand System — The House of Many Identities
 
-## 1. Master Brand: FABRICIAN
+## 1. Master Brand: FABRICIAN — Made in Bangladesh
 
+- **Official Crest & Wordmark**: `shopify-theme/assets/fabrician-official-logo.png` (Brushed Heritage Gold monogram with Jamdani woven ribbon + *FABRICIAN — Made in Bangladesh*).
 - **Palette** (`assets/fabrician-tokens.css` & `config/settings_data.json`):
-  - Canvas White: `#FFFFFF`
-  - Deep Obsidian: `#041116`
-  - Editorial Charcoal: `#121212`
-  - Signature Petrol: `#104556`
-  - Ice Blue: `#ADD8E6`
-  - Soft Blue: `#CDDFE5`
-  - Pale Mist: `#E1EDF5`
+  - Alabaster Ivory: `#FAF8F4`
+  - Deep Obsidian: `#141210`
+  - Jamdani Espresso: `#23170D`
+  - Heritage Gold (Primary): `#8C6423`
+  - Brushed Gold (Highlight): `#D8B36A`
+  - Champagne Mist: `#F2ECE1`
+  - Warm Linen Border: `#E8E0D2`
 - **Typography**:
-  - Display / Headings: `Merriweather Sans`
+  - Display / Headings: `Cormorant Garamond`
   - Body Copy: `Assistant`
   - Bangla Storefront: `Noto Sans Bengali` (loaded with `display=swap` and applied automatically under `html[lang^="bn"]`)
-- **UI Grammar**: Transparent-to-solid sticky header, oversized lowercase editorial display headings, pill-shaped primary CTAs (`37px` radius), rectangular product imagery (`0px` radius), and 24px circular swatches.
+- **UI Grammar**: Transparent-to-solid obsidian sticky header with brushed gold crest, editorial serif display headings, pill-shaped primary CTAs (`37px` radius), rectangular product imagery (`0px` radius), and 24px circular swatches.
 
 ## 2. Co-Brand Isolation Architecture
 

@@ -1,12 +1,14 @@
 import React, { createContext, useContext, useEffect, useMemo, useState } from 'react';
 import { CURRENCY_RATES, PRODUCTS } from '../data/catalog';
-import type { CartItem, CurrencyCode, Product, RouteView } from '../types/store';
+import type { CartItem, CurrencyCode, LocaleCode, Product, RouteView } from '../types/store';
 
 interface StoreContextValue {
   route: RouteView;
   navigate: (next: RouteView) => void;
   currency: CurrencyCode;
   setCurrency: (code: CurrencyCode) => void;
+  locale: LocaleCode;
+  setLocale: (loc: LocaleCode) => void;
   formatPrice: (usdAmount: number) => string;
   cart: CartItem[];
   cartCount: number;
@@ -35,6 +37,7 @@ const CART_STORAGE_KEY = 'fabrician_cart_v1';
 function parseHashToRoute(): RouteView {
   const hash = window.location.hash.replace(/^#/, '');
   if (!hash || hash === '/') return { page: 'home' };
+  if (hash === '/houses') return { page: 'houses' };
   if (hash === '/collections') return { page: 'collections' };
   if (hash.startsWith('/collections/')) {
     return { page: 'collection', handle: hash.slice('/collections/'.length) || 'all' };
@@ -55,6 +58,8 @@ function routeToHash(route: RouteView): string {
   switch (route.page) {
     case 'home':
       return '#/';
+    case 'houses':
+      return '#/houses';
     case 'collections':
       return '#/collections';
     case 'collection':
@@ -72,7 +77,8 @@ function routeToHash(route: RouteView): string {
 
 export function StoreProvider({ children }: { children: React.ReactNode }) {
   const [route, setRoute] = useState<RouteView>(() => parseHashToRoute());
-  const [currency, setCurrency] = useState<CurrencyCode>('USD');
+  const [currency, setCurrency] = useState<CurrencyCode>('BDT');
+  const [locale, setLocale] = useState<LocaleCode>('en');
   const [cart, setCart] = useState<CartItem[]>(() => {
     try {
       const saved = localStorage.getItem(CART_STORAGE_KEY);
@@ -86,6 +92,10 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
   const [isCartOpen, setIsCartOpen] = useState(false);
   const [isSearchOpen, setIsSearchOpen] = useState(false);
   const [quickAddProduct, setQuickAddProduct] = useState<Product | null>(null);
+
+  useEffect(() => {
+    document.documentElement.lang = locale;
+  }, [locale]);
 
   useEffect(() => {
     try {
@@ -117,6 +127,9 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
   const formatPrice = (usdAmount: number) => {
     const { symbol, rate } = CURRENCY_RATES[currency];
     const converted = usdAmount * rate;
+    if (currency === 'BDT') {
+      return `${symbol}${Math.round(converted).toLocaleString('en-US')}`;
+    }
     return `${symbol}${converted.toFixed(2)}`;
   };
 
@@ -189,6 +202,8 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
         navigate,
         currency,
         setCurrency,
+        locale,
+        setLocale,
         formatPrice,
         cart,
         cartCount,

@@ -49,13 +49,13 @@ export function CollectionView({ mode, handle = 'all' }: CollectionViewProps) {
 
   if (mode === 'collections') {
     return (
-      <div className="pt-24 pb-20 bg-white text-[#041116]">
+      <div className="pt-28 pb-20 bg-[#FAF8F4] text-[#141210]">
         <div className="page-width">
           <div className="pb-10">
             <h1 className="font-heading text-3xl md:text-4xl font-bold text-black tracking-tight">
               Collections
             </h1>
-            <p className="mt-3 text-[#041116]/75 max-w-xl">
+            <p className="mt-3 text-[#141210]/75 max-w-xl">
               Explore our seasonal textile edits crafted from virgin wool, raw silk, and organic
               Belgian flax.
             </p>
@@ -69,7 +69,7 @@ export function CollectionView({ mode, handle = 'all' }: CollectionViewProps) {
                 onClick={() => navigate({ page: 'collection', handle: col.handle })}
                 className="group text-left flex flex-col gap-3 cursor-pointer"
               >
-                <div className="relative aspect-[4/5] overflow-hidden bg-[#f5f7f8]">
+                <div className="relative aspect-[4/5] overflow-hidden bg-[#F2ECE1]">
                   <img
                     src={col.heroImage}
                     alt={col.title}
@@ -77,10 +77,10 @@ export function CollectionView({ mode, handle = 'all' }: CollectionViewProps) {
                     className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
                   />
                 </div>
-                <h2 className="font-heading text-xl font-semibold text-black group-hover:text-[#104556] transition-colors">
+                <h2 className="font-heading text-xl font-semibold text-black group-hover:text-[#8C6423] transition-colors">
                   {col.title}
                 </h2>
-                <p className="text-sm text-[#041116]/70 line-clamp-2">{col.description}</p>
+                <p className="text-sm text-[#141210]/70 line-clamp-2">{col.description}</p>
               </button>
             ))}
           </div>
@@ -97,11 +97,11 @@ export function CollectionView({ mode, handle = 'all' }: CollectionViewProps) {
         : 'grid-cols-2 lg:grid-cols-4';
 
   return (
-    <div className="pt-24 pb-20 bg-white text-[#041116]">
+    <div className="pt-28 pb-20 bg-[#FAF8F4] text-[#141210]">
       <div className="page-width">
         {/* Collection Heading */}
-        <div className="py-8 md:py-12 border-b border-[#eef4f6]">
-          <div className="flex flex-wrap items-center gap-2 text-xs uppercase tracking-widest text-[#104556] mb-3">
+        <div className="py-8 md:py-12 border-b border-[#E8E0D2]">
+          <div className="flex flex-wrap items-center gap-2 text-xs uppercase tracking-widest text-[#8C6423] mb-3">
             {COLLECTIONS.map((c) => (
               <button
                 key={c.id}
@@ -112,8 +112,8 @@ export function CollectionView({ mode, handle = 'all' }: CollectionViewProps) {
                 }}
                 className={`px-3 py-1 rounded-[37px] transition-colors cursor-pointer ${
                   c.handle === handle
-                    ? 'bg-[#104556] text-[#eef4f6]'
-                    : 'bg-[#eef4f6] text-[#041116] hover:bg-[#cddfe5]'
+                    ? 'bg-[#8C6423] text-[#E8E0D2]'
+                    : 'bg-[#E8E0D2] text-[#141210] hover:bg-[#D8B36A]'
                 }`}
               >
                 {c.title}
@@ -123,15 +123,15 @@ export function CollectionView({ mode, handle = 'all' }: CollectionViewProps) {
           <h1 className="font-heading text-3xl md:text-4xl font-bold text-black tracking-tight">
             {activeCollection.title}
           </h1>
-          <p className="mt-3 text-[#041116]/75 max-w-2xl leading-relaxed">
+          <p className="mt-3 text-[#141210]/75 max-w-2xl leading-relaxed">
             {activeCollection.description}
           </p>
         </div>
 
         {/* Horizontal Filter, Sort & Grid Density Bar */}
-        <div className="py-4 flex flex-wrap items-center justify-between gap-4 border-b border-[#eef4f6] mb-8">
+        <div className="py-4 flex flex-wrap items-center justify-between gap-4 border-b border-[#E8E0D2] mb-8">
           <div className="flex flex-wrap items-center gap-2">
-            <span className="inline-flex items-center gap-1.5 text-xs uppercase tracking-wider text-[#041116]/60 mr-2">
+            <span className="inline-flex items-center gap-1.5 text-xs uppercase tracking-wider text-[#141210]/60 mr-2">
               <SlidersHorizontal size={14} />
               Filter
             </span>
@@ -142,26 +142,26 @@ export function CollectionView({ mode, handle = 'all' }: CollectionViewProps) {
                 onClick={() => setSelectedCategory(cat)}
                 className={`px-3 py-1.5 text-xs font-medium rounded-[37px] border transition-colors cursor-pointer ${
                   selectedCategory === cat
-                    ? 'bg-[#104556] text-[#eef4f6] border-[#104556]'
-                    : 'bg-white text-[#041116] border-[#eef4f6] hover:border-[#104556]'
+                    ? 'bg-[#8C6423] text-[#E8E0D2] border-[#8C6423]'
+                    : 'bg-[#FAF8F4] text-[#141210] border-[#E8E0D2] hover:border-[#8C6423]'
                 }`}
               >
                 {cat}
               </button>
             ))}
-            <label className="ml-2 inline-flex items-center gap-1.5 text-xs text-[#041116]/80 cursor-pointer select-none">
+            <label className="ml-2 inline-flex items-center gap-1.5 text-xs text-[#141210]/80 cursor-pointer select-none">
               <input
                 type="checkbox"
                 checked={inStockOnly}
                 onChange={(e) => setInStockOnly(e.target.checked)}
-                className="accent-[#104556]"
+                className="accent-[#8C6423]"
               />
               In stock only
             </label>
           </div>
 
           <div className="flex items-center gap-4">
-            <span className="text-xs text-[#041116]/60">
+            <span className="text-xs text-[#141210]/60">
               {filteredProducts.length} {filteredProducts.length === 1 ? 'product' : 'products'}
             </span>
 
@@ -171,7 +171,7 @@ export function CollectionView({ mode, handle = 'all' }: CollectionViewProps) {
               onChange={(e) =>
                 setSortBy(e.target.value as 'featured' | 'price-asc' | 'price-desc' | 'newest')
               }
-              className="text-xs border border-[#104556]/30 rounded-[8px] px-2.5 py-1.5 bg-white text-[#041116] focus:outline-none focus:border-[#104556] cursor-pointer"
+              className="text-xs border border-[#8C6423]/30 rounded-[8px] px-2.5 py-1.5 bg-[#FAF8F4] text-[#141210] focus:outline-none focus:border-[#8C6423] cursor-pointer"
             >
               <option value="featured">Sort: Featured</option>
               <option value="newest">Sort: Newest</option>
@@ -179,13 +179,13 @@ export function CollectionView({ mode, handle = 'all' }: CollectionViewProps) {
               <option value="price-desc">Price: High to Low</option>
             </select>
 
-            <div className="hidden lg:flex items-center border border-[#eef4f6] rounded-[4px] overflow-hidden">
+            <div className="hidden lg:flex items-center border border-[#E8E0D2] rounded-[4px] overflow-hidden">
               <button
                 type="button"
                 aria-label="2 columns"
                 onClick={() => setColumns(2)}
                 className={`p-1.5 cursor-pointer ${
-                  columns === 2 ? 'bg-[#104556] text-white' : 'bg-white text-[#041116]/70'
+                  columns === 2 ? 'bg-[#8C6423] text-white' : 'bg-[#FAF8F4] text-[#141210]/70'
                 }`}
               >
                 <Rows2 size={15} />
@@ -195,7 +195,7 @@ export function CollectionView({ mode, handle = 'all' }: CollectionViewProps) {
                 aria-label="3 columns"
                 onClick={() => setColumns(3)}
                 className={`p-1.5 cursor-pointer text-xs font-medium px-2 ${
-                  columns === 3 ? 'bg-[#104556] text-white' : 'bg-white text-[#041116]/70'
+                  columns === 3 ? 'bg-[#8C6423] text-white' : 'bg-[#FAF8F4] text-[#141210]/70'
                 }`}
               >
                 3
@@ -205,7 +205,7 @@ export function CollectionView({ mode, handle = 'all' }: CollectionViewProps) {
                 aria-label="4 columns"
                 onClick={() => setColumns(4)}
                 className={`p-1.5 cursor-pointer ${
-                  columns === 4 ? 'bg-[#104556] text-white' : 'bg-white text-[#041116]/70'
+                  columns === 4 ? 'bg-[#8C6423] text-white' : 'bg-[#FAF8F4] text-[#141210]/70'
                 }`}
               >
                 <LayoutGrid size={15} />
@@ -217,14 +217,14 @@ export function CollectionView({ mode, handle = 'all' }: CollectionViewProps) {
         {/* Product Grid */}
         {filteredProducts.length === 0 ? (
           <div className="py-16 text-center space-y-4">
-            <p className="text-lg text-[#041116]/70">No garments match your active filters.</p>
+            <p className="text-lg text-[#141210]/70">No garments match your active filters.</p>
             <button
               type="button"
               onClick={() => {
                 setSelectedCategory('All');
                 setInStockOnly(false);
               }}
-              className="btn-fabrician-primary bg-[#104556] text-[#eef4f6]"
+              className="btn-fabrician-primary bg-[#8C6423] text-[#E8E0D2]"
             >
               Reset filters
             </button>

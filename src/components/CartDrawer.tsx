@@ -41,11 +41,11 @@ export function CartDrawer() {
       }}
     >
       <aside
-        className="w-full max-w-md bg-white text-[#041116] h-full flex flex-col shadow-2xl"
+        className="w-full max-w-md bg-[#FAF8F4] text-[#141210] h-full flex flex-col shadow-2xl"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Header */}
-        <div className="px-6 py-5 border-b border-[#eef4f6] flex items-center justify-between">
+        <div className="px-6 py-5 border-b border-[#E8E0D2] flex items-center justify-between">
           <h2 className="font-heading text-lg font-bold text-black">
             Cart ({cartCount})
           </h2>
@@ -66,13 +66,13 @@ export function CartDrawer() {
         <div className="flex-1 overflow-y-auto px-6 py-5 space-y-5">
           {checkedOut ? (
             <div className="py-12 text-center space-y-4">
-              <div className="w-12 h-12 rounded-full bg-[#e1edf5] text-[#104556] mx-auto flex items-center justify-center">
+              <div className="w-12 h-12 rounded-full bg-[#F2ECE1] text-[#8C6423] mx-auto flex items-center justify-center">
                 <Check size={24} />
               </div>
               <h3 className="font-heading text-xl font-bold text-black">
                 Thank you for your order
               </h3>
-              <p className="text-sm text-[#041116]/75 leading-relaxed">
+              <p className="text-sm text-[#141210]/75 leading-relaxed">
                 Your Fabrician atelier order has been recorded for this storefront session.
               </p>
               <button
@@ -82,28 +82,28 @@ export function CartDrawer() {
                   setIsCartOpen(false);
                   navigate({ page: 'collection', handle: 'all' });
                 }}
-                className="btn-fabrician-primary bg-[#104556] text-[#eef4f6]"
+                className="btn-fabrician-primary bg-[#8C6423] text-[#E8E0D2]"
               >
                 Continue browsing
               </button>
             </div>
           ) : cart.length === 0 ? (
             <div className="py-16 text-center space-y-4">
-              <p className="text-base text-[#041116]/70">Your shopping bag is currently empty.</p>
+              <p className="text-base text-[#141210]/70">Your shopping bag is currently empty.</p>
               <button
                 type="button"
                 onClick={() => {
                   setIsCartOpen(false);
                   navigate({ page: 'collection', handle: 'all' });
                 }}
-                className="btn-fabrician-primary bg-[#104556] text-[#eef4f6]"
+                className="btn-fabrician-primary bg-[#8C6423] text-[#E8E0D2]"
               >
                 Explore collection
               </button>
             </div>
           ) : (
             <>
-              <div className="divide-y divide-[#eef4f6]">
+              <div className="divide-y divide-[#E8E0D2]">
                 {cart.map((item) => (
                   <div key={item.key} className="py-4 flex gap-4">
                     <button
@@ -112,7 +112,7 @@ export function CartDrawer() {
                         setIsCartOpen(false);
                         navigate({ page: 'product', handle: item.handle });
                       }}
-                      className="w-20 h-24 bg-[#f5f7f8] shrink-0 overflow-hidden cursor-pointer"
+                      className="w-20 h-24 bg-[#F2ECE1] shrink-0 overflow-hidden cursor-pointer"
                     >
                       <img
                         src={item.image}
@@ -126,7 +126,7 @@ export function CartDrawer() {
                       <div className="flex justify-between gap-2">
                         <div>
                           <h3 className="text-sm font-medium text-black">{item.title}</h3>
-                          <p className="text-xs text-[#041116]/65 mt-0.5">
+                          <p className="text-xs text-[#141210]/65 mt-0.5">
                             {item.colorName} · Size {item.size}
                           </p>
                         </div>
@@ -134,19 +134,19 @@ export function CartDrawer() {
                           type="button"
                           aria-label={`Remove ${item.title}`}
                           onClick={() => removeFromCart(item.key)}
-                          className="text-[#041116]/45 hover:text-[#041116] p-1 cursor-pointer"
+                          className="text-[#141210]/45 hover:text-[#141210] p-1 cursor-pointer"
                         >
                           <Trash2 size={15} />
                         </button>
                       </div>
 
                       <div className="flex items-center justify-between pt-2">
-                        <div className="inline-flex items-center border border-[#eef4f6] rounded-[6px]">
+                        <div className="inline-flex items-center border border-[#E8E0D2] rounded-[6px]">
                           <button
                             type="button"
                             aria-label="Decrease quantity"
                             onClick={() => updateQuantity(item.key, item.quantity - 1)}
-                            className="p-1.5 hover:bg-[#eef4f6] cursor-pointer"
+                            className="p-1.5 hover:bg-[#E8E0D2] cursor-pointer"
                           >
                             <Minus size={12} />
                           </button>
@@ -155,7 +155,7 @@ export function CartDrawer() {
                             type="button"
                             aria-label="Increase quantity"
                             onClick={() => updateQuantity(item.key, item.quantity + 1)}
-                            className="p-1.5 hover:bg-[#eef4f6] cursor-pointer"
+                            className="p-1.5 hover:bg-[#E8E0D2] cursor-pointer"
                           >
                             <Plus size={12} />
                           </button>
@@ -173,7 +173,7 @@ export function CartDrawer() {
               <div className="pt-2 space-y-1.5">
                 <label
                   htmlFor="drawer-order-note"
-                  className="block text-xs uppercase tracking-wider text-[#041116]/70"
+                  className="block text-xs uppercase tracking-wider text-[#141210]/70"
                 >
                   Atelier Note
                 </label>
@@ -183,7 +183,7 @@ export function CartDrawer() {
                   value={orderNote}
                   onChange={(e) => setOrderNote(e.target.value)}
                   placeholder="Gift note or garment tailoring instructions..."
-                  className="w-full border border-[#104556]/30 rounded-[8px] px-3 py-2 text-xs focus:outline-none focus:border-[#104556]"
+                  className="w-full border border-[#8C6423]/30 rounded-[8px] px-3 py-2 text-xs focus:outline-none focus:border-[#8C6423]"
                 />
               </div>
 
@@ -191,7 +191,7 @@ export function CartDrawer() {
               <div className="space-y-1.5">
                 <label
                   htmlFor="drawer-discount"
-                  className="block text-xs uppercase tracking-wider text-[#041116]/70"
+                  className="block text-xs uppercase tracking-wider text-[#141210]/70"
                 >
                   Discount Code (try ATELIER10)
                 </label>
@@ -201,23 +201,23 @@ export function CartDrawer() {
                   value={discountCode}
                   onChange={(e) => setDiscountCode(e.target.value)}
                   placeholder="Enter code"
-                  className="w-full border border-[#104556]/30 rounded-[8px] px-3 py-2 text-xs focus:outline-none focus:border-[#104556]"
+                  className="w-full border border-[#8C6423]/30 rounded-[8px] px-3 py-2 text-xs focus:outline-none focus:border-[#8C6423]"
                 />
               </div>
             </>
           )}
         </div>
 
-        {/* Summary Footer in Scheme 2 (#121212) */}
+        {/* Summary Footer in Scheme 2 (#141210) */}
         {cart.length > 0 && !checkedOut && (
-          <div className="bg-[#121212] text-[#eef4f6] px-6 py-5 space-y-4">
+          <div className="bg-[#141210] text-[#E8E0D2] px-6 py-5 space-y-4">
             <div className="space-y-1.5 text-sm">
               <div className="flex justify-between opacity-80">
                 <span>Subtotal</span>
                 <span>{formatPrice(cartSubtotal)}</span>
               </div>
               {discountAmount > 0 && (
-                <div className="flex justify-between text-[#add8e6]">
+                <div className="flex justify-between text-[#D8B36A]">
                   <span>Discount (10%)</span>
                   <span>-{formatPrice(discountAmount)}</span>
                 </div>
@@ -232,7 +232,7 @@ export function CartDrawer() {
               <button
                 type="button"
                 onClick={handleCheckout}
-                className="w-full btn-fabrician-primary bg-[#cddfe5] text-[#041116] hover:bg-[#add8e6]"
+                className="w-full btn-fabrician-primary bg-[#D8B36A] text-[#141210] hover:bg-[#D8B36A]"
               >
                 Check out
               </button>
@@ -242,7 +242,7 @@ export function CartDrawer() {
                   setIsCartOpen(false);
                   navigate({ page: 'cart' });
                 }}
-                className="w-full text-center text-xs text-[#cddfe5] hover:underline py-1 cursor-pointer"
+                className="w-full text-center text-xs text-[#D8B36A] hover:underline py-1 cursor-pointer"
               >
                 View full cart page
               </button>

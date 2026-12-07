@@ -28,7 +28,9 @@ const requiredFiles = [
   'assets/fabrician-tokens.css',
   'assets/fabrician-flagship.css',
   'assets/fabrician-living-gallery.js',
+  'assets/fabrician-official-logo.png',
   'assets/farizas-territory-logo.webp',
+  'sections/fabrician-hero.liquid',
 ];
 
 const errors = [];
@@ -70,27 +72,32 @@ for (const jf of jsonFiles) {
   }
 }
 
-// Verify template -> section & block references
+// Verify template & section-group -> section & block references
 const sectionNames = new Set(
-  fs.readdirSync(path.join(themeDir, 'sections')).map((f) => f.replace(/\.liquid$/, '')),
+  fs.readdirSync(path.join(themeDir, 'sections')).filter((f) => f.endsWith('.liquid')).map((f) => f.replace(/\.liquid$/, '')),
 );
 const blockNames = new Set(
   fs.readdirSync(path.join(themeDir, 'blocks')).map((f) => f.replace(/\.liquid$/, '')),
 );
 
-for (const tf of fs.readdirSync(path.join(themeDir, 'templates')).filter((f) => f.endsWith('.json'))) {
-  const parsed = JSON.parse(stripJsonComments(fs.readFileSync(path.join(themeDir, 'templates', tf), 'utf8')));
+const jsonTargets = [
+  ...fs.readdirSync(path.join(themeDir, 'templates')).filter((f) => f.endsWith('.json')).map((f) => path.join('templates', f)),
+  'sections/header-group.json',
+  'sections/footer-group.json',
+];
+
+for (const tf of jsonTargets) {
+  const parsed = JSON.parse(stripJsonComments(fs.readFileSync(path.join(themeDir, tf), 'utf8')));
   for (const [secKey, sec] of Object.entries(parsed.sections || {})) {
     if (!sectionNames.has(sec.type)) {
-      errors.push(`Template ${tf} section "${secKey}" references missing section "${sec.type}"`);
+      errors.push(`${tf} section "${secKey}" references missing section "${sec.type}"`);
     }
     for (const [blkKey, blk] of Object.entries(sec.blocks || {})) {
       if (blk.type && !blk.type.startsWith('@') && !blockNames.has(blk.type)) {
-        // Note: Horizon sections can define inline section-scoped block types in their own schema; only flag obvious missing ones if no inline schema block exists
         const secPath = path.join(themeDir, 'sections', `${sec.type}.liquid`);
         const secSrc = fs.existsSync(secPath) ? fs.readFileSync(secPath, 'utf8') : '';
         if (!secSrc.includes(`"type": "${blk.type}"`)) {
-          errors.push(`Template ${tf} block "${blkKey}" references unknown block type "${blk.type}"`);
+          errors.push(`${tf} block "${blkKey}" references unknown block type "${blk.type}"`);
         }
       }
     }

@@ -309,3 +309,123 @@
   color: var(--fab-deep-obsidian);
   border: 1px solid var(--fab-soft-blue);
 }
+
+/* Flagship Hero Section */
+.fab-hero {
+  position: relative;
+  min-height: var(--fab-hero-min-h, 88vh);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  overflow: hidden;
+  background-color: var(--fab-deep-obsidian);
+  color: var(--fab-canvas-white);
+}
+
+.fab-hero__media {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.fab-hero__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+.fab-hero__scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(20, 18, 16, calc(var(--fab-hero-overlay, 0.6) * 0.9)) 0%,
+    rgba(20, 18, 16, calc(var(--fab-hero-overlay, 0.6) * 0.45)) 45%,
+    rgba(20, 18, 16, calc(var(--fab-hero-overlay, 0.6) * 1.15)) 100%
+  );
+}
+
+.fab-hero__inner {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 2rem;
+  padding-block: clamp(5rem, 10vw, 8.5rem) clamp(2.5rem, 5vw, 4rem);
+  flex: 1;
+}
+
+.fab-hero__inner--split {
+  justify-content: space-between;
+}
+
+.fab-hero__content {
+  max-width: 36rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.9rem;
+}
+
+.fab-hero__eyebrow {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--fab-soft-blue);
+}
+
+.fab-hero__subheading {
+  margin: 0;
+  font-size: clamp(1rem, 1.4vw, 1.15rem);
+  line-height: 1.65;
+  color: rgba(250, 248, 244, 0.92);
+}
+
+.fab-hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 0.4rem;
+}
+
+.fab-btn-pill--hero-primary {
+  background-color: var(--fab-soft-blue);
+  color: var(--fab-deep-obsidian);
+  border-color: var(--fab-soft-blue);
+}
+
+.fab-btn-pill--hero-primary:hover {
+  background-color: var(--fab-canvas-white);
+  border-color: var(--fab-canvas-white);
+}
+
+.fab-btn-pill--hero-secondary {
+  background-color: transparent;
+  color: var(--fab-canvas-white);
+  border-color: rgba(250, 248, 244, 0.6);
+}
+
+.fab-btn-pill--hero-secondary:hover {
+  border-color: var(--fab-soft-blue);
+  color: var(--fab-soft-blue);
+}
+
+.fab-hero__title {
+  font-family: var(--fab-font-display);
+  font-weight: 600;
+  font-size: clamp(3.25rem, 9vw, 8rem);
+  line-height: 0.88;
+  letter-spacing: -0.025em;
+  margin: 0;
+  color: var(--fab-canvas-white);
+}
+
+.fab-hero__title--secondary {
+  font-size: clamp(2.5rem, 6vw, 4.75rem);
+  line-height: 0.95;
+}

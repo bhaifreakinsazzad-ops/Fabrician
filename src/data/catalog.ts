@@ -219,8 +219,47 @@ export const PRODUCTS: Product[] = [
   },
 ];
 
-export const CURRENCY_RATES: Record<'USD' | 'EUR' | 'GBP', { symbol: string; rate: number }> = {
+export const BRAND_HOUSES = [
+  {
+    handle: 'fabrician-atelier',
+    name: 'FABRICIAN Atelier',
+    nameBn: 'ফেব্রিসিয়ান আতেলিয়ের',
+    slogan: 'Architectural Luxury · Made in Bangladesh',
+    sloganBn: 'আর্কিটেকচারাল লাক্সারি · মেইড ইন বাংলাদেশ',
+    description:
+      'Signature virgin wool outerwear, Belgian flax tunics, and sculpted merino trousers anchoring the master house.',
+    descriptionBn:
+      'ভার্জিন উল আউটারওয়্যার, বেলজিয়ান ফ্ল্যাক্স টিউনিক এবং নিখুঁত টেইলর্ড মেরিনো ট্রাউজার নিয়ে গঠিত মূল কালেকশন।',
+    logoSrc: '/assets/aistudio/Untitled_design_a468bd14_a468bd14.png',
+    accentBg: '#141210',
+    accentText: '#D8B36A',
+    accentBorder: 'rgba(216, 179, 106, 0.35)',
+    collectionSummary: '8 Core Silhouettes · Outerwear & Tactile Separates',
+    collectionHandle: 'all',
+  },
+  {
+    handle: 'farizas-territory',
+    name: "Fariza's Territory",
+    nameBn: 'ফারিজাস টেরিটরি',
+    slogan: 'Contemporary Folk & Heritage Textiles',
+    sloganBn: 'সমসাময়িক লোকজ ও ঐতিহ্যবাহী বস্ত্রশিল্প',
+    description:
+      'Swiss lawn and embroidered three-piece ensembles paired with hand-painted mirrors, folk pendants, and artisan bangles.',
+    descriptionBn:
+      'সুইস লন ও এমব্রয়ডারি থ্রি-পিস, হাতে আঁকা আয়না, লোকজ পেনডেন্ট এবং কারুশিল্পী বালা—৫৩টি স্টুডিও পিস (শপিফাই ড্রাফট হিসেবে প্রস্তুত)।',
+    logoSrc: '/assets/brands/farizas-territory-logo.webp',
+    accentBg: '#FDF0DD',
+    accentText: '#794722',
+    accentBorder: 'rgba(121, 71, 34, 0.28)',
+    collectionSummary: '53 Verified SKUs Staged in Shopify Import CSV (Draft)',
+    collectionHandle: 'separates',
+  },
+];
+
+export const CURRENCY_RATES: Record<'BDT' | 'USD' | 'EUR' | 'GBP', { symbol: string; rate: number }> = {
+  BDT: { symbol: '৳', rate: 120 },
   USD: { symbol: '$', rate: 1 },
   EUR: { symbol: '€', rate: 0.92 },
   GBP: { symbol: '£', rate: 0.79 },
 };
+

@@ -3,14 +3,26 @@ import { useEffect, useState } from 'react';
 import { useStore } from '../context/StoreContext';
 import type { CurrencyCode } from '../types/store';
 
+export const FABRICIAN_LOGO_SRC = '/assets/aistudio/Untitled_design_a468bd14_a468bd14.png';
+
 export function Header() {
-  const { route, navigate, cartCount, setIsCartOpen, setIsSearchOpen, currency, setCurrency } =
-    useStore();
+  const {
+    route,
+    navigate,
+    cartCount,
+    setIsCartOpen,
+    setIsSearchOpen,
+    currency,
+    setCurrency,
+    locale,
+    setLocale,
+  } = useStore();
   const [scrolled, setScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   const isHome = route.page === 'home';
   const isTransparent = isHome && !scrolled && !mobileMenuOpen;
+  const isBn = locale === 'bn';
 
   useEffect(() => {
     const onScroll = () => {
@@ -23,22 +35,22 @@ export function Header() {
 
   const navItems: { label: string; action: () => void; active: boolean }[] = [
     {
-      label: 'Shop',
+      label: isBn ? 'শপ' : 'Shop',
       action: () => navigate({ page: 'collection', handle: 'all' }),
       active: route.page === 'collection',
     },
     {
-      label: 'Collections',
+      label: isBn ? 'আমাদের ব্র্যান্ড' : 'Our Houses',
+      action: () => navigate({ page: 'houses' }),
+      active: route.page === 'houses',
+    },
+    {
+      label: isBn ? 'কালেকশন' : 'Collections',
       action: () => navigate({ page: 'collections' }),
       active: route.page === 'collections',
     },
     {
-      label: 'Outerwear',
-      action: () => navigate({ page: 'collection', handle: 'outerwear' }),
-      active: route.page === 'collection' && route.handle === 'outerwear',
-    },
-    {
-      label: 'Contact',
+      label: isBn ? 'যোগাযোগ' : 'Contact',
       action: () => navigate({ page: 'contact' }),
       active: route.page === 'contact',
     },
@@ -46,20 +58,20 @@ export function Header() {
 
   return (
     <header
-      className={`fixed top-0 left-0 right-0 z-40 transition-colors duration-300 ${
+      className={`fixed top-0 left-0 right-0 z-40 transition-all duration-300 ${
         isTransparent
-          ? 'bg-transparent text-white'
-          : 'bg-[#121212] text-[#eef4f6] shadow-sm'
+          ? 'bg-gradient-to-b from-[#141210]/80 to-transparent text-[#FAF8F4]'
+          : 'bg-[#141210]/98 backdrop-blur-md text-[#FAF8F4] border-b border-[#D8B36A]/20 shadow-sm'
       }`}
     >
-      <div className="page-width h-16 md:h-[72px] grid grid-cols-3 items-center">
+      <div className="page-width h-20 md:h-[84px] grid grid-cols-3 items-center">
         {/* Left: Desktop Menu or Mobile Hamburger */}
         <div className="flex items-center">
           <button
             type="button"
             aria-label="Open navigation menu"
             onClick={() => setMobileMenuOpen((v) => !v)}
-            className="md:hidden p-2 -ml-2 hover:opacity-75 transition-opacity cursor-pointer"
+            className="md:hidden p-2 -ml-2 hover:text-[#D8B36A] transition-colors cursor-pointer"
           >
             {mobileMenuOpen ? <X size={20} strokeWidth={1.5} /> : <Menu size={20} strokeWidth={1.5} />}
           </button>
@@ -70,10 +82,10 @@ export function Header() {
                 key={item.label}
                 type="button"
                 onClick={item.action}
-                className={`transition-opacity hover:opacity-100 cursor-pointer pb-0.5 ${
+                className={`transition-colors hover:text-[#D8B36A] cursor-pointer pb-0.5 ${
                   item.active
-                    ? 'opacity-100 border-b border-current font-medium'
-                    : 'opacity-80'
+                    ? 'text-[#D8B36A] border-b border-[#D8B36A] font-medium'
+                    : 'text-[#FAF8F4]/90'
                 }`}
               >
                 {item.label}
@@ -82,19 +94,34 @@ export function Header() {
           </nav>
         </div>
 
-        {/* Center: Brand Logo */}
+        {/* Center: Official FABRICIAN Gold & Jamdani Crest Logo */}
         <div className="flex justify-center">
           <button
             type="button"
             onClick={() => navigate({ page: 'home' })}
-            className="font-heading text-xl md:text-2xl font-bold tracking-tight lowercase cursor-pointer hover:opacity-85 transition-opacity"
+            aria-label="FABRICIAN — Made in Bangladesh Home"
+            className="flex items-center justify-center py-1 cursor-pointer hover:opacity-90 transition-opacity"
           >
-            fabrician
+            <img
+              src={FABRICIAN_LOGO_SRC}
+              alt="FABRICIAN — Made in Bangladesh"
+              referrerPolicy="no-referrer"
+              className="h-14 md:h-16 w-auto object-contain drop-shadow-[0_2px_10px_rgba(0,0,0,0.45)]"
+            />
           </button>
         </div>
 
-        {/* Right: Localization + Search + Cart */}
-        <div className="flex items-center justify-end gap-3 md:gap-5">
+        {/* Right: Language + Currency + Search + Cart */}
+        <div className="flex items-center justify-end gap-2.5 md:gap-4">
+          <button
+            type="button"
+            onClick={() => setLocale(isBn ? 'en' : 'bn')}
+            aria-label="Toggle language between English and Bangla"
+            className="hidden sm:inline-flex items-center px-2 py-0.5 text-[11px] font-medium tracking-wider border border-[#D8B36A]/45 text-[#FAF8F4]/90 hover:border-[#D8B36A] hover:text-[#D8B36A] transition-colors cursor-pointer"
+          >
+            {isBn ? 'EN' : 'বাংলা'}
+          </button>
+
           <label className="sr-only" htmlFor="currency-select">
             Currency
           </label>
@@ -102,15 +129,18 @@ export function Header() {
             id="currency-select"
             value={currency}
             onChange={(e) => setCurrency(e.target.value as CurrencyCode)}
-            className="hidden sm:inline-block bg-transparent text-xs tracking-wider uppercase opacity-85 hover:opacity-100 focus:outline-none cursor-pointer pr-1"
+            className="hidden sm:inline-block bg-transparent text-xs tracking-wider uppercase text-[#FAF8F4]/85 hover:text-[#D8B36A] focus:outline-none cursor-pointer pr-1"
           >
-            <option value="USD" className="bg-[#121212] text-white">
+            <option value="BDT" className="bg-[#141210] text-[#FAF8F4]">
+              BDT ৳
+            </option>
+            <option value="USD" className="bg-[#141210] text-[#FAF8F4]">
               USD $
             </option>
-            <option value="EUR" className="bg-[#121212] text-white">
+            <option value="EUR" className="bg-[#141210] text-[#FAF8F4]">
               EUR €
             </option>
-            <option value="GBP" className="bg-[#121212] text-white">
+            <option value="GBP" className="bg-[#141210] text-[#FAF8F4]">
               GBP £
             </option>
           </select>
@@ -119,7 +149,7 @@ export function Header() {
             type="button"
             aria-label="Search catalog"
             onClick={() => setIsSearchOpen(true)}
-            className="p-1.5 hover:opacity-75 transition-opacity cursor-pointer"
+            className="p-1.5 hover:text-[#D8B36A] transition-colors cursor-pointer"
           >
             <Search size={19} strokeWidth={1.5} />
           </button>
@@ -128,11 +158,11 @@ export function Header() {
             type="button"
             aria-label="Open shopping bag"
             onClick={() => setIsCartOpen(true)}
-            className="relative p-1.5 hover:opacity-75 transition-opacity flex items-center gap-1.5 cursor-pointer"
+            className="relative p-1.5 hover:text-[#D8B36A] transition-colors flex items-center gap-1.5 cursor-pointer"
           >
             <ShoppingBag size={19} strokeWidth={1.5} />
             {cartCount > 0 && (
-              <span className="inline-flex items-center justify-center min-w-[18px] h-[18px] px-1 text-[11px] font-semibold rounded-full bg-[#add8e6] text-[#041116]">
+              <span className="inline-flex items-center justify-center min-w-[18px] h-[18px] px-1 text-[11px] font-semibold rounded-full bg-[#D8B36A] text-[#141210]">
                 {cartCount}
               </span>
             )}
@@ -142,7 +172,7 @@ export function Header() {
 
       {/* Mobile Drawer Navigation */}
       {mobileMenuOpen && (
-        <div className="md:hidden bg-[#121212] text-[#eef4f6] border-t border-white/10 px-6 py-6 space-y-4">
+        <div className="md:hidden bg-[#141210] text-[#FAF8F4] border-t border-[#D8B36A]/20 px-6 py-6 space-y-4">
           {navItems.map((item) => (
             <button
               key={item.label}
@@ -151,18 +181,25 @@ export function Header() {
                 item.action();
                 setMobileMenuOpen(false);
               }}
-              className="block w-full text-left text-lg py-1.5 border-b border-white/10 cursor-pointer"
+              className="block w-full text-left text-lg py-1.5 border-b border-white/10 hover:text-[#D8B36A] cursor-pointer"
             >
               {item.label}
             </button>
           ))}
-          <div className="pt-2 flex items-center justify-between text-sm opacity-80">
-            <span>Currency</span>
+          <div className="pt-2 flex items-center justify-between text-sm opacity-85">
+            <button
+              type="button"
+              onClick={() => setLocale(isBn ? 'en' : 'bn')}
+              className="bg-[#23170D] text-[#D8B36A] px-3 py-1 border border-[#D8B36A]/40 cursor-pointer"
+            >
+              {isBn ? 'Switch to English' : 'বাংলা সংস্করণ'}
+            </button>
             <select
               value={currency}
               onChange={(e) => setCurrency(e.target.value as CurrencyCode)}
-              className="bg-[#1e1e1e] text-white px-2.5 py-1 rounded border border-white/20"
+              className="bg-[#23170D] text-[#FAF8F4] px-2.5 py-1 rounded border border-[#D8B36A]/40"
             >
+              <option value="BDT">BDT ৳</option>
               <option value="USD">USD $</option>
               <option value="EUR">EUR €</option>
               <option value="GBP">GBP £</option>

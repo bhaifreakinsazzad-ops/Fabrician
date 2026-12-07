@@ -25,12 +25,12 @@ export function SearchResultsView({ initialQuery }: SearchResultsViewProps) {
   }, [query]);
 
   return (
-    <div className="pt-24 pb-20 bg-white text-[#041116]">
+    <div className="pt-28 pb-20 bg-[#FAF8F4] text-[#141210]">
       <div className="page-width space-y-10">
         <div className="space-y-4">
           <h1 className="font-heading text-3xl font-bold text-black">Search</h1>
-          <div className="max-w-lg flex items-center gap-3 border border-[#104556]/40 rounded-[8px] px-3.5 py-2.5">
-            <Search size={16} className="text-[#104556]" />
+          <div className="max-w-lg flex items-center gap-3 border border-[#8C6423]/40 rounded-[8px] px-3.5 py-2.5">
+            <Search size={16} className="text-[#8C6423]" />
             <input
               type="search"
               value={query}
@@ -39,7 +39,7 @@ export function SearchResultsView({ initialQuery }: SearchResultsViewProps) {
               className="w-full text-sm focus:outline-none"
             />
           </div>
-          <p className="text-xs text-[#041116]/65">
+          <p className="text-xs text-[#141210]/65">
             {matches.length} {matches.length === 1 ? 'result' : 'results'}
             {query.trim() ? ` for "${query.trim()}"` : ''}
           </p>
@@ -47,11 +47,11 @@ export function SearchResultsView({ initialQuery }: SearchResultsViewProps) {
 
         {matches.length === 0 ? (
           <div className="py-12 text-center space-y-4">
-            <p className="text-base text-[#041116]/70">No products matched your search.</p>
+            <p className="text-base text-[#141210]/70">No products matched your search.</p>
             <button
               type="button"
               onClick={() => navigate({ page: 'collection', handle: 'all' })}
-              className="btn-fabrician-primary bg-[#104556] text-[#eef4f6]"
+              className="btn-fabrician-primary bg-[#8C6423] text-[#E8E0D2]"
             >
               Browse all garments
             </button>

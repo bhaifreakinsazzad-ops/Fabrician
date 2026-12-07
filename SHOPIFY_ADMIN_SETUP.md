@@ -9,9 +9,13 @@ Because this environment does not have authenticated Shopify Admin API tokens or
 - Enable **English** (default) and **Bangla (বাংলা)** in `Settings -> Languages` to activate `locales/bn.json`.
 - Configure **Shopify Markets** for Bangladesh (and any future international markets). Do not rely on static JS currency conversion.
 
-## 2. Metaobjects & Product Metafields
-- Create the `brand` metaobject definition using `catalog-migration/brand-metaobject-definition.json` (`Settings -> Custom data -> Metaobjects`).
-- Create the `custom.*` product metafield definitions using `catalog-migration/product-metafield-definitions.json` (`Settings -> Custom data -> Products`).
+## 2. Automated Provisioning Script (Recommended)
+To provision the `brand` metaobject definition, all 14 `custom.*` product metafields, Fariza's Territory brand entry, Online Store pages, and smart collections in one idempotent pass (after verifying store identity):
+```bash
+node scripts/shopify-bootstrap.mjs --dry-run
+SHOPIFY_STORE_DOMAIN=uzwfaw-ha.myshopify.com SHOPIFY_ADMIN_TOKEN=shpat_your_token npm run bootstrap:shopify
+```
+*(Or create them manually in Shopify Admin using `catalog-migration/brand-metaobject-definition.json` and `catalog-migration/product-metafield-definitions.json`.)*
 - Add **Fariza's Territory** entry with `launch_ready = true`; keep **Star Kit** unpublished (`launch_ready = false`) until approved assets arrive.
 
 ## 3. Catalog Import & Collections

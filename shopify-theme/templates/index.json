@@ -1,83 +1,23 @@
 {
   "sections": {
     "hero_future_woven": {
-      "type": "hero",
-      "blocks": {
-        "group_intro": {
-          "type": "group",
-          "settings": {
-            "content_direction": "column",
-            "vertical_on_mobile": true,
-            "horizontal_alignment": "flex-start",
-            "vertical_alignment": "center",
-            "gap": 16,
-            "width": "custom",
-            "custom_width": 65,
-            "width_mobile": "fill",
-            "custom_width_mobile": 100,
-            "height": "fit",
-            "inherit_color_scheme": true
-          },
-          "blocks": {
-            "text_eyebrow": {
-              "type": "text",
-              "settings": {
-                "text": "<p>Many identities. One extraordinary fashion house. Discover expressive fashion, curated lifestyle pieces, and distinctive Bangladeshi craftsmanship.</p>",
-                "width": "fit-content",
-                "max_width": "narrow",
-                "alignment": "left",
-                "type_preset": "custom",
-                "font": "var(--font-body--family)",
-                "font_size": "1.125rem",
-                "line_height": "normal",
-                "wrap": "pretty"
-              },
-              "blocks": {}
-            },
-            "cta_explore": {
-              "type": "button",
-              "settings": {
-                "label": "Explore the Collections",
-                "link": "shopify://collections/all",
-                "style_class": "button",
-                "width": "fit-content"
-              },
-              "blocks": {}
-            }
-          },
-          "block_order": ["text_eyebrow", "cta_explore"]
-        },
-        "jumbo_title": {
-          "type": "jumbo-text",
-          "settings": {
-            "text": "future woven.",
-            "font": "var(--font-heading--family)",
-            "alignment": "left",
-            "line_height": "0.85",
-            "letter_spacing": "-0.03em",
-            "case": "none"
-          },
-          "blocks": {}
-        }
-      },
-      "block_order": ["group_intro", "jumbo_title"],
+      "type": "fabrician-hero",
       "settings": {
-        "media_type_1": "image",
-        "content_direction": "column",
-        "vertical_on_mobile": true,
-        "horizontal_alignment": "flex-start",
-        "vertical_alignment": "center",
-        "horizontal_alignment_flex_direction_column": "flex-start",
-        "vertical_alignment_flex_direction_column": "space-between",
-        "section_width": "page-width",
-        "section_height": "large",
-        "color_scheme": "scheme-2",
-        "toggle_overlay": true,
-        "overlay_color": "#03030378",
-        "overlay_style": "gradient",
-        "gradient_direction": "to bottom",
-        "padding-block-start": 24,
-        "padding-block-end": 64
+        "fallback_asset": "fabrician-hero-future-woven.jpg",
+        "image_alt": "FABRICIAN architectural coat editorial — Made in Bangladesh",
+        "eyebrow": "Made in Bangladesh · The House of Many Identities",
+        "heading": "future woven.",
+        "is_h1": true,
+        "subheading": "Where Jamdani heritage inspires contemporary luxury, and every thread tells a story.",
+        "primary_label": "Explore the Collections",
+        "primary_link": "shopify://collections/all",
+        "secondary_label": "Discover Our Houses",
+        "secondary_link": "/pages/our-brands",
+        "hero_height": "large",
+        "layout_alignment": "bottom_split",
+        "overlay_opacity": 60,
+        "fetch_priority": "high",
+        "color_scheme": "scheme-2"
       }
     },
     "brand_hub": {
@@ -107,7 +47,10 @@
           }
         }
       },
-      "block_order": ["house_fariza", "house_star_kit"],
+      "block_order": [
+        "house_fariza",
+        "house_star_kit"
+      ],
       "settings": {
         "eyebrow": "The House of Many Identities",
         "heading": "Shop by Brand",
@@ -127,7 +70,9 @@
           }
         }
       },
-      "block_order": ["tab_featured"],
+      "block_order": [
+        "tab_featured"
+      ],
       "settings": {
         "eyebrow": "Interactive Exhibition",
         "heading": "The Living Fashion Gallery",
@@ -151,43 +96,32 @@
       }
     },
     "pull_quote": {
-      "type": "section",
-      "blocks": {
-        "quote_text": {
-          "type": "text",
-          "settings": {
-            "text": "<p>Crafting experiences where tradition meets tomorrow, embracing innovation with a refined cultural lens.</p>",
-            "width": "100%",
-            "max_width": "narrow",
-            "alignment": "center",
-            "type_preset": "h2",
-            "font": "var(--font-body--family)",
-            "wrap": "pretty"
-          },
-          "blocks": {}
-        },
-        "quote_cta": {
-          "type": "button",
-          "settings": {
-            "label": "Explore Our Houses →",
-            "link": "/pages/our-brands",
-            "style_class": "link",
-            "width": "fit-content"
-          },
-          "blocks": {}
-        }
-      },
-      "block_order": ["quote_text", "quote_cta"],
+      "type": "fabrician-crest-manifesto",
       "settings": {
-        "content_direction": "column",
-        "horizontal_alignment": "center",
-        "vertical_alignment": "center",
-        "gap": 40,
-        "section_width": "page-width",
-        "section_height": "medium",
-        "color_scheme": "scheme-4",
-        "padding-block-start": 64,
-        "padding-block-end": 64
+        "quote": "Crafting experiences where Bangladeshi heritage meets tomorrow, embracing innovation with a refined global lens.",
+        "cta_label": "Explore Our Houses",
+        "cta_link": "/pages/our-brands",
+        "color_scheme": "scheme-4"
+      }
+    },
+    "hero_woven_narratives": {
+      "type": "fabrician-hero",
+      "settings": {
+        "fallback_asset": "fabrician-hero-woven-narratives.jpg",
+        "image_alt": "Draped raw silk and organic flax textile craft",
+        "eyebrow": "Bangladeshi Craftsmanship",
+        "heading": "woven narratives",
+        "is_h1": false,
+        "subheading": "Meticulously sourced natural fibers converge with architectural tailoring for quiet longevity.",
+        "primary_label": "Shop Featured Collection",
+        "primary_link": "shopify://collections/all",
+        "secondary_label": "Contact Atelier",
+        "secondary_link": "/pages/contact",
+        "hero_height": "medium",
+        "layout_alignment": "stacked",
+        "overlay_opacity": 55,
+        "fetch_priority": "auto",
+        "color_scheme": "scheme-2"
       }
     },
     "trust_bar": {
@@ -215,7 +149,11 @@
           }
         }
       },
-      "block_order": ["item_1", "item_2", "item_3"],
+      "block_order": [
+        "item_1",
+        "item_2",
+        "item_3"
+      ],
       "settings": {
         "color_scheme": "scheme-1"
       }
@@ -227,6 +165,7 @@
     "living_gallery",
     "fariza_editorial",
     "pull_quote",
+    "hero_woven_narratives",
     "trust_bar"
   ]
 }

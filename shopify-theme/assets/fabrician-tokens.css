@@ -1,21 +1,22 @@
 /* ==========================================================================
    FABRICIAN — MASTER DESIGN TOKENS & SCOPED BRAND IDENTITIES
+   Derived from the official FABRICIAN (Made in Bangladesh) Gold & Jamdani Crest
    ========================================================================== */
 
 :root {
   /* Master Brand Palette */
-  --fab-canvas-white: #FFFFFF;
-  --fab-deep-obsidian: #041116;
-  --fab-editorial-charcoal: #121212;
-  --fab-signature-petrol: #104556;
-  --fab-ice-blue: #ADD8E6;
-  --fab-soft-blue: #CDDFE5;
-  --fab-pale-mist: #E1EDF5;
-  --fab-slate-hover: #434d70;
-  --fab-border-subtle: rgba(4, 17, 22, 0.12);
+  --fab-canvas-white: #FAF8F4;
+  --fab-deep-obsidian: #141210;
+  --fab-editorial-charcoal: #1E1A16;
+  --fab-signature-petrol: #8C6423; /* Heritage Gold Deep Primary CTA */
+  --fab-ice-blue: #F2ECE1;         /* Warm Champagne Mist */
+  --fab-soft-blue: #D8B36A;        /* Brushed Heritage Gold */
+  --fab-pale-mist: #F2ECE1;        /* Champagne Silk Surface */
+  --fab-slate-hover: #23170D;      /* Jamdani Woven Espresso */
+  --fab-border-subtle: rgba(35, 23, 13, 0.14);
 
   /* Typography */
-  --fab-font-display: var(--font-heading--family, 'Merriweather Sans', system-ui, sans-serif);
+  --fab-font-display: var(--font-heading--family, 'Cormorant Garamond', Georgia, serif);
   --fab-font-body: var(--font-body--family, 'Assistant', system-ui, sans-serif);
   --fab-font-bengali: 'Noto Sans Bengali', 'Hind Siliguri', var(--fab-font-body);
 
