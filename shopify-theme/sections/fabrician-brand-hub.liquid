@@ -28,7 +28,8 @@
         {%- for entry in sorted_brands -%}
           {%- assign is_ready = entry.launch_ready.value -%}
           {%- if is_ready == true -%}
-            {%- assign target_url = entry.landing_page.value.url | default: entry.featured_collection.value.url
+            {%- liquid
+              assign target_url = entry.landing_page.value.url | default: entry.featured_collection.value.url
             if target_url == blank
               assign entry_handle = entry.brand_handle.value | handleize
               assign target_url = pages[entry_handle].url | default: collections[entry_handle].url
@@ -64,7 +65,8 @@
       {%- else -%}
         {%- for block in section.blocks -%}
           {%- if block.settings.published -%}
-            {%- assign block_url = block.settings.link | default: block.settings.collection.url
+            {%- liquid
+              assign block_url = block.settings.link | default: block.settings.collection.url
             if block_url contains '/pages/farizas-territory' and pages['farizas-territory'] == blank
               assign block_url = collections['farizas-territory'].url
             endif -%}

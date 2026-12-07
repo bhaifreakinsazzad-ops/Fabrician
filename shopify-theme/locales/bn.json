@@ -95,9 +95,7 @@
     "sign_up": "Sign up",
     "submit": "জমা দিন",
     "view_store_information": "View store information",
-    "sort": "Sort",
-    "cancel": "বাতিল",
-    "search": "খুঁজুন"
+    "sort": "Sort"
   },
   "blocks": {
     "contact_form": {
@@ -294,9 +292,7 @@
     "recipient_form_fields_visible": "Recipient form fields are now visible",
     "recipient_form_fields_hidden": "Recipient form fields are now hidden",
     "recipient_form_error": "There was an error with the form submission",
-    "product_custom_property_character_count": "{{ used_chars }}/{{ max_chars }} characters used",
-    "cart_empty": "আপনার শপিং ব্যাগ খালি।",
-    "subtotal": "মোট মূল্য"
+    "product_custom_property_character_count": "{{ used_chars }}/{{ max_chars }} characters used"
   },
   "fields": {
     "separator": "to"
