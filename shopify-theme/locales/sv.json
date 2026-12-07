@@ -339,5 +339,24 @@
       "default_title": "Standardtitel",
       "sticky_add_to_cart": "Fält för att lägga till snabbt i varukorgen"
     }
+  },
+  "fabrician": {
+    "brand_house": "Brand House",
+    "explore_house": "Explore the House",
+    "product_specifications": "Product Specifications & Disclosures",
+    "selling_unit": "Selling Unit",
+    "included_items": "Included Items",
+    "image_disclosure": "Image Disclosure",
+    "material": "Material",
+    "care_instructions": "Care Instructions",
+    "country_of_origin": "Origin",
+    "delivery_notes": "Delivery Notes",
+    "craft_story": "Craft Story",
+    "previous_slide": "Previous",
+    "next_slide": "Next",
+    "added_to_bag": "Added to bag",
+    "select_collection_in_editor": "Select a collection in the Shopify Theme Editor to display live products.",
+    "select_available": "Select at least one available piece.",
+    "selection_unavailable": "A selected piece is unavailable. Please update your selection."
   }
 }

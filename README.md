@@ -1,11 +1,11 @@
 # FABRICIAN — The House of Many Identities (Flagship v2.0)
 
-Repository for the **Fabrician** multi-brand fashion and lifestyle Shopify Online Store 2.0 platform (`uzwfaw-ha.myshopify.com`), preserving the v1 React/Vite visual prototype alongside the production-ready Shopify theme, 53-SKU Fariza's Territory catalog migration package, and operational launch documentation.
+Repository for the **Fabrician** multi-brand fashion and lifestyle Shopify Online Store 2.0 platform (`uzwfaw-ha.myshopify.com`), preserving the v1 React/Vite visual prototype alongside the release-candidate Shopify theme, 53-SKU Fariza's Territory catalog migration package, and operational launch documentation.
 
 ## Repository Structure
 
 - `shopify-theme/` — Native Shopify Online Store 2.0 theme (Horizon 3.5.1 foundation + Fabrician multi-brand sections, blocks, snippets, CSS tokens, progressive JS, and `en.default.json` + `bn.json` localization).
-- `fabrician-shopify-theme.zip` — Upload-ready Shopify theme archive with native theme folders (`assets/`, `blocks/`, `config/`, `layout/`, `locales/`, `sections/`, `snippets/`, `templates/`) at the ZIP root.
+- `fabrician-shopify-theme.zip` — Original baseline theme archive (do not use for the revised branch; download current CI artifact instead) with native theme folders (`assets/`, `blocks/`, `config/`, `layout/`, `locales/`, `sections/`, `snippets/`, `templates/`) at the ZIP root.
 - `catalog-migration/` — Reconciled 53-SKU Fariza's Territory Shopify CSV (`shopify-products-import.csv`), reconciliation report (`fariza-53-sku-reconciliation.json`), and GraphQL schema definitions (`brand-metaobject-definition.json`, `product-metafield-definitions.json`).
 - `src/` — Preserved React 19 / TypeScript / Tailwind / Vite v1 visual reference prototype.
 - `scripts/validate-shopify-theme.mjs` — Automated integrity validator for JSON configs, template-to-section references, locale parity, and security hygiene.
@@ -30,3 +30,6 @@ npm run dev              # Run reference prototype on port 3000
 - `QA_REPORT.md` — Executed automated checks vs. pending live-store QA matrix
 - `RELEASE_CHECKLIST.md` — Technical & commercial launch gates
 - `DEPLOYMENT_AND_ROLLBACK.md` — Shopify CLI unpublished deployment, verification, and rollback runbook
+
+## Current release candidate
+See [RELEASE_RC_NOTES.md](RELEASE_RC_NOTES.md). Use the current green CI artifact's inner Shopify theme ZIP. Existing Shopify product records must be reconciled by SKU before import; use the missing-accessories-only CSV for the 35 absent items.

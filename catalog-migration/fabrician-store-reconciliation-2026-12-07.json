@@ -1,0 +1,389 @@
+{
+  "asOf": "2026-12-07",
+  "shop": "uzwfaw-ha.myshopify.com",
+  "publicDomain": "fabrician.store",
+  "currency": "BDT",
+  "observedTotal": 29,
+  "existingFarizaFashion": 18,
+  "existingFabricianHoodiesDraft": 11,
+  "missingFarizaAccessories": 35,
+  "sourceCommit": "60bdeab49f8e3692f7eb725c4f456d1563388922",
+  "notes": [
+    "Read-only snapshot. Recheck SKU and handle immediately before importing. Import missing accessories only; full catalog is reference, not overwrite instructions.",
+    "Define product metafields before CSV import. Confirm prices, stock, contents, image ingestion and tax settings before activation.",
+    "Star Kit not configured: no verified source."
+  ],
+  "products": [
+    {
+      "sku": "CAT-001",
+      "handle": "farizas-territory-magenta-plum-printed-three-piece-cat-001",
+      "storeStatus": "ACTIVE observed; do not overwrite",
+      "price": "2350",
+      "images": 3
+    },
+    {
+      "sku": "CAT-002",
+      "handle": "farizas-territory-emerald-teal-batik-cat-002",
+      "storeStatus": "ACTIVE observed; do not overwrite",
+      "price": "2150",
+      "images": 3
+    },
+    {
+      "sku": "CAT-003",
+      "handle": "farizas-territory-dusty-mauve-floral-batik-cat-003",
+      "storeStatus": "ACTIVE observed; do not overwrite",
+      "price": "2050",
+      "images": 3
+    },
+    {
+      "sku": "CAT-004",
+      "handle": "farizas-territory-forest-elegance-cat-004",
+      "storeStatus": "ACTIVE observed; do not overwrite",
+      "price": "1850",
+      "images": 3
+    },
+    {
+      "sku": "CAT-005",
+      "handle": "farizas-territory-fuchsia-noir-cat-005",
+      "storeStatus": "ACTIVE observed; do not overwrite",
+      "price": "1700",
+      "images": 3
+    },
+    {
+      "sku": "CAT-006",
+      "handle": "farizas-territory-mustard-noir-cat-006",
+      "storeStatus": "ACTIVE observed; do not overwrite",
+      "price": "1650",
+      "images": 3
+    },
+    {
+      "sku": "CAT-007",
+      "handle": "farizas-territory-burgundy-sunset-cat-007",
+      "storeStatus": "ACTIVE observed; do not overwrite",
+      "price": "1750",
+      "images": 3
+    },
+    {
+      "sku": "CAT-008",
+      "handle": "farizas-territory-navy-royal-bloom-cat-008",
+      "storeStatus": "ACTIVE observed; do not overwrite",
+      "price": "1750",
+      "images": 3
+    },
+    {
+      "sku": "CAT-009",
+      "handle": "farizas-territory-autumn-floral-elegance-cat-009",
+      "storeStatus": "ACTIVE observed; do not overwrite",
+      "price": "1700",
+      "images": 3
+    },
+    {
+      "sku": "CAT-010",
+      "handle": "farizas-territory-midnight-teal-heritage-cat-010",
+      "storeStatus": "ACTIVE observed; do not overwrite",
+      "price": "1650",
+      "images": 3
+    },
+    {
+      "sku": "CAT-011",
+      "handle": "farizas-territory-olive-garden-bloom-cat-011",
+      "storeStatus": "ACTIVE observed; do not overwrite",
+      "price": "1850",
+      "images": 3
+    },
+    {
+      "sku": "CAT-012",
+      "handle": "farizas-territory-coral-geometric-bloom-cat-012",
+      "storeStatus": "ACTIVE observed; do not overwrite",
+      "price": "1800",
+      "images": 3
+    },
+    {
+      "sku": "CAT-013",
+      "handle": "farizas-territory-crimson-floral-mosaic-cat-013",
+      "storeStatus": "ACTIVE observed; do not overwrite",
+      "price": "1650",
+      "images": 3
+    },
+    {
+      "sku": "CAT-014",
+      "handle": "farizas-territory-golden-mustard-mirror-elegance-cat-014",
+      "storeStatus": "ACTIVE observed; do not overwrite",
+      "price": "2050",
+      "images": 3
+    },
+    {
+      "sku": "CAT-015",
+      "handle": "farizas-territory-midnight-black-ethnic-charm-cat-015",
+      "storeStatus": "ACTIVE observed; do not overwrite",
+      "price": "2150",
+      "images": 3
+    },
+    {
+      "sku": "CAT-016",
+      "handle": "farizas-territory-fuchsia-bloom-aqua-delight-cat-016",
+      "storeStatus": "ACTIVE observed; do not overwrite",
+      "price": "1950",
+      "images": 3
+    },
+    {
+      "sku": "CAT-017",
+      "handle": "farizas-territory-electric-blue-mirror-blossom-cat-017",
+      "storeStatus": "ACTIVE observed; do not overwrite",
+      "price": "2250",
+      "images": 3
+    },
+    {
+      "sku": "CAT-018",
+      "handle": "farizas-territory-sand-beige-floral-grace-cat-018",
+      "storeStatus": "ACTIVE observed; do not overwrite",
+      "price": "2450",
+      "images": 3
+    },
+    {
+      "sku": "FT-HM-001",
+      "handle": "farizas-territory-ft-hm-001-ft-hm-001",
+      "storeStatus": "not found in 29-product store listing; import draft",
+      "price": "499",
+      "images": 3
+    },
+    {
+      "sku": "FT-HM-002",
+      "handle": "farizas-territory-ft-hm-002-ft-hm-002",
+      "storeStatus": "not found in 29-product store listing; import draft",
+      "price": "499",
+      "images": 3
+    },
+    {
+      "sku": "FT-HM-003",
+      "handle": "farizas-territory-ft-hm-003-ft-hm-003",
+      "storeStatus": "not found in 29-product store listing; import draft",
+      "price": "499",
+      "images": 3
+    },
+    {
+      "sku": "FT-HM-004",
+      "handle": "farizas-territory-ft-hm-004-ft-hm-004",
+      "storeStatus": "not found in 29-product store listing; import draft",
+      "price": "499",
+      "images": 3
+    },
+    {
+      "sku": "FT-HM-005",
+      "handle": "farizas-territory-ft-hm-005-ft-hm-005",
+      "storeStatus": "not found in 29-product store listing; import draft",
+      "price": "499",
+      "images": 3
+    },
+    {
+      "sku": "FT-JWL-001",
+      "handle": "farizas-territory-ft-jwl-001-ft-jwl-001",
+      "storeStatus": "not found in 29-product store listing; import draft",
+      "price": "699",
+      "images": 3
+    },
+    {
+      "sku": "FT-JWL-002",
+      "handle": "farizas-territory-ft-jwl-002-ft-jwl-002",
+      "storeStatus": "not found in 29-product store listing; import draft",
+      "price": "649",
+      "images": 3
+    },
+    {
+      "sku": "FT-JWL-003",
+      "handle": "farizas-territory-ft-jwl-003-ft-jwl-003",
+      "storeStatus": "not found in 29-product store listing; import draft",
+      "price": "349",
+      "images": 3
+    },
+    {
+      "sku": "FT-JWL-004",
+      "handle": "farizas-territory-ft-jwl-004-ft-jwl-004",
+      "storeStatus": "not found in 29-product store listing; import draft",
+      "price": "349",
+      "images": 3
+    },
+    {
+      "sku": "FT-JWL-005",
+      "handle": "farizas-territory-ft-jwl-005-ft-jwl-005",
+      "storeStatus": "not found in 29-product store listing; import draft",
+      "price": "699",
+      "images": 3
+    },
+    {
+      "sku": "FT-JWL-006",
+      "handle": "farizas-territory-ft-jwl-006-ft-jwl-006",
+      "storeStatus": "not found in 29-product store listing; import draft",
+      "price": "349",
+      "images": 3
+    },
+    {
+      "sku": "FT-JWL-007",
+      "handle": "farizas-territory-ft-jwl-007-ft-jwl-007",
+      "storeStatus": "not found in 29-product store listing; import draft",
+      "price": "399",
+      "images": 3
+    },
+    {
+      "sku": "FT-JWL-008",
+      "handle": "farizas-territory-ft-jwl-008-ft-jwl-008",
+      "storeStatus": "not found in 29-product store listing; import draft",
+      "price": "349",
+      "images": 3
+    },
+    {
+      "sku": "FT-JWL-009",
+      "handle": "farizas-territory-ft-jwl-009-ft-jwl-009",
+      "storeStatus": "not found in 29-product store listing; import draft",
+      "price": "329",
+      "images": 3
+    },
+    {
+      "sku": "FT-JWL-010",
+      "handle": "farizas-territory-ft-jwl-010-ft-jwl-010",
+      "storeStatus": "not found in 29-product store listing; import draft",
+      "price": "449",
+      "images": 3
+    },
+    {
+      "sku": "FT-JWL-011",
+      "handle": "farizas-territory-ft-jwl-011-ft-jwl-011",
+      "storeStatus": "not found in 29-product store listing; import draft",
+      "price": "359",
+      "images": 3
+    },
+    {
+      "sku": "FT-JWL-012",
+      "handle": "farizas-territory-ft-jwl-012-ft-jwl-012",
+      "storeStatus": "not found in 29-product store listing; import draft",
+      "price": "399",
+      "images": 3
+    },
+    {
+      "sku": "FT-JWL-013",
+      "handle": "farizas-territory-ft-jwl-013-ft-jwl-013",
+      "storeStatus": "not found in 29-product store listing; import draft",
+      "price": "389",
+      "images": 3
+    },
+    {
+      "sku": "FT-JWL-014",
+      "handle": "farizas-territory-ft-jwl-014-ft-jwl-014",
+      "storeStatus": "not found in 29-product store listing; import draft",
+      "price": "379",
+      "images": 3
+    },
+    {
+      "sku": "FT-JWL-015",
+      "handle": "farizas-territory-ft-jwl-015-ft-jwl-015",
+      "storeStatus": "not found in 29-product store listing; import draft",
+      "price": "299",
+      "images": 3
+    },
+    {
+      "sku": "FT-JWL-016",
+      "handle": "farizas-territory-ft-jwl-016-ft-jwl-016",
+      "storeStatus": "not found in 29-product store listing; import draft",
+      "price": "329",
+      "images": 3
+    },
+    {
+      "sku": "FT-JWL-017",
+      "handle": "farizas-territory-ft-jwl-017-ft-jwl-017",
+      "storeStatus": "not found in 29-product store listing; import draft",
+      "price": "379",
+      "images": 3
+    },
+    {
+      "sku": "FT-JWL-018",
+      "handle": "farizas-territory-ft-jwl-018-ft-jwl-018",
+      "storeStatus": "not found in 29-product store listing; import draft",
+      "price": "349",
+      "images": 3
+    },
+    {
+      "sku": "FT-JWL-019",
+      "handle": "farizas-territory-ft-jwl-019-ft-jwl-019",
+      "storeStatus": "not found in 29-product store listing; import draft",
+      "price": "329",
+      "images": 3
+    },
+    {
+      "sku": "FT-BA-001",
+      "handle": "farizas-territory-ft-ba-001-ft-ba-001",
+      "storeStatus": "not found in 29-product store listing; import draft",
+      "price": "219",
+      "images": 3
+    },
+    {
+      "sku": "FT-BA-002",
+      "handle": "farizas-territory-ft-ba-002-ft-ba-002",
+      "storeStatus": "not found in 29-product store listing; import draft",
+      "price": "479",
+      "images": 3
+    },
+    {
+      "sku": "FT-BA-003",
+      "handle": "farizas-territory-ft-ba-003-ft-ba-003",
+      "storeStatus": "not found in 29-product store listing; import draft",
+      "price": "449",
+      "images": 3
+    },
+    {
+      "sku": "FT-BA-004",
+      "handle": "farizas-territory-ft-ba-004-ft-ba-004",
+      "storeStatus": "not found in 29-product store listing; import draft",
+      "price": "549",
+      "images": 3
+    },
+    {
+      "sku": "FT-BA-005",
+      "handle": "farizas-territory-ft-ba-005-ft-ba-005",
+      "storeStatus": "not found in 29-product store listing; import draft",
+      "price": "549",
+      "images": 3
+    },
+    {
+      "sku": "FT-BA-006",
+      "handle": "farizas-territory-ft-ba-006-ft-ba-006",
+      "storeStatus": "not found in 29-product store listing; import draft",
+      "price": "599",
+      "images": 3
+    },
+    {
+      "sku": "FT-BA-007",
+      "handle": "farizas-territory-ft-ba-007-ft-ba-007",
+      "storeStatus": "not found in 29-product store listing; import draft",
+      "price": "399",
+      "images": 3
+    },
+    {
+      "sku": "FT-BA-008",
+      "handle": "farizas-territory-ft-ba-008-ft-ba-008",
+      "storeStatus": "not found in 29-product store listing; import draft",
+      "price": "399",
+      "images": 3
+    },
+    {
+      "sku": "FT-BA-009",
+      "handle": "farizas-territory-ft-ba-009-ft-ba-009",
+      "storeStatus": "not found in 29-product store listing; import draft",
+      "price": "499",
+      "images": 3
+    },
+    {
+      "sku": "FT-BA-010",
+      "handle": "farizas-territory-ft-ba-010-ft-ba-010",
+      "storeStatus": "not found in 29-product store listing; import draft",
+      "price": "549",
+      "images": 3
+    },
+    {
+      "sku": "FT-BA-011",
+      "handle": "farizas-territory-ft-ba-011-ft-ba-011",
+      "storeStatus": "not found in 29-product store listing; import draft",
+      "price": "449",
+      "images": 3
+    }
+  ]
+}
