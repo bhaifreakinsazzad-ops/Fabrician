@@ -1,39 +1,37 @@
 name: Fabrician Shopify Theme CI
-
 on:
   push:
-    branches: [main, feature/fabrician-flagship-v2]
+    branches: [main, 'release/**', 'feature/**']
   pull_request:
     branches: [main]
-
+  workflow_dispatch:
+permissions:
+  contents: read
 jobs:
-  validate:
+  theme:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-          cache: 'npm'
-
-      - run: npm ci
-      - run: npm run lint
-      - run: npm run build
-      - run: npm run validate:theme
-
+      - run: node scripts/validate-shopify-theme.mjs
+      - run: node --check shopify-theme/assets/fabrician-living-gallery.js
+      - run: node --test scripts/test-fabrician-gallery.mjs
       - name: Shopify Theme Check
         uses: Shopify/theme-check-action@v2
         with:
-          path: shopify-theme
-          fail_level: error
-
-      - name: Package Uploadable Theme ZIP
+          theme_root: shopify-theme
+          flags: '--fail-level error'
+      - name: Package native theme
         run: |
-          cd shopify-theme
-          zip -r ../fabrician-shopify-theme.zip assets blocks config layout locales sections snippets templates
-
+          mkdir -p dist-release
+          (cd shopify-theme && zip -q -r ../dist-release/Fabrician-Flagship-RC.zip assets blocks config layout locales sections snippets templates)
+          unzip -t dist-release/Fabrician-Flagship-RC.zip
+          sha256sum dist-release/Fabrician-Flagship-RC.zip > dist-release/SHA256SUMS.txt
       - uses: actions/upload-artifact@v4
         with:
-          name: fabrician-shopify-theme
-          path: fabrician-shopify-theme.zip
+          name: Fabrician-Flagship-RC
+          path: dist-release/
+          if-no-files-found: error
+          retention-days: 30

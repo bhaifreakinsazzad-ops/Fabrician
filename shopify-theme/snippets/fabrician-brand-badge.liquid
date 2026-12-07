@@ -1,17 +1,18 @@
 {% doc %}
-  Renders the co-brand attribution badge for a Shopify product from custom.brand metafield or product.vendor.
+  Brand attribution with real Shopify page or collection destinations.
   @param {object} product - The Shopify product object.
 {% enddoc %}
 {%- liquid
   assign brand_name = product.metafields.custom.brand.value | default: product.vendor
   assign brand_handle = product.metafields.custom.brand_handle.value | default: brand_name | handleize
+  assign brand_page = pages[brand_handle]
+  assign brand_collection = collections[brand_handle]
+  assign brand_url = brand_page.url | default: brand_collection.url
 -%}
 {%- if brand_name != blank -%}
-  <a
-    href="{{ routes.root_url }}pages/{{ brand_handle }}"
-    class="fab-brand-badge"
-    aria-label="{{ 'fabrician.brand_house' | t }}: {{ brand_name | escape }}"
-  >
-    <span>{{ brand_name | escape }}</span>
-  </a>
+  {%- if brand_url != blank -%}
+    <a href="{{ brand_url | escape }}" class="fab-brand-badge" aria-label="{{ 'fabrician.brand_house' | t | escape }}: {{ brand_name | escape }}">{{ brand_name | escape }}</a>
+  {%- else -%}
+    <span class="fab-brand-badge">{{ brand_name | escape }}</span>
+  {%- endif -%}
 {%- endif -%}

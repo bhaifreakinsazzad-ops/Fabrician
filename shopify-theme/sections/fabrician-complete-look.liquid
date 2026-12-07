@@ -22,7 +22,10 @@
         </h2>
       </div>
 
-      <button type="button" class="fab-btn-pill fab-btn-pill--primary" data-look-add-all>
+      <button type="button" class="fab-btn-pill fab-btn-pill--primary" data-look-add-all hidden
+        data-added-label="{{ 'fabrician.added_to_bag' | t | escape }}"
+        data-empty-label="{{ 'fabrician.select_available' | t | escape }}"
+        data-unavailable-label="{{ 'fabrician.selection_unavailable' | t | escape }}">
         {{ section.settings.add_all_label | escape }}
       </button>
     </div>
@@ -80,7 +83,7 @@
       {%- endfor -%}
     </div>
 
-    <div data-look-status hidden></div>
+    <div data-look-status role="status" aria-live="polite"></div>
   </div>
 </section>
 {%- endif -%}

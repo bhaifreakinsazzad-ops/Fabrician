@@ -355,6 +355,8 @@
     "previous_slide": "Previous",
     "next_slide": "Next",
     "added_to_bag": "Added to bag",
-    "select_collection_in_editor": "Select a collection in the Shopify Theme Editor to display live products."
+    "select_collection_in_editor": "Select a collection in the Shopify Theme Editor to display live products.",
+    "select_available": "Select at least one available piece.",
+    "selection_unavailable": "A selected piece is unavailable. Please update your selection."
   }
 }

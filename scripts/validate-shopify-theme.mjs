@@ -119,6 +119,19 @@ for (const k of Object.keys(enLoc.fabrician || {})) {
   }
 }
 
+// Verify new Fabrician keys in every shipped storefront locale.
+for (const f of fs.readdirSync(path.join(themeDir, 'locales'))) {
+  if (!f.endsWith('.json') || f.endsWith('.schema.json')) continue;
+  const loc = JSON.parse(stripJsonComments(fs.readFileSync(path.join(themeDir, 'locales', f), 'utf8')));
+  for (const k of Object.keys(enLoc.fabrician || {})) {
+    if (typeof loc.fabrician?.[k] !== 'string' || !loc.fabrician[k]) errors.push(f + ' missing fabrician.' + k);
+  }
+}
+for (const file of allFiles.filter(f => /\/fabrician-[^/]+\.liquid$/.test(f))) {
+  const src = fs.readFileSync(file, 'utf8');
+  if (/\{\{[^}]*\?\s*['"]/.test(src)) errors.push('Possible unsupported Liquid ternary: ' + path.relative(themeDir, file));
+}
+
 // Security hygiene: check for hardcoded Admin/Meta tokens or .DS_Store
 const secretRegex = /(shpat_[a-zA-Z0-9]{20,}|EAA[a-zA-Z0-9]{30,})/;
 for (const file of allFiles) {
